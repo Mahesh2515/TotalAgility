@@ -74,3 +74,15 @@ data models, lookups, forms and translations from plain text, an image or an .xm
   and a call against the tenant, which has not been done.
 - How faithfully an XPDL import reproduces a real design. Needs one import into a safe
   environment.
+
+## XPDL import: what one cloud tenant did (observed on a 2026.3 tenant, not in the 2026.4 documentation)
+
+Seen in four `ProcessService.ImportXpdl` calls on one cloud tenant on 2 December 2026. Each line is an observation, not a documented rule. (observed on a 2026.3 tenant, not in the 2026.4 documentation)
+
+- Imported and read back by export: manual activities with a process role as performer; activities with no performer (they arrive as an automatic node type, as the mapping page says for Synchronization nodes); exclusive gateways with one condition and one default branch (they arrive as the same automatic node type with branching rules that carry the condition text); transitions that loop back to an earlier activity; variables of the types STRING, BOOLEAN, INTEGER and FLOAT.
+- Refused: activity names of 43 and 44 characters, with the message "The Activity is blank or exceed ... characters". Names up to 36 characters were accepted. The documentation states no limit.
+- Refused: a process that contained both a parallel (AND) gateway pair and a sub-process call, with the message "The Activities could not be imported as it is invalid". Which of the two caused it was not isolated.
+- A file with two processes was handled one process at a time: one was created while the other was refused.
+- An import that was refused still created the category named by the package.
+- A later import whose package name matched an existing category added its process to that category; no second category appeared.
+- Every imported process arrived as version 1, which looks released.

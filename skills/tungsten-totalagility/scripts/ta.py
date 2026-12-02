@@ -38,20 +38,27 @@ to your user account the way it is on macOS and Linux; keep your home folder pri
 Status on a tenant (TotalAgility Cloud 2026.3):
   command              status
   check, list, export  run successfully inside this tool
-  import               only the duplicate refusal was run inside this tool (nothing sent);
-                       a successful import from this tool was never run
+  call (read-only)     run successfully for CategoryService.GetCategories
+  new                  files written by `new --outline` were imported: manual steps, automatic
+                       placeholders, exclusive gateways with a condition and a default branch,
+                       backward loops, ten variables. Activity names of 43 and 44 characters
+                       were refused by the tenant; `new` now stops at 40
+  import --send        run successfully. One process with 26 steps and one with 4 steps were
+                       created and read back by export. Automatic placeholders and gateways
+                       both arrive as the same automatic node type, gateways with their
+                       branching rules. Observed side effects: an import that fails can still
+                       create the category; processes in one file succeed or fail one by one;
+                       a package named like an existing category is added to that category
+  parallel gateway and sub-process call   REFUSED once: a process that had both came back
+                       with "The Activities could not be imported as it is invalid". Which of
+                       the two caused it was not isolated
   login (password)     never run inside this tool. The same call (LogOnWithPassword2) worked
                        once from an earlier script
-  ImportXpdl call      worked once from an earlier script, with a hand-written file (two
-                       manual steps, one role, two variables). A file written by `new` was
-                       never imported. That a second import duplicates is an expectation,
-                       not an observation
   logout               never run
   login --oauth        never run. /oauth/token was observed on a 2026.3 tenant's REST API
                        page, not in the 2026.4 documentation; the 2026.4 documentation does
                        not state that a token is accepted by Service.Method JSON calls
-  call, package *, process release, test *, job *   never run (documented methods only)
-  new gateways and sub-processes   follow the documented mapping, not verified by an import
+  call (changing), package *, process release, test *, job *   never run (documented methods only)
   Windows              never run on Windows
 
 Exit codes: 0 ok (also a dry run), 1 the tenant call failed or the tool refused,
@@ -115,6 +122,10 @@ class Fail(Exception):
         Exception.__init__(self, message)
         self.code = code
 
+
+# Longest activity name `new` will write. Observed on a 2026.3 cloud tenant: ImportXpdl refused
+# names of 43 and 44 characters and accepted names up to 38. The documentation states no limit.
+MAX_ACTIVITY_NAME = 40
 
 def die(message, code=EXIT_FAIL):
     raise Fail(message, code)
@@ -410,8 +421,9 @@ def cmd_import(args):
             clashes.append("category '%s'" % package_name)
         if clashes and not args.force:
             die("already on the tenant: %s. Nothing was sent. Rename them in the file, "
-                "or add --force to import anyway (a second import is expected to create duplicates; "
-                "not observed)." % ", ".join(clashes))
+                "or add --force to import anyway (seen once on a 2026.3 tenant: a package named like an "
+                "existing category was added to that category; a process with an existing name was "
+                "not tried)." % ", ".join(clashes))
     else:
         note("not logged on: the duplicate check was skipped")
     with open(str(args.file), encoding="utf-8") as handle:
@@ -707,7 +719,7 @@ def process_xml(proc, process_ids, warnings):
     targets = set(ids) | {"End"}
     # roles used by steps are added at process level (package-level participants would become worker groups)
     for step in steps:
-        if not step.get("gateway") and not step.get("subprocess"):
+        if not step.get("gateway") and not step.get("subprocess") and not step.get("automatic"):
             role = step.get("role") or default_role
             if not role:
                 die("step %s has no role; without a performer it would import as a Synchronization node"
@@ -782,6 +794,11 @@ def process_xml(proc, process_ids, warnings):
     for index, step in enumerate(steps, 1):
         x = 80 + 200 * index
         label = step.get("name") or step["id"]
+        if len(label) > MAX_ACTIVITY_NAME:
+            die("activity name is %d characters, the tool allows %d: %r. An import on a 2026.3 cloud "
+                "tenant refused names of 43 and 44 characters (\"The Activity is blank or exceed ...\"); "
+                "the exact limit is not stated in the documentation." % (len(label), MAX_ACTIVITY_NAME, label),
+                EXIT_USAGE)
         head = '        <Activity Id=%s Name=%s>' % (quoteattr(step["id"]), quoteattr(label))
         body = []
         if step.get("description"):
@@ -819,6 +836,12 @@ def process_xml(proc, process_ids, warnings):
             body.append('          <Implementation><SubFlow Id=%s Execution="%s"/></Implementation>'
                         % (quoteattr(target), execution))
             body.append('          %s' % graphics(x, 140))
+        elif step.get("automatic"):
+            # No performer on purpose: the mapping page says an activity without a performer is
+            # imported as a Synchronization node. It is a placeholder to turn into the real
+            # automatic activity type (for example Generative AI) in Advanced Studio.
+            body.append('          <Implementation><No/></Implementation>')
+            body.append('          %s' % graphics(x, 140))
         else:
             body.append('          <Implementation><No/></Implementation>')
             body.append('          <Performers><Performer>%s</Performer></Performers>' % escape(
@@ -855,7 +878,7 @@ def build_xpdl(outline):
 <!-- Made by ta.py new. XPDL 2.1, SIMPLE conformance class. The Package becomes a category,
      each WorkflowProcess a process map, each Activity with a Performer a manual activity.
      Roles are process-level participants (package-level ones would become worker groups).
-     Gateways and sub-processes follow the documented mapping, not verified by an import. -->
+     Exclusive gateways were imported on a 2026.3 tenant; a parallel gateway with a sub-process call was refused. -->
 <Package xmlns="http://www.wfmc.org/2008/XPDL2.1" Id=%s Name=%s>
   <PackageHeader>
     <XPDLVersion>2.1</XPDLVersion>
@@ -914,11 +937,15 @@ NEW_EPILOG = """Outline file (JSON), one process or {"category": ..., "processes
      {"id": "Approve", "name": "Approve", "next": "End"},
      {"id": "Reject", "name": "Reject", "next": "End"}]}
 Each step goes to the next step in the list unless it has "next" ("End" ends the map).
-Step kinds: manual (role), gateway ("exclusive" or "parallel", "branches" to split,
+Step kinds: manual (role), automatic placeholder ("automatic": true, no performer: the
+mapping page says it imports as a Synchronization node, which you then change to the real
+activity type in Advanced Studio), gateway ("exclusive" or "parallel", "branches" to split,
 "join": true to join), sub-process ("subprocess": <process id in this file>,
 "execution": "SYNCHR" or "ASYNCHR"). Variable types: STRING, FLOAT, INTEGER, BOOLEAN,
 DATETIME, DATE, TIME, REFERENCE (Time and Reference import as String).
-Gateways and sub-processes follow the documented mapping, not verified by an import."""
+Seen on a 2026.3 cloud tenant: exclusive gateways, loops and automatic placeholders import;
+a process with a parallel gateway and a sub-process call was refused; names over 40
+characters are not written because the tenant refused 43 and 44."""
 
 
 def build_parser():

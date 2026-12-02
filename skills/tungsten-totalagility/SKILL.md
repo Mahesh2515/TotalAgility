@@ -250,5 +250,17 @@ documentation" only where the references themselves say something is not stated,
 you looked and found nothing; write "not verified on a tenant" only for things the
 references label that way. If two official pages disagree, give both and say so.
 
-The user reads the answer, not this skill. Cite the official pages, and name a file or
-script of this skill only when the user is going to run or open it themselves.
+The user reads the answer, not this skill:
+
+- Do not mention "the notes", "the references", a tenant profile or any file name of this
+  skill. Cite the official page links instead.
+- Mention `scripts/ta.py` only when the user asks to script the API, and call it "the helper
+  script that comes with this skill". It is not a TotalAgility feature.
+- If the user gave the version or deployment type, use it and do not restate it as an
+  assumption. If they did not, add one closing line that says what you assumed.
+- If the task has a reason why the user's current or planned setup will not work, say that
+  reason in a sentence of its own.
+- If code needs a member, method or event name you cannot find in the references, do not
+  write a guess: say which name has to be looked up and where.
+- Keep it short: the answer, the steps or code, the limits, the sources. Leave out background
+  the user did not ask for.

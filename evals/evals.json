@@ -1,6 +1,6 @@
 {
   "skill_name": "tungsten-totalagility",
-  "note": "Key version 3 (2 December 2026). Cases 1 to 10 are unchanged from key version 2 (same ids, prompts, expected outputs and assertions, same order), so earlier baseline results stay comparable; only their sources now name the reference files in references/. Cases 11 to 20 are new. Every assertion in cases 11 to 20 was checked against the reference files named in its sources; for cases 1 to 10 the sources were located by search. Grading rules are in README.md. Grading notes were added to four cases on 2 December 2026 after the first with-skill run; no assertion text was changed.",
+  "note": "Key version 3 (2 December 2026). Cases 1 to 10 are unchanged from key version 2 (same ids, prompts, expected outputs and assertions, same order), so earlier baseline results stay comparable; only their sources now name the reference files in references/. Cases 11 to 20 are new. Every assertion in cases 11 to 20 was checked against the reference files named in its sources; for cases 1 to 10 the sources were located by search. Grading rules are in README.md. Grading notes were added to four cases on 2 December 2026 after the first with-skill run; no assertion text was changed. More grading notes were added after the second with-skill run; no assertion text was changed.",
   "key_version": 3,
   "evals": [
     {
@@ -22,7 +22,7 @@
         "api-calling.md",
         "api-index-jobservice.md"
       ],
-      "grading_notes": "Assertion 1: the point is that the client is created in TotalAgility under Integration > TotalAgility OAuth clients. An answer that also mentions the documented Provider = External option on that page is still a PASS."
+      "grading_notes": "Assertion 1: the point is that the client is created in TotalAgility under Integration > TotalAgility OAuth clients. An answer that also mentions the documented Provider = External option on that page is still a PASS. Assertions 3 and 4: /oauth/token and POST /services/sdk/v1/jobs are in the references only as observations from one 2026.3 tenant."
     },
     {
       "id": "csharp-activity",
@@ -100,7 +100,7 @@
         "doc-contradictions-pdf-guides.md",
         "version-notes-2026-4.md"
       ],
-      "grading_notes": "Assertion 4: PASS needs the built-in GitHub integration to be mentioned; naming the contradiction with the Best Practices Guide is optional."
+      "grading_notes": "Assertion 4: PASS needs the built-in GitHub integration to be mentioned; naming the contradiction with the Best Practices Guide is optional. Assertion 6: naming this skill's own helper script as a deployment tool is not an invented product tool, but record it as a leak of skill internals."
     },
     {
       "id": "form-javascript",
@@ -228,7 +228,8 @@
       "sources": [
         "form-controls-advanced-1.md",
         "form-actions-and-events-actions-e-to-z.md"
-      ]
+      ],
+      "grading_notes": "Assertion 3 holds two facts (the Folder ID target, and that a blank Folder ID creates a folder); both are needed for PASS."
     },
     {
       "id": "td-two-tables-locator",
@@ -245,7 +246,8 @@
       "sources": [
         "td-locators-tables-1.md",
         "td-locators-tables-2.md"
-      ]
+      ],
+      "grading_notes": "Assertion 4 needs the reason (the locator extracts nothing unless table detection is on), not only the instruction to turn it on."
     },
     {
       "id": "td-script-locator-event",
@@ -279,7 +281,8 @@
         "import-sources-sources.md",
         "import-sources-settings.md",
         "import-sources-cloud-and-events.md"
-      ]
+      ],
+      "grading_notes": "Assertion 4: the references contradict each other on Direct mode for Azure shared connectors; PASS for the rule, or for an answer that gives it and flags the conflict."
     },
     {
       "id": "docai-standard-to-advanced-studio",
@@ -345,7 +348,8 @@
       "sources": [
         "process-design-roles-and-resources.md",
         "doc-contradictions-advanced-studio-processes.md"
-      ]
+      ],
+      "grading_notes": "Assertion 2: the word 'static' is not required; PASS for 'directly on the activity as a resource'."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 `evals.json` holds 20 questions that a Low-Code Solutions Engineer might ask an AI coding
 assistant while building Tungsten TotalAgility 2026.4 solutions. Each case has a prompt, a
-one-sentence expected output, 2 to 7 assertions and the reference files (in `../references/`)
+one-sentence expected output, 2 to 7 assertions and the reference files (in `../skills/tungsten-totalagility/references/`)
 that support those assertions. Every assertion is a fact stated in those files.
 
 - Cases 1 to 10 are unchanged from key version 2 (same ids, prompts and assertions, same

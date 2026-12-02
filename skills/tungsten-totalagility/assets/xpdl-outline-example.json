@@ -1,7 +1,7 @@
 {
   "_about": "Example outline for 'python scripts/ta.py new --outline <this file>'. It writes an XPDL 2.1 file and sends nothing. Keys starting with _ are notes for people; ta.py does not read them. Field names follow 'ta.py new --help'.",
   "_sources": "Mapping facts from findings/as-deploy-system-1.md, topics 'Import: overview, file types, size limit' and 'XPDL to TotalAgility mapping'.",
-  "_verified": "A hand-written file with manual steps, one role and variables has been imported once. A file written from this outline has not been imported. The gateway and sub-process parts follow the documented mapping only; they are NOT verified by an import.",
+  "_verified": "Seen on a 2026.3 cloud tenant: files written by ta.py new --outline were imported with manual steps, automatic placeholders (\"automatic\": true), exclusive gateways, backward loops and variables. A process with a parallel gateway and a sub-process call was refused. Activity names of 43 and 44 characters were refused; keep names at 40 characters or fewer.",
   "_mapping_notes": [
     "XPDL: versions 2.0 or 2.1, SIMPLE conformance class only.",
     "Participants (Role) at process level become a Fixed Role.",
@@ -19,22 +19,49 @@
       "id": "Expense_Claim_Review",
       "name": "Expense Claim Review",
       "description": "Example only: an employee claim is checked, then paid or returned.",
-      "roles": ["Claim Checker", "Approver"],
+      "roles": [
+        "Claim Checker",
+        "Approver"
+      ],
       "variables": [
-        { "id": "ClaimAmount", "type": "FLOAT", "_status": "FLOAT was not in the imported file" },
-        { "id": "EmployeeName", "type": "STRING" },
-        { "id": "Approved", "type": "BOOLEAN" }
+        {
+          "id": "ClaimAmount",
+          "type": "FLOAT",
+          "_status": "FLOAT was not in the imported file"
+        },
+        {
+          "id": "EmployeeName",
+          "type": "STRING"
+        },
+        {
+          "id": "Approved",
+          "type": "BOOLEAN"
+        }
       ],
       "steps": [
-        { "id": "Check", "name": "Check claim", "role": "Claim Checker" },
-        { "id": "Approve", "name": "Approve claim", "role": "Approver" },
+        {
+          "id": "Check",
+          "name": "Check claim",
+          "role": "Claim Checker"
+        },
+        {
+          "id": "Approve",
+          "name": "Approve claim",
+          "role": "Approver"
+        },
         {
           "id": "Decide",
           "gateway": "exclusive",
-          "_status": "gateway: follows the documented mapping, not verified by an import",
+          "_status": "exclusive gateway with a condition and a default branch: imported successfully once on a 2026.3 cloud tenant",
           "branches": [
-            { "to": "Pay", "condition": "Approved = true" },
-            { "to": "Return", "default": true }
+            {
+              "to": "Pay",
+              "condition": "Approved = true"
+            },
+            {
+              "to": "Return",
+              "default": true
+            }
           ]
         },
         {
@@ -42,19 +69,30 @@
           "name": "Pay claim",
           "subprocess": "Payment_Run",
           "execution": "SYNCHR",
-          "_status": "sub-process: follows the documented mapping, not verified by an import",
+          "_status": "sub-process call: a process that had a sub-process call and a parallel gateway was refused once on a 2026.3 cloud tenant (which of the two caused it was not isolated)",
           "next": "End"
         },
-        { "id": "Return", "name": "Return claim", "role": "Claim Checker", "next": "End" }
+        {
+          "id": "Return",
+          "name": "Return claim",
+          "role": "Claim Checker",
+          "next": "End"
+        }
       ]
     },
     {
       "id": "Payment_Run",
       "name": "Payment Run",
       "description": "Example only: the sub-process called by Pay claim.",
-      "roles": ["Finance"],
+      "roles": [
+        "Finance"
+      ],
       "steps": [
-        { "id": "Release", "name": "Release payment", "role": "Finance" }
+        {
+          "id": "Release",
+          "name": "Release payment",
+          "role": "Finance"
+        }
       ]
     }
   ]

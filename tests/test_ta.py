@@ -497,3 +497,39 @@ class PortabilityTests(TaTestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AutomaticStepTests(unittest.TestCase):
+    """An automatic placeholder step has no performer and needs no role."""
+
+    def test_automatic_step_has_no_performer(self):
+        import importlib.util, json, tempfile, pathlib, subprocess, sys, xml.dom.minidom
+        script = pathlib.Path(__file__).resolve().parents[1] / "skills" / "tungsten-totalagility" / "scripts" / "ta.py"
+        with tempfile.TemporaryDirectory() as tmp:
+            outline = {"name": "Auto Demo", "category": "Auto_Demo", "roles": ["Owner"], "steps": [
+                {"id": "Ask", "name": "Ask", "role": "Owner"},
+                {"id": "Call", "name": "LLM: Do work", "automatic": True},
+                {"id": "Sign", "name": "Sign off", "role": "Owner"}]}
+            src = pathlib.Path(tmp) / "o.json"
+            src.write_text(json.dumps(outline), encoding="utf-8")
+            out = pathlib.Path(tmp) / "o.xpdl"
+            r = subprocess.run([sys.executable, str(script), "new", "--outline", str(src), "-o", str(out)],
+                               capture_output=True, text=True, cwd=tmp)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            doc = xml.dom.minidom.parse(str(out))
+            acts = {a.getAttribute("Id"): a for a in doc.getElementsByTagNameNS("*", "Activity")}
+            self.assertEqual(len(acts["Call"].getElementsByTagNameNS("*", "Performer")), 0)
+            self.assertEqual(len(acts["Ask"].getElementsByTagNameNS("*", "Performer")), 1)
+
+    def test_long_activity_name_is_refused(self):
+        import json, tempfile, pathlib, subprocess, sys
+        script = pathlib.Path(__file__).resolve().parents[1] / "skills" / "tungsten-totalagility" / "scripts" / "ta.py"
+        with tempfile.TemporaryDirectory() as tmp:
+            outline = {"name": "Long Demo", "roles": ["Owner"], "steps": [
+                {"id": "A", "name": "x" * 41, "role": "Owner"}]}
+            src = pathlib.Path(tmp) / "o.json"
+            src.write_text(json.dumps(outline), encoding="utf-8")
+            r = subprocess.run([sys.executable, str(script), "new", "--outline", str(src), "-o",
+                                str(pathlib.Path(tmp) / "o.xpdl")], capture_output=True, text=True, cwd=tmp)
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("41 characters", r.stderr)

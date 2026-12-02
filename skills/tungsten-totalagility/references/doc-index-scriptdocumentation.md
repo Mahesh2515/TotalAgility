@@ -1,0 +1,70 @@
+# Documentation index: ScriptDocumentation help
+
+Tungsten TotalAgility 2026.4. The official table of contents of this help set, each entry with its public page URL. Root: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/
+
+- Introduction: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_Introduction.html
+- Overview: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_Overview.html
+- The WinWrap Basic Engine: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_TheWinWrapBasicEngine.html
+  - Script Editor user interface: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ScriptEditorUserInterface.html
+  - Considerations for use with Tungsten TotalAgility: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ConsiderationsfortheUsagewithKofaxTransformationModules.html
+- Get started: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_GetStarted.html
+  - XDocument: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_XDocument.html
+    - XDocument object model: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_XDocumentObjectModel.html
+    - XDocField object model: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_XDocFieldObjectModel.html
+  - Project: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_Project.html
+  - Script logic: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ScriptLogic.html
+    - Project script: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ProjectScript.html
+    - Class script: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ClassScript.html
+- script events sequence: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ServerScriptEvents.html
+  - Document separation: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_DocumentSeparation.html
+    - Standard Document Separation: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_StandardDocumentSeparation.html
+    - Trainable Document Separation (TDS): https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_TrainableDocumentSeparation.html
+  - Process documents: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ProcessDocuments.html
+    - Process project fields: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ProcessProjectFields.html
+    - Classification: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_Classification.html
+      - Classification online learning: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ClassificationOnlineLearning.html
+      - Reclassify documents via script: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ReclassifyDocumentsviaScript.html
+    - Extraction: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_Extraction.html
+      - Extraction events in class hierarchy: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ExtractionEventsinClassHierarchy.html
+      - Script Locator: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ScriptLocator.html
+      - OCR reread: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_OCRReread.html
+- Script application: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ScriptApplication.html
+  - Formatting: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_Formatting.html
+  - Line Item Matching Locator: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_LineItemMatchingLocator.html
+    - Match function: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_MatchFunction.html
+    - Finalize function: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_FinalizeFunction.html
+    - Decimal separator detection: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_DecimalSeparatorControl.html
+  - Classification Locator information: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ClassificationAdditionalInformation.html
+  - Advanced Despeckle image cleanup: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_AdvancedDespeckleImageCleanup.html
+    - AddBlobRule: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_AddBlobRule.html
+    - AddBlobRule2: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_AddBlobRule2.html
+    - DetectBlobs: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_DetectBlobs.html
+    - RemoveBlobs: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_RemoveBlobs.html
+    - DetectAndRemoveBlobs: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_DetectAndRemoveBlobs.html
+    - BlobCount: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_BlobCount.html
+    - GetBlob: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_GetBlob.html
+    - CscBlobInfo: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_CscBlobInfo.html
+  - Project resources: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ProjectResources.html
+  - Dynamically load DLLs in script: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_DynamicallyLoadDLLsinScript.html
+    - Create a registration-free COM DLL and manifest file: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_CreateaRegistrationFreeCOMDLLandManifestFile.html
+    - Place the DLL: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/t_PlacetheDLL.html
+    - Invoke the assembly: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_InvoketheAssembly.html
+- Script samples: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ScriptSamples.html
+  - Access DPI: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_AccessDPI.html
+  - Access preprocessed zone images of a Advanced Zone Locator: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_AccessPreprocessedZoneImagesofanAdvancedZoneLocator.html
+  - Bar Code Locator sample to improve recognition: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_BarCodeLocatorSample.html
+  - Classification by blackness for single classes: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ClassificationbyBlacknessforSingleClasses.html
+  - Classification by graphical lines: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ClassificationbyGraphicalLines.html
+  - Database lookup in specific columns: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_DatabaseLookupinSpecificColumns.html
+  - Database lookup with an Associative Search Database: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_DatabaseLookupwithanAssociativeSearchDatabase.html
+  - Fuzzy database filtering: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_DatabaseLookupwithFiltering.html
+  - Use table detection results: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_UseTableDetectionResults.html
+  - Dynamically suppress orientation detection for full page OCR: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_DynamicallySupressOrientationDetectionforFullPageOCR.html
+  - Filter with an Associative Search Database: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_FilterwithanAssociativeSearchDatabase.html
+  - Reclassify if classification result has a specific value: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_ReclassifyifClassificationResultHasaSpecificValue.html
+  - Skip Layout Classification for second page: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_SkipLayoutClassificationAfterSecondPage.html
+  - Use a script variable to set field confidence: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_UseaScriptVariabletoSetFieldConfidence.html
+  - Use locator results for Standard Document Separation: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_UseLocatorResultsforStandardDocumentSeparation.html
+  - Database queries using native script objects: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/ScriptDocumentation/c_HowToRunDatabaseQueriesUsingNativeTransformationScriptObjects.html
+- Getting help with Tungsten Automation products: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/All_Shared/shared_c_gettinghelp.html
+  - Get the product version: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/ScriptDocumentation/All_Shared/shared_t_GetProductVersion.html

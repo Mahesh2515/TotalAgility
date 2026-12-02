@@ -1,0 +1,65 @@
+# Documentation index: TotalAgilityStudio help (part 2)
+
+Tungsten TotalAgility 2026.4. The official table of contents of this help set, each entry with its public page URL. Root: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/
+
+    - Add a rule: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rparule.html
+    - Add a condition: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpacondition.html
+    - Add a True/false condition: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpatrueflasecondition.html
+    - Add a Sub process: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpasubprocess.html
+    - Add an Email node: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpaemail.html
+    - Add a Generative AI activity: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpagenerativeAI.html
+    - Add a Loop: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpaloopp.html
+    - Add an RPA activity: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpanode.html
+    - Add a Design: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpadesign.html
+    - Add an Expression activity: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpaexpression.html
+    - Add an Azure blob storage export activity: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpaazureblobstorageexport.html
+    - Add a PDF generation activity: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpapdfgeneration.html
+    - Add a Document conversion activity: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpadocconversion.html
+    - Add an End node: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpaendnode.html
+    - Add key data: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpakeydata.html
+    - Add or update a collaboration note: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpacollaborationote.html
+  - Try a workflow solution: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpatryaworkflowsol.html
+  - Debug a workflow solution: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpadebugwfsol.html
+  - Manage a workflow: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpamanagewf.html
+  - Modify a workflow solution in TotalAgility Advanced Studio: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpamodifywfsol.html
+  - Export a workflow: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpaexportworkflow.html
+  - Import a workflow: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/RPA/t_rpaimportworkflow.html
+- AI Agent: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/c_aiagentintro.html
+  - Log on to AI Agent: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentlogon.html
+  - AI Agent user interface: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/c_aiagentuserInterface.html
+  - AI Agent workflow designer: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/c_aiagentdesigner.html
+  - Work with AI Agent workflow elements: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentworkwithelements.html
+  - Create an AI Agent workflow: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentcreateworkflow.html
+    - Provide AI Agent details: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentdetails.html
+    - Create variables: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentcreatevariables.html
+    - Update the workflow settings: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagenteditsettings.html
+  - Configure AI Agent workflow: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentconfigworkflow.html
+    - Add a rule: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentrule.html
+    - Add a True/false condition: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagenttrueflasecondition.html
+    - Add a Sub process: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentsubprocess.html
+    - Add an Email node: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentemail.html
+    - Add a Generative AI activity: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentgenerativeAI.html
+    - Add a Loop: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentloop.html
+    - Add an RPA activity: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentrpanode.html
+    - Add a Design: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentdesign.html
+    - Add a Classification activity: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentclassification.html
+    - Add an Extraction activity: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentextraction.html
+    - Add an Expression activity: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentexpression.html
+    - Add a custom service: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentcustomservice.html
+    - Add an End node: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentendnode.html
+    - Add key data: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentkeydata.html
+    - Add or update a collaboration note: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentcollaborationote.html
+  - Try a workflow solution: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagenttryaworkflowsol.html
+  - Debug a workflow solution: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentdebugsol.html
+  - Manage a workflow: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentmanage.html
+  - Modify a workflow solution in TotalAgility Advanced Studio: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentmodifywfsol.html
+  - Publish a workflow solution: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentpublishsolution.html
+  - Export a workflow: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentexportworkflow.html
+  - Import a workflow: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/AIAgent/t_aiagentimportworkflow.html
+- Business Data: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/Businessdata/c_businessdata.html
+  - Log on to Business Data: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/Businessdata/t_logonbusinessdata.html
+  - Manage Business Data: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/Businessdata/t_managebusinessdata.html
+- Import: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/Import/c_import.html
+  - Log on to Import: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/Import/t_logontotalagilityimport.html
+  - Import a TotalAgility Studio package: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/Import/t_importtaappspackage.html
+- Settings: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TotalAgilityStudio/TotalAgility_studio_help/c_settings.html

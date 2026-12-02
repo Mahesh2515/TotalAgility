@@ -1,0 +1,11 @@
+# Never commit tenant content, credentials or local copies of vendor documentation
+tenant-profile.local.md
+docs-local/
+*.session.json
+session.json
+__pycache__/
+*.pyc
+.DS_Store
+exports/
+*.xpdl.local
+dist/

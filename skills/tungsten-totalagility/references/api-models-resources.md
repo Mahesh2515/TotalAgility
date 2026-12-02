@@ -1,0 +1,64 @@
+# API model classes: resources
+
+Tungsten TotalAgility 2026.4. Generated from the official API documentation. One line per class: `Class` [namespace under Agility.Sdk.Model]: Property (type), ...
+
+- `AvailableResources` [resources]: AvailableTeamResources (ResourceAvailabilityCollection); OnLoanResources (OnLoanResourceAvailabilityCollection)
+- `CalendarAuditLogEntry` [resources]: Date (DateTime); Description (string); ModifiedDate (DateTime); ResourceName (string)
+- `CalendarAuditLogEntryCollection` [resources]: no properties listed
+- `CalendarAuditLogFilter` [resources]: FromDate (DateTime); ResourceIdentity (ResourceIdentity); ToDate (DateTime)
+- `CaseParticipant` [resources]: Category (CategoryIdentity); EmailAddress (string); EndDate (DateTime); Name (string); Password (string); StartDate (DateTime)
+- `CaseParticipant2` [resources]: Category (CategoryIdentity); ChangePasswordOnNextLogon (bool); EmailAddress (string); EndDate (DateTime); IsLockedOut (bool); LastModifiedDate (DateTime); Name (string); Password (string); PersonaIdentity (PersonaIdentity); PhoneNumber (string); StartDate (DateTime)
+- `Delegate` [resources]: CreatedBy (ResourceIdentity); CreationDate (DateTime); Delegatee (ResourceIdentity); Delegator (ResourceIdentity); EndDate (DateTime); LastModifiedBy (ResourceIdentity); LastModifiedDate (DateTime)
+- `DelegateInfo` [resources]: CreatedBy (ResourceIdentity); CreationDate (DateTime); Delegatee (ResourceIdentity); Delegator (ResourceIdentity); EndDate (DateTime); LastModifiedBy (ResourceIdentity); LastModifiedDate (DateTime); Overwrite (bool)
+- `DelegateInfoCollection` [resources]: no properties listed
+- `DelegationOptions` [resources]: EndDate (DateTime); Overwrite (bool)
+- `DynamicResourceInfo` [resources]: DynamicResourceAsXml (string); NoOfResourcesLeft (int)
+- `LdapResource` [resources]: Deleted (string); Email (string); ErrorText (string); LdapFullPath (string); LdapName (string); LdapResourceType (string); ResourceId (string)
+- `LdapResourceCollection` [resources]: no properties listed
+- `LdapSynchonizationErrors` [resources]: CriticalError (bool); ErrorXml (string); Successful (bool)
+- `LdapSynchronizationData` [resources]: DeactivateUser (bool); DefaultSecurityLevel (short); DisplayNameField (string); ErrorXml (string); Password (string); Port (int); ServerName (string); SetCategoryAccess (bool); UserName (string); UseSecuredConnection (bool)
+- `LdapSynchronizationResult` [resources]: CriticalError (bool); CriticalErrorText (string); ErrorXML (string); LatestSequenceChangedNumber (string); Successful (bool)
+- `LdapSynchronizationSettings` [resources]: DeactivateUser (bool); DefaultSecurityLevel (short); DisplayNameField (string); LastSequenceChangeNumber (string); Password (string); Port (int); ReferralChase (bool); ResourceName (string); ServerName (string); SetCategoryAccessLists (bool); UserName (string); UseSecuredConnection (bool)
+- `LoggedOnUser` [resources]: LastAccessTime (DateTime); LastActiveTime (DateTime); LogOnProtocol (LogOnProtocol); Resource (ResourceIdentity); SessionId (string); UserId (string)
+- `LoggedOnUserCollection` [resources]: no properties listed
+- `NetTimeForResource` [resources]: TimeAvailableForWork (TimePeriod); TimeFreeForWorkAllocation (TimePeriod)
+- `NoteIdentity` [resources]: Id (string)
+- `NoteIdentityCollection` [resources]: no properties listed
+- `OnLoanResourceAvailability` [resources]: Duration (TimePeriod); IndividualActivityCount (int); IndividualWorkLoad (TimePeriod); ResourceIdentity (ResourceIdentity); TimeAvailable (TimePeriod)
+- `ResourceAccess` [resources]: AccessType (short); PermissionType (short); ResourceIdentity (ResourceIdentity)
+- `ResourceActivityFilter` [resources]: ActivityName (string); ProcessIdentity (ProcessIdentity); ResourceIdentity (ResourceIdentity); ResourcesIncluded (short); UseActivityName (bool); UseProcessId (bool)
+- `ResourceAvailability` [resources]: IndividualActivityCount (int); IndividualWorkLoad (TimePeriod); ResourceIdentity (ResourceIdentity); TimeAvailable (TimePeriod)
+- `ResourceAvailabilityCollection` [resources]: no properties listed
+- `ResourceExtensionField` [resources]: FieldType (short); Id (string); Name (string); Value (object)
+- `ResourceFilter` [resources]: CategoryIdentity (CategoryIdentity); OrderByName (bool); ResourceIdentity (ResourceIdentity); ResourceType (short); SearchText (string); UseSecurityLevel (bool); UseSkillLevel (bool)
+- `ResourceFilter2` [resources]: CategoryIdentity (CategoryIdentity); GetResourcesInSubcategories (bool); GetRuntimeResources (bool); GroupResourceIdentity (ResourceIdentity); OrderByName (bool); ResourceIdentity (ResourceIdentity); ResourceType (short); SearchText (string); SecurityLevelMax (short); SkillLevelMax (short); SkillLevelMin (short); UseSecurityLevel (bool); UseSkillLevel (bool)
+- `ResourceIconSettings` [resources]: ExternalResourceIconUrl (Uri); GroupIconUrl (Uri); WorkerResourceIconUrl (Uri)
+- `ResourceIdentity` [resources]: Id (string); Name (string); ResourceType (short)
+- `ResourceIdentity2` [resources]: EmailAddress (string); Id (string); Name (string); ResourceType (short); UserId (string)
+- `ResourceIdentity2Collection` [resources]: no properties listed
+- `ResourceIdentityCollection` [resources]: no properties listed
+- `ResourceOnLoan` [resources]: DayOfWeek (short); DurationHours (short); DurationMins (short); EmailAddress (string); Identity (ResourceIdentity); OnLoanDate (DateTime); OnLoanToGroup (ResourceIdentity); Server (ServerIdentity); TotalDurationInMinutes (long)
+- `ResourceOnLoanCollection` [resources]: no properties listed
+- `ResourceProcessSkillLevel` [resources]: Comment (string); Identity (ResourceIdentity); LastModifiedDateTime (DateTime); Process (ProcessIdentity); SkillLevel (int); SkillLevelName (string)
+- `ResourceProcessSkillLevelCollection` [resources]: no properties listed
+- `ResourceSearchFilter` [resources]: Category (CategoryIdentity); CategoryResource (ResourceIdentity); Group (ResourceIdentity); SearchText (string); Server (ServerIdentity); Supervisor (ResourceIdentity)
+- `ResourceSummary` [resources]: Category (CategoryIdentity); EmailAddress (string); Identity (ResourceIdentity); ImageUrl (string); ManagerialLevel (short); NoteCount (int); ProfilePictureName (string); ResourceImageUrl (Uri); SecurityLevel (int); SkillLevelMax (int); SkillLevelMin (int); UserId (string)
+- `ResourceSummaryCollection` [resources]: no properties listed
+- `ResourceTimeFilter` [resources]: FromDate (DateTime); OnLoanGroupResourceIdentity (ResourceIdentity); ResourceIdentity (ResourceIdentity); ToDate (DateTime); UseOnLoanGroupResourceId (bool)
+- `SkillLevelHistory` [resources]: Comment (string); DateModified (DateTime); Identity (ResourceIdentity); LastModifiedBy (ResourceIdentity); Process (ProcessIdentity)
+- `SkillLevelHistoryCollection` [resources]: no properties listed
+- `Subordinate` [resources]: EmailAddress (string); Identity (ResourceIdentity); ManagerialLevel (short); Server (ServerIdentity)
+- `SubordinateCollection` [resources]: no properties listed
+- `SubordinateFilter` [resources]: GetIndirectSubordinates (bool); IncludeUser (bool); UseGroupSubordinates (bool); UseManualWorkAllocationExclusion (bool)
+- `SubordinateFilter2` [resources]: CategoryIdentity (CategoryIdentity); GetIndirectSubordinates (bool); IncludeUser (bool); ManagerialLevel (short); UseCategory (bool); UseGroupSubordinates (bool); UseManagerialLevel (bool); UseManualWorkAllocationExclusion (bool)
+- `SupervisorFilter` [resources]: CategoryIdentity (CategoryIdentity); ManagerialLevel (short); ResourceIdentity (ResourceIdentity)
+- `UpdatedCaseParticipant` [resources]: Category (CategoryIdentity); ChangePasswordOnNextLogon (bool); EmailAddress (string); EndDate (DateTime); Identity (ResourceIdentity); IsLockedOut (bool); LastModifiedDate (DateTime); Name (string); Password (string); PasswordChanged (bool); PersonaIdentity (PersonaIdentity); PhoneNumber (string); StartDate (DateTime)
+- `WorkPatternAuditLogEntry` [resources]: Date (DateTime); DayOfWeek (short); DayOfWeekName (string); Description (string); ResourceName (string); WorkPatternName (string)
+- `WorkPatternAuditLogEntryCollection` [resources]: no properties listed
+- `WorkPatternAuditLogFilter` [resources]: FromDate (DateTime); ResourceIdentity (ResourceIdentity); ToDate (DateTime); WorkPatternIdentity (WorkPatternIdentity)
+- `WorkPatternIdentity` [resources]: Id (string); Name (string)
+- `WorkPatternIdentityCollection` [resources]: no properties listed
+- `WorkerGroupResource` [resources]: AssociatedResources (ResourceIdentityCollection); WorkAllocationRule (WorkAllocationRuleIdentity)
+- `WorkerGroupResource2` [resources]: WorkAllocationRule (WorkAllocationRuleIdentity)
+- `WorkerResource` [resources]: EndDate (DateTime); FixedCostRate (double); ManagerialLevel (short); Password (string); PasswordChanged (bool); StartDate (DateTime); VariableCostPeriod (short); VariableCostRate (double); WorkingCategory (CategoryIdentity); WorkingGroup (ResourceIdentity)
+- `WorkerResource2` [resources]: ChangePasswordOnNextLogon (bool); EndDate (DateTime); FixedCostRate (double); GitUserSettings (GITUserSettings); IsLockedOut (bool); LockedOutDateTime (DateTime); ManagerialLevel (short); Password (string); PasswordChanged (bool); PersonaIdentity (PersonaIdentity); PhoneNumber (string); StartDate (DateTime); VariableCostPeriod (short); VariableCostRate (double); WorkAllocationRule (WorkAllocationRuleIdentity); WorkingCategory (CategoryIdentity); WorkingGroup (ResourceIdentity)

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>Nested topic page</title></head>
+<body>
+<nav role="toc"><ul><li><a href="a.html">Should not appear</a></li></ul></nav>
+<article id="outer">
+  <h1>Outer topic</h1>
+  <p>Text before the nested article.</p>
+  <article id="inner-one">
+    <h2>First sub-topic</h2>
+    <p>Inside the first nested article.</p>
+  </article>
+  <p>Text after the first nested article must be kept.</p>
+  <article id="inner-two">
+    <h2>Second sub-topic</h2>
+    <ul><li>Item one</li><li>Item two</li></ul>
+  </article>
+  <p>Closing text of the outer topic.</p>
+</article>
+<footer>Footer text outside the articles.</footer>
+</body>
+</html>

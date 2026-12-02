@@ -1,0 +1,159 @@
+# Glossary (part 2)
+
+Tungsten TotalAgility 2026.4. Distilled from the official documentation; every topic ends with its source pages.
+
+## Contents
+
+- Glossary, part 2 (Record continued to XPath)
+
+## Glossary, part 2 (Record continued to XPath)
+- **Record** (continued): the page adds ISO and ICA definitions of a record as evidence of business activity.
+- **Refresh page rendition action**: refreshes page renditions on a form and enables/disables rendition buttons.
+- **Regular expressions**: System data option for expressions used in forms and validators.
+- **Reporting tags**: process tag letting Tungsten Analytics for TotalAgility filter reports.
+- **Resource**: a person who interacts with the system to do work.
+- **Resource Process Skill Level**: Workspace Resources option assigning process skills to resources dynamically.
+- **Resource availability**: Workspace Resources option for the global calendar and personal working patterns.
+- **Resource tree control**: form control showing resources as a tree.
+- **Resources**: menu to create workers and groups.
+- **Response profile**: extra text sent with user input to guide how the LLM responds.
+- **Retention policy**: system setting defining retention period and number of versions kept before automatic removal.
+- **Roles**: users are assigned roles, roles are assigned activities.
+- **SLA threshold**: time relative to expected duration when status turns Amber or Red on the work queue.
+- **Scan**: manual activity scanning one or more documents, and its generated form.
+- **Scan create new job form**: form creating a new job for a capture-enabled process.
+- **Scan/VRS profiles**: Capture option for scan settings.
+- **Script**: sequence of instructions in a language such as Visual Basic or Java.
+- **Script activity**: automatic activity running scripts (e.g. build email content, save user details to a file).
+- **Secure secret storage**: system settings option to store keys, integration credentials and connection strings in Azure Key Vault, AWS Secrets Manager and similar.
+- **Security role**: role with users and a security token.
+- **Security tokens**: restrict which application areas and data users can access.
+- **Seed**: value making generative AI results more consistent across repeats (not guaranteed).
+- **Separation**: arranging pages into documents.
+- **Separation profiles**: Capture option for separating documents and placing them in folders during scanning.
+- **Server Cluster**: set of Content Transformation Servers assigned to an activity for low latency.
+- **Server variables**: global variables usable by any process.
+- **Service Layer**: Data Layer extension providing automatic stateless services.
+- **Service Level Agreement (SLA)**: SLA status indicator colors Red, Amber, Green, Black and Purple on the work queue.
+- **Session lock timeout**: inactivity period after which the session is locked behind an overlay; unlock needs re-authentication; no data lost.
+- **Session timeout form**: form telling the user the session timed out with a log-in link.
+- **SharePoint**: Integration option for SharePoint on-premise or online sites.
+- **SharePoint add item activity**: adds a document to a library, subfolder or list root.
+- **SharePoint create folder activity**: creates a folder in a SharePoint integration site.
+- **SharePoint create site activity**: creates a site in a SharePoint integration site.
+- **SharePoint delete item activity**: deletes a document or folder.
+- **SharePoint get document activity**: gets a copy of or checks out a document.
+- **SharePoint move item activity**: moves an item within the same site.
+- **SharePoint uploader activity**: uploads a document to a document library.
+- **Shared projects**: projects with classification, separation and extraction settings, all editable; Transformation Designer projects are stored as a Document Group and Extraction Group project.
+- **Shortcut**: change a command's hotkey (single or double key).
+- **SignDoc**: Integration option for digital signature capture and verification.
+- **SignDoc activity**: gets documents digitally signed in a process.
+- **Simple Object Access Protocol**: standard XML format for remote procedure calls.
+- **Site**: set of forms forming a business solution.
+- **Skill level process ratio**: Workspace Resources option for skill-level ratios (resource-specific review) and sampling ratios (process-centric review percentage).
+- **Skin**: a view of a process chosen by evaluating the skin rule.
+- **Sleep activity**: delays a job for a set period.
+- **Solution rollback**: roll back a solution if a package import fails.
+- **Start node**: marks the process start; required in every process.
+- **State**: stages a process moves through (e.g. Order Arrived to Invoice Paid).
+- **State event identifier**: variable identifying the task while it changes state; reports the latest state, records all events.
+- **Static resources**: resource fixed on an activity at design time.
+- **Status**: job filter criterion (e.g. Finished, Suspended).
+- **Style sheets**: User interface option to upload a custom style sheet for themes.
+- **Sub Folder Consolidation**: formerly batch merging.
+- **Sub Folder Creation**: formerly batch splitting.
+- **Subjob**: reusable process started by a main process activity; must complete before the main process resumes.
+- **Summary control**: form control summarizing a resource's work for the day.
+- **Supervisor**: landing page showing team work and case work involving the team.
+- **Supporting info activity**: generates contextual job information to help users.
+- **Suspended**: jobs that can be manually reactivated.
+- **Synchronization activity**: joins parallel paths where only one parallel activity must complete.
+- **Synchronous**: process property running the job automatically in memory on a single thread for performance.
+- **System**: menu for global system settings.
+- **System data**: menu for server variables, regular expressions, lookups, document templates, currency codes, checklist templates, checklist items and work types.
+- **System query**: query showing automatic and manual task workload.
+- **System settings**: System menu option for server-level settings (database, scheduler, cache, thread pools).
+- **System tasks**: automatic system tasks such as Archive Jobs.
+- **System variables**: read-only process variables giving job information (job creator, job ID).
+- **TCM**: Integration option for Tungsten Communications Manager servers.
+- **TCM compose activity**: generates and distributes communication documents from TCM templates.
+- **TCM control**: form control to generate TCM documents interactively.
+- **TCM distribute activity**: distributes TCM documents later via print, email, portal or SignDoc; cloud tenants can use an on-premise TCM.
+- **TCM pack activity**: extracts documents from a TCM pack.
+- **Tag**: free text making an item easier to find.
+- **Target due date**: when an activity is due relative to target duration or milestone.
+- **Target duration**: expected time for a process or activity.
+- **Task Worker**: landing page of activities assigned directly to the user.
+- **Temperature**: controls creativity of generated text; higher means riskier, more varied output.
+- **Terminated**: job stopped before completing.
+- **Terminated awaiting associated case completion**: terminated associated job waiting for the case.
+- **Terminated awaiting associated jobs completion**: terminated case waiting for associated jobs.
+- **Test data**: menu on ordinary, automatic and subjob activities with advanced workflow rules to configure how the activities are executed.
+- **Test plan**: process-testing option holding test cases and presenting results.
+- **Test script**: process-testing option adding actions and assertions.
+- **Test suite**: process-testing option running test plans for one or more artifacts.
+- **Testing**: main menu option to create test plans for synchronous and non-synchronous processes, case definitions, case fragments and business rules.
+- **Themes**: colors, fonts and logo giving forms a consistent look.
+- **Thread pool**: the definition given describes a shared computer or processor (see Gaps).
+- **Thumbnail viewer control**: shows thumbnails of documents in the Web Capture control.
+- **Tile control**: dashboard control showing a query total compactly.
+- **Time Categories**: Workspace Resources option grouping resource time (overtime, loaned time).
+- **To Do**: Workspace menu for the work queue, reassigning and manual allocation.
+- **Toolbar control**: groups buttons in one control.
+- **Toolbox**: panel with tools for building processes.
+- **TotalAgility Cloud**: fully managed cloud-hosted TotalAgility.
+- **TotalAgility OAuth clients**: external application calling TotalAgility REST APIs with OAuth, using client ID and secret key to request an access token.
+- **TotalAgility SDK JSON payload**: utility generating JSON payloads to call SDK methods as RESTful services.
+- **TotalAgility Studio**: suite for citizen developers to configure processes and capture items.
+- **TotalAgility Studio - AI Agent**: web environment for customizable workflows using an AI provider.
+- **TotalAgility Studio - Classification**: simplified Transformation Designer for editing existing classification groups.
+- **TotalAgility Studio - DocAI**: web environment to build a basic capture-enabled workflow with fields and validators.
+- **TotalAgility Studio - Rules**: modify and unlock a decision tree business rule created in Advanced Studio.
+- **TotalAgility Studio - Skins**: create skins from existing Advanced Studio process templates.
+- **TotalAgility Studio - Workflow**: one-click generation of a workflow solution (process, forms, work type, queries, dashboard).
+- **Track variable changes**: process property recording variable values before and after each activity.
+- **Transaction**: execution of an activity in a process instance.
+- **Transfer activity**: moves documents or folders between two TotalAgility servers.
+- **Transformation Designer**: tool for shared, document or classification group projects (classification, separation, extraction).
+- **Transformation Server**: server for performance-heavy tasks including transformation.
+- **Transformation Server Cluster**: dedicated servers for high-priority activities.
+- **Translation**: translate form text elements into other languages.
+- **Triggers**: user-defined conditions that start responses to avoid deadline, cost or duration breaches.
+- **True path**: decision property for the True branch.
+- **Tungsten AI**: Tungsten Automation's AI service.
+- **Tungsten Cloud**: Tungsten Automation SaaS hosting environment on Microsoft Azure.
+- **Tungsten Export Connector**: Windows utility with connectors to enterprise applications.
+- **Update control action**: reloads results of Work queue, Job list and System queries.
+- **Update control properties action**: sets properties of Tile, Work queue, Job list and Workload controls dynamically.
+- **User interface**: main menu option for modeling, generating and previewing forms.
+- **User sessions**: system setting showing system session IDs and user sessions.
+- **Validation**: manual activity validating document and folder fields, and its form.
+- **Validation expression**: rules on a control constraining type and range of input.
+- **Variable value assertion**: test assertion on variable values (parent job, embedded process, sub jobs, case variables, server variables).
+- **Variables**: map-local parameters whose values are per job.
+- **Verification**: manual activity verifying document and folder fields, and its form.
+- **Visual Basic Script**: script based on Visual Basic.
+- **Web Capture**: form capture control (formerly an Atalasoft control).
+- **Web Clients**: user, administrator and Transformation Designer.
+- **Web Service**: programmable units reachable over internet or intranet.
+- **Web service activity**: interacts with internet web services.
+- **Web service references**: Integration option holding details of an existing web service.
+- **Whitelist**: system setting listing web service URLs and database connection strings TotalAgility may use for web service calls or SQL queries.
+- **Work allocation rules**: prioritize a resource's work by activity, process, state, work type and more; can target a resource or group (e.g. Backroom Staff).
+- **Work queue**: personal to-do list for operational staff.
+- **Work queue automation**: business rule type letting end users request automation or reassignment of tasks.
+- **Work queue query**: query that displays a user's work queue.
+- **Work types**: supplementary information associated with a process to help staff take and complete tasks.
+- **Workflow**: menu to design processes, case definitions, business rules and skins.
+- **Workflow rules**: conditions for completing an activity (which resources, in what order).
+- **Working days**: days jobs run when a business calendar is used.
+- **Working hours**: hours jobs run when a business calendar is used.
+- **Workload control**: shows system query results on workload.
+- **Workspace**: web app for working on activities, cases and processes, managing work and resources, and administration.
+- **XML activity**: manipulates XML documents without third-party components.
+- **XML expression**: expression identifying a section of an XML document.
+- **XML schemas**: define structure, content and semantics of XML documents.
+- **XPDL**: XML Process Definition Language, a Workflow Management Coalition standard for exchanging processes between workflow products.
+- **XPath**: path expression selecting XML elements, e.g. `//number`.
+Sources: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/AdvancedStudio/All_Shared/r_glossary.html

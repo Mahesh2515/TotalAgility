@@ -1,0 +1,61 @@
+{
+  "_about": "Example outline for 'python scripts/ta.py new --outline <this file>'. It writes an XPDL 2.1 file and sends nothing. Keys starting with _ are notes for people; ta.py does not read them. Field names follow 'ta.py new --help'.",
+  "_sources": "Mapping facts from findings/as-deploy-system-1.md, topics 'Import: overview, file types, size limit' and 'XPDL to TotalAgility mapping'.",
+  "_verified": "A hand-written file with manual steps, one role and variables has been imported once. A file written from this outline has not been imported. The gateway and sub-process parts follow the documented mapping only; they are NOT verified by an import.",
+  "_mapping_notes": [
+    "XPDL: versions 2.0 or 2.1, SIMPLE conformance class only.",
+    "Participants (Role) at process level become a Fixed Role.",
+    "Activity with no performer / system performer / unknown type: Synchronization node; unknown resource assigned to Everyone group.",
+    "Extended Attributes / References: Not supported (activity settings do not travel; configure them in Studio after import).",
+    "Gateways XOR/OR: Branching rules; AND split/join become branching rules with condition TRUE; only simple gateways.",
+    "Transitions without condition: Condition TRUE; 'otherwise'/'default' becomes default, else last processed transition.",
+    "Subflow ASYNCHR / SYNCHR: CNJ / CSJ; self-reference, package ref or partial detail becomes Synchronization node.",
+    "Variable types are XPDL BasicType values. STRING and BOOLEAN were in the one imported file. BasicType data fields: Time and Reference become String.",
+    "Version absent: 1.0 (released) or 0.1 (saved) by publication status."
+  ],
+  "category": "Expense_Claims_Example",
+  "processes": [
+    {
+      "id": "Expense_Claim_Review",
+      "name": "Expense Claim Review",
+      "description": "Example only: an employee claim is checked, then paid or returned.",
+      "roles": ["Claim Checker", "Approver"],
+      "variables": [
+        { "id": "ClaimAmount", "type": "FLOAT", "_status": "FLOAT was not in the imported file" },
+        { "id": "EmployeeName", "type": "STRING" },
+        { "id": "Approved", "type": "BOOLEAN" }
+      ],
+      "steps": [
+        { "id": "Check", "name": "Check claim", "role": "Claim Checker" },
+        { "id": "Approve", "name": "Approve claim", "role": "Approver" },
+        {
+          "id": "Decide",
+          "gateway": "exclusive",
+          "_status": "gateway: follows the documented mapping, not verified by an import",
+          "branches": [
+            { "to": "Pay", "condition": "Approved = true" },
+            { "to": "Return", "default": true }
+          ]
+        },
+        {
+          "id": "Pay",
+          "name": "Pay claim",
+          "subprocess": "Payment_Run",
+          "execution": "SYNCHR",
+          "_status": "sub-process: follows the documented mapping, not verified by an import",
+          "next": "End"
+        },
+        { "id": "Return", "name": "Return claim", "role": "Claim Checker", "next": "End" }
+      ]
+    },
+    {
+      "id": "Payment_Run",
+      "name": "Payment Run",
+      "description": "Example only: the sub-process called by Pay claim.",
+      "roles": ["Finance"],
+      "steps": [
+        { "id": "Release", "name": "Release payment", "role": "Finance" }
+      ]
+    }
+  ]
+}

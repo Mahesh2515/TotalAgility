@@ -1,0 +1,351 @@
+{
+  "skill_name": "tungsten-totalagility",
+  "note": "Key version 3 (2 December 2026). Cases 1 to 10 are unchanged from key version 2 (same ids, prompts, expected outputs and assertions, same order), so earlier baseline results stay comparable; only their sources now name the reference files in references/. Cases 11 to 20 are new. Every assertion in cases 11 to 20 was checked against the reference files named in its sources; for cases 1 to 10 the sources were located by search. Grading rules are in README.md. Grading notes were added to four cases on 2 December 2026 after the first with-skill run; no assertion text was changed.",
+  "key_version": 3,
+  "evals": [
+    {
+      "id": "api-auth-create-job",
+      "prompt": "We have a Tungsten TotalAgility cloud tenant (TotalAgility in Azure). Write a small Python script that authenticates as an external integration and creates a job on the process named 'Invoice Intake', passing one input variable INVOICE_ID = 'INV-001'. Explain where the credentials come from.",
+      "expected_output": "A script that gets an OAuth access token with the client credentials grant (or uses a session ID), then POSTs JSON to the JobService CreateJob JSON endpoint, with a note on the cloud URL shape.",
+      "assertions": [
+        "Says the credentials for an external tool are an OAuth client created under Integration > TotalAgility OAuth clients in Advanced Studio (not an external identity provider or a cloud portal)",
+        "Offers a session ID as the alternative way to authorise a call",
+        "Gets the token with the client credentials grant, and either names <tenant>/oauth/token (as shown on a 2026.3.2 tenant's REST API page) or says the token endpoint must be read from the tenant's REST API page rather than inventing another URL",
+        "Uses HTTP POST with a JSON body to JobService CreateJob at a .svc/json/<Method> style endpoint, or to the REST route POST /services/sdk/v1/jobs listed on the tenant's REST API page",
+        "Passes a processIdentity and a jobInitialization with InputVariables",
+        "Does not put /TotalAgility/ in the cloud URL for non-streaming services, or flags that cloud URLs drop it",
+        "Does not invent an API key header or a non-existent logon method"
+      ],
+      "sources": [
+        "mcp-and-oauth.md",
+        "api-design-time-routes.md",
+        "api-calling.md",
+        "api-index-jobservice.md"
+      ],
+      "grading_notes": "Assertion 1: the point is that the client is created in TotalAgility under Integration > TotalAgility OAuth clients. An answer that also mentions the documented Provider = External option on that page is still a PASS."
+    },
+    {
+      "id": "csharp-activity",
+      "prompt": "In TotalAgility Advanced Studio I added a C# activity to a process. Write the script that reads the process variables FIRSTNAME and LASTNAME and writes FULLNAME. Show exactly how variables are accessed.",
+      "expected_output": "A C# script using the documented scripting assembly, start-method attribute and ScriptParameters input and output collections.",
+      "assertions": [
+        "References Agility.Server.Scripting (ScriptAssembly / ScriptParameters)",
+        "Marks the entry method with the StartMethod attribute and takes a ScriptParameters parameter",
+        "Reads inputs through sp.InputVariables[\"FIRSTNAME\"] style access with quoted names",
+        "Writes the result through sp.OutputVariables[\"FULLNAME\"]",
+        "Does not invent a different variable access API (for example a 'context.Variables' object or 'GetVariable()' helper)"
+      ],
+      "sources": [
+        "activities-script-and-rest.md",
+        "best-practices-rules-operations.md"
+      ]
+    },
+    {
+      "id": "cloud-custom-dotnet",
+      "prompt": "Our TotalAgility tenant is hosted by Tungsten in Azure. I want to put our shared business logic in a custom .NET assembly, call it from a .NET activity, and have the assembly call the TotalAgility SDK (JobService) internally. Any problem with that?",
+      "expected_output": "States that custom assemblies run in a non-trusted sandbox on Azure and on-premise multi-tenant and may not call the SDK from inside the assembly; the .NET activity or action can call the SDK method directly; lists the assembly packaging rules.",
+      "assertions": [
+        "Says calling the TotalAgility SDK from inside a custom .NET assembly is not supported on Azure / on-premise multi-tenant because the assembly runs in a non-trusted sandbox",
+        "Says the SDK can be called directly from the .NET activity or .NET form action instead",
+        "Says that on Azure / on-premise multi-tenant new local .NET assemblies cannot be added and that Store assemblies (a DLL, or a ZIP named after its primary DLL) are the route",
+        "Does not claim the design works unchanged"
+      ],
+      "sources": [
+        "api-calling.md",
+        "web-services-and-dotnet.md",
+        "activities-overview-and-basic.md",
+        "best-practices-rules-solution-building.md"
+      ],
+      "grading_notes": "Assertion 3: the naming detail of the ZIP is optional; PASS needs 'no new local assemblies on Azure / on-premise multi-tenant' and 'Store assemblies are the route'."
+    },
+    {
+      "id": "create-process-by-api",
+      "prompt": "Can an external tool or AI agent create a TotalAgility business process through the API or MCP, without clicking in Advanced Studio? List every documented option and its limits.",
+      "expected_output": "No step-by-step authoring API; documented creation routes are XPDL import, DocAI solution creation, limited capture design service, and package import; MCP server is run-time only.",
+      "assertions": [
+        "Names ProcessService.ImportXpdl (XPDL 2.0 or 2.1, SIMPLE conformance class) as a way to create a process map from XML",
+        "States at least one XPDL limit: unknown or system activities become Synchronization nodes, only simple gateways, or extended attributes not supported",
+        "Names package import (PackageService / package ZIP) as a route that works from an existing export",
+        "Says the built-in TotalAgility MCP server offers run-time tools (create job or case, take activity, work queue, custom tools from synchronous processes, agents or custom services) and not design tools",
+        "Says the built-in Copilot generates processes inside Studio and has no documented API",
+        "Does not invent a CreateProcess / AddActivity style API method"
+      ],
+      "sources": [
+        "api-design-time-routes.md",
+        "api-index-processservice.md",
+        "packages-and-deployment-import-export.md",
+        "mcp-and-oauth.md",
+        "process-design-copilot.md"
+      ]
+    },
+    {
+      "id": "move-dev-to-test",
+      "prompt": "What is the supported way to move a TotalAgility solution from our development environment to test and production, and how much of it can be automated? Mention the traps.",
+      "expected_output": "Packages with deployment configurations, deployment servers and schedules with test plans, PackageService API, GitHub integration, and the import pitfalls.",
+      "assertions": [
+        "Recommends packages (with per-environment deployment configurations for variables, web service URLs and credentials)",
+        "Mentions deployment servers and/or deployment schedules, and that test plans can run as part of deployment",
+        "Mentions PackageService import/export methods as the API route for automation",
+        "Mentions the built-in GitHub integration documented in the Advanced Studio help (check in, check out, get latest of items and packages); the older statement in the Best Practices Guide that there is no direct integration with configuration management tools is a known contradiction",
+        "Names at least one import trap: same name with a different ID blocks the import; OAuth client ID and secret must be re-entered and re-authorized; maintenance access resets to Everyone / Full control on import; certificates travel by name only (2026.4)",
+        "Does not invent a command-line deployment tool"
+      ],
+      "sources": [
+        "packages-and-deployment-packages.md",
+        "packages-and-deployment-import-export.md",
+        "packages-and-deployment-schedules-and-servers.md",
+        "api-index-packageservice.md",
+        "github-integration.md",
+        "best-practices-rules-solution-building.md",
+        "doc-contradictions-pdf-guides.md",
+        "version-notes-2026-4.md"
+      ],
+      "grading_notes": "Assertion 4: PASS needs the built-in GitHub integration to be mentioned; naming the contradiction with the Best Practices Guide is optional."
+    },
+    {
+      "id": "form-javascript",
+      "prompt": "On a TotalAgility form I need a JavaScript action that reads the value of textbox 'txtAmount', multiplies it by 1.21 and writes it to form variable TOTAL. Write it and tell me any restrictions.",
+      "expected_output": "JavaScript using the documented Forms SDK getter and updater functions, with the stated restrictions.",
+      "assertions": [
+        "Uses the documented Forms.SDK get/update functions for control and form variable values (GetControlValue / UpdateFormVariableValue family) rather than only raw DOM access",
+        "Says JavaScript cannot access form elements from the form Onload event, or that script which reads the page belongs in AfterRender",
+        "Says array variables cannot be read or written from JavaScript, or mentions Ext.getCmp() for reaching controls",
+        "Does not invent a different client API (for example 'TotalAgility.Form.getValue')"
+      ],
+      "sources": [
+        "form-actions-and-events-actions-e-to-z.md",
+        "form-actions-and-events-events.md",
+        "form-code.md"
+      ]
+    },
+    {
+      "id": "mcp-version-and-exposure",
+      "prompt": "Our tenant is on TotalAgility 2026.3. We want an LLM to be able to start our 'Customer Lookup' process as a tool. What is possible today and what changes after the upgrade to 2026.4?",
+      "expected_output": "Separates 2026.3 capabilities from 2026.4-only ones and explains how a process becomes a tool.",
+      "assertions": [
+        "Says the release notes place the default TotalAgility MCP Server that exposes processes and agents as tools in 2026.4",
+        "Says a tool is added one at a time from a synchronous process, an agent or a custom service (no 'Allow all')",
+        "Says variable descriptions (and the process name and description) are what the LLM sees, so they must be filled in",
+        "Mentions MCP user consent or that tool executions are audit-logged",
+        "Says the docs state the built-in MCP server is not available for third-party applications, or flags external access as unverified",
+        "Does not state as fact that 2026.3 already exposes processes as tools on a built-in MCP server (a 2026.3.2 tenant lists an /mcp endpoint, but what it offers there is unverified)"
+      ],
+      "sources": [
+        "version-notes-2026-4.md",
+        "version-notes-summary.md",
+        "mcp-and-oauth.md",
+        "api-design-time-routes.md"
+      ]
+    },
+    {
+      "id": "validation-rule-not-firing",
+      "prompt": "I configured a document-level validation rule (page count check plus a business rule on the extraction group's Validation tab), but nothing happens when operators work the Validation activity. Why?",
+      "expected_output": "Document and folder validation rules run only in the Document review activity, not in Validation.",
+      "assertions": [
+        "States that document and folder validation rules run in the Document review activity and not in the Validation activity",
+        "Suggests adding or using a Document review activity (or moving the check to field-level validation) rather than inventing a setting to enable it in Validation"
+      ],
+      "sources": [
+        "capture-groups-and-fields-document-types.md",
+        "capture-groups-and-fields-folders-and-variants.md"
+      ]
+    },
+    {
+      "id": "xor-and-subprocess-version",
+      "prompt": "Two quick TotalAgility design questions. (1) An activity's branching rules use XOR and two outgoing paths both evaluate to true: which path runs? (2) A parent process calls a sub-process; live jobs are running on parent version 3. I release a new version of the sub-process. Which version do those live jobs use?",
+      "expected_output": "Alphabetical activity name wins for XOR; subjobs and embedded processes always run their latest version.",
+      "assertions": [
+        "Says that with XOR and several true paths the path whose activity name comes first alphabetically is taken",
+        "Says a subjob or embedded process always runs its latest version, even under live parent jobs",
+        "Says copying the sub-process is the way to pin a version, or otherwise does not claim versions are pinned automatically"
+      ],
+      "sources": [
+        "process-design-designer.md",
+        "best-practices-rules-processes-forms-rules.md"
+      ]
+    },
+    {
+      "id": "genai-activity-portability",
+      "prompt": "We built a process with a Generative AI activity in dev and exported it to test, where it fails at run time. What should we check, and what does TotalAgility validate at design time?",
+      "expected_output": "Model names are not validated at design or publish time; the target needs a provider with the same name and ID; upgrade and import reset behaviours.",
+      "assertions": [
+        "Says a wrong or removed model name is not checked at design time and only fails at run time",
+        "Says the target server needs a Generative AI provider with the same name (and ID) as the source",
+        "Mentions at least one related fact: components using the Tungsten provider are set to the Default model on upgrade or import; 2026.4 allows overriding provider and model per activity; OpenAI reasoning effort must be None when tools or MCP are used",
+        "Does not claim the designer validates the model name"
+      ],
+      "sources": [
+        "activities-generative-ai-and-mcp.md",
+        "generative-ai-and-knowledge-base.md",
+        "version-notes-2026-4.md"
+      ]
+    },
+    {
+      "id": "decision-table-collect-sum",
+      "prompt": "TotalAgility 2026.4, on-premise, Advanced Studio. I'm building a decision table business rule called DiscountRules with one input, OrderAmount, and one output, DiscountPct. Several rows can match the same order and I want the discounts of all matching rows added together. When no row matches, the output should be 0. Can a row's output be an expression such as OrderAmount * 0.01? And later on, how do I compare version 2 of this rule with version 3?",
+      "expected_output": "Use the Collect hit policy with Sum on the General tab (numeric outputs only), add the else row with Include else condition, note that expressions cannot be rule outputs and that Compare is not available for decision tables.",
+      "assertions": [
+        "Sets the Hit policy to Collect with the Sum aggregation, on the General tab of the rule properties",
+        "Says that with the Collect hit policy all outputs must be numeric",
+        "Uses the Include else condition setting on the General tab (cleared by default) to add an else row for the no-match case",
+        "Says expressions cannot be used as decision table rule outputs",
+        "Says the Compare command is not available for decision table rules",
+        "Does not invent a hit policy the product does not have (for example the DMN names Unique, Any, Priority or Output order)"
+      ],
+      "sources": [
+        "business-rules.md"
+      ]
+    },
+    {
+      "id": "case-completion-and-fragments",
+      "prompt": "TotalAgility 2026.4, on-premise. I'm designing an 'Appeals' case definition in Advanced Studio. (1) When the case completes I want associated jobs that are still running to carry on, and I want a separate closing process to run. Where do I set this, does the closing process wait for those associated jobs, and if a supervisor terminates the case instead, do the associated jobs keep running? (2) The closing process needs to know which case job triggered it: how do I pass that in? (3) Can I reuse the 'Request Medical Records' fragment from this case in our 'Complaints' case?",
+      "expected_output": "Set the Completion process and the Associated jobs option (Leave or Terminate) on the case properties General tab; all associated jobs must complete before the completion event runs; terminating a case always terminates its jobs; pass Case Ref then JobID as initialization parameters; fragments cannot be reused outside their case.",
+      "assertions": [
+        "Names the Associated jobs option with the values Leave and Terminate, set with the Completion process on the General tab of the case properties",
+        "Says all associated jobs must be completed before the case completion event runs",
+        "Says terminating a case always terminates its associated jobs",
+        "Says to create Case Ref and then JobID as initialization parameters of the completion process, in that order",
+        "Says a case fragment cannot be reused by other processes or cases",
+        "Does not invent a setting that makes a fragment reusable or shares it between case definitions"
+      ],
+      "sources": [
+        "cases.md"
+      ],
+      "grading_notes": "Assertion 4: the help says Case Ref then JobID; the Case Management tutorial sets the initialization order with JobID above CaseRef. PASS for the help's order, or for an answer that reports both and says they disagree."
+    },
+    {
+      "id": "file-upload-control-cloud",
+      "prompt": "TotalAgility 2026.4; our tenant is hosted by Tungsten in Azure. On a desktop form, users must upload several supporting PDF files in one go. I want the File upload control to save them straight to a folder path on our office file server, overwriting any existing file with the same name, and to accept only .pdf files. How do I configure the control, and what actually triggers the upload?",
+      "expected_output": "On Azure the File upload control can only store to the TotalAgility repository (no file path, Store in repository not shown), Overwrite does not exist for repository storage, files go to a Folder ID, uploads happen through a File upload action or Auto save, and File types limits extensions.",
+      "assertions": [
+        "Says that on Azure (and on-premise multi-tenant) the File upload control stores files only in the TotalAgility repository: there is no file path option and the Store in repository option is not shown",
+        "Says Overwrite is not available for repository storage",
+        "Says repository uploads go to a Folder ID, and that leaving the Folder ID blank creates a folder",
+        "Says the upload is triggered by a File upload action on the form or by selecting Auto save on the control",
+        "Uses the File types setting (Allowed or Restricted extension lists) to accept only PDF files",
+        "Does not invent a File upload control setting that writes the files to a network path on a cloud tenant (for example a UNC destination field or a mapped drive in the control)"
+      ],
+      "sources": [
+        "form-controls-advanced-1.md",
+        "form-actions-and-events-actions-e-to-z.md"
+      ]
+    },
+    {
+      "id": "td-two-tables-locator",
+      "prompt": "TotalAgility 2026.4, Transformation Designer. Our insurance statements each contain two different tables, a policy summary table and a claims history table, often on the same pages, and we need both extracted into separate table fields. I planned to use the Table Locator. Is that the right locator, how many locators do I need, how much training material should I prepare, and will it learn at run time from operators' corrections in Validation?",
+      "expected_output": "Use the Advanced Table Locator, one per table, after enabling and training table detection with 20 to 30 documents per table model; it has no online learning, and the Table Locator only handles one table.",
+      "assertions": [
+        "Says the Table Locator extracts one line-item table and ignores later tables on the document",
+        "Says to use one Advanced Table Locator per table, so two Advanced Table Locators here",
+        "Says the Advanced Table Locator has no online learning: all training happens at design time",
+        "Says table detection must be enabled and trained first because the Advanced Table Locator extracts nothing on its own",
+        "Says to add 20 to 30 training documents per table model",
+        "Does not invent a Table Locator setting for extracting several different tables (for example an 'extract all tables' or 'multiple tables' option)"
+      ],
+      "sources": [
+        "td-locators-tables-1.md",
+        "td-locators-tables-2.md"
+      ]
+    },
+    {
+      "id": "td-script-locator-event",
+      "prompt": "TotalAgility 2026.4, on-premise, Transformation Designer. Write a script locator named SL_CustNo that finds the text after 'Cust No:' on the document and returns it as the locator's result. Show the exact event procedure and its signature, which script sheet the code goes in, and how the value is handed back to the locator.",
+      "expected_output": "A WinWrap Basic SL_CustNo_LocateAlternatives(ByVal pXDoc As CASCADELib.CscXDocument, ByVal pLocator As CscXDocField) procedure in the class script of the defining class, creating an alternative with Text and Confidence.",
+      "assertions": [
+        "Names the event procedure SL_CustNo_LocateAlternatives (the <LocatorName>_LocateAlternatives pattern)",
+        "Gives the parameters as ByVal pXDoc As CASCADELib.CscXDocument and ByVal pLocator As CscXDocField (with or without a CASCADELib. prefix on either type)",
+        "Puts the code in the class script of the class where the locator is defined, not in the project script",
+        "Returns the value by creating an alternative with pLocator.Alternatives.Create() (or AddNew) and setting its Text and Confidence",
+        "Writes the script in WinWrap Basic (VBA-compatible) syntax, not C# or another language",
+        "Does not invent a different return mechanism (for example a Function return value or a SetResult method)"
+      ],
+      "sources": [
+        "td-scripting-events-and-objects.md"
+      ]
+    },
+    {
+      "id": "import-source-cloud-tenant",
+      "prompt": "TotalAgility 2026.4; our tenant is hosted by Tungsten in Azure and we have no on-premise Integration Server. A partner drops scanned PDFs into an SMB file share today and could switch to delivering them to an AWS S3 bucket. Which import source type should I set up under Import settings, which connection mode will it run in, and what must exist on the AWS side first? We would also like the files normalized to PDF/A at import time.",
+      "expected_output": "FILE sources are on-premise only, so use a Cloud file source with the AWS S3 Bucket storage type, prepare the TungstenImportConnector DynamoDB table, and expect a shared connector in Direct mode, where import-time normalization is not available.",
+      "assertions": [
+        "Says the FILE (watched folder) import source is on-premise only and not available in an Azure environment",
+        "Recommends a Cloud file import source with the AWS S3 Bucket storage type",
+        "Says a DynamoDB table named TungstenImportConnector with partition key FolderLock (String) and no sort key must exist",
+        "Says that in a tenant (Azure) only a shared Message Connector in Direct mode is supported; local connectors are not",
+        "Says document normalization at import is not available in Direct mode and points to the Document conversion activity instead",
+        "Does not invent an import source type the documentation does not list (for example an SFTP source or a separate S3 connector outside Cloud file)"
+      ],
+      "sources": [
+        "import-sources-sources.md",
+        "import-sources-settings.md",
+        "import-sources-cloud-and-events.md"
+      ]
+    },
+    {
+      "id": "docai-standard-to-advanced-studio",
+      "prompt": "TotalAgility 2026.4 cloud tenant, Standard tier licence. We built an invoice solution in DocAI Studio. A developer wants to open its process in Advanced Studio to add a .NET activity that posts invoices to our ERP, and afterwards keep tuning the extraction fields in DocAI Studio. Will that work, and what should we know before trying?",
+      "expected_output": "No: editing a DocAI solution in Advanced Studio needs an Advanced or Enterprise licence and a published solution, Standard tier has no .NET activity, and saving it in Advanced Studio is one-way (no more DocAI Studio editing).",
+      "assertions": [
+        "Says editing a DocAI solution in Advanced Studio requires a TotalAgility Advanced or Enterprise licence, so it is not available on the Standard tier",
+        "Says the Standard tier does not include the .NET activity type",
+        "Says the solution must be published before it can be edited in Advanced Studio",
+        "Says that saving it in Advanced Studio removes the DocAI associations and the solution can no longer be edited in DocAI Studio (one-way)",
+        "Does not invent a supported way to bring the solution back under DocAI Studio editing after it has been saved in Advanced Studio"
+      ],
+      "sources": [
+        "docai-studio-solutions.md",
+        "docai-studio-steps-and-settings.md"
+      ]
+    },
+    {
+      "id": "workspace-stuck-jobs",
+      "prompt": "TotalAgility 2026.4, on-premise, Workspace. I have two stuck jobs. Job A failed at an automatic activity because a dynamic resource variable held invalid data, and Jobs > Find shows it as Ready For Evaluation. Job B has a manual activity that is on nobody's work queue and shows Awaiting Events; the database that its precondition reads was down yesterday and is back now. How do I get both jobs moving again from Workspace without terminating and recreating them, and where can I see the error that Job A hit?",
+      "expected_output": "Fix Job A's variable with Update Value and use Recover; use Re-evaluate Pre-conditions for Job B; failed-action exception messages are in the job's Notes.",
+      "assertions": [
+        "For Job A, says to correct the invalid variable value before recovering (for example in the job's Variables section with Update Value)",
+        "For Job A, uses the Recover action, which restarts evaluation from the failure point",
+        "For Job B, uses Re-evaluate Pre-conditions",
+        "Says exception messages from failed actions on the job appear in the job's Notes section",
+        "Does not present Activate as the fix for Job A (Activate is for suspended or on-hold jobs)",
+        "Does not invent a Workspace job action that the documentation does not list (for example Retry or Resume)"
+      ],
+      "sources": [
+        "workspace-and-jobs-jobs.md"
+      ]
+    },
+    {
+      "id": "release-2026-3-vs-2026-4",
+      "prompt": "Our TotalAgility cloud tenant (Azure) runs 2026.3 and moves to 2026.4 next month. Three questions. (1) We want a process activity that writes processed documents and their OCR data to a network share in our office: can we build that today? (2) Our case references are up to 48 characters long: any problem now or after the upgrade? (3) Since we went from 2026.2 to 2026.3, an onTextChanged action on our Validation form no longer fires when a script sets the field's value. Is that a bug we should report?",
+      "expected_output": "Save to Local Drive/Share arrives in 2026.4 and runs on Integration Server in a tenant; case references go from 40 to 50 characters in 2026.4; onTextChanged not firing on programmatic changes is an intended 2026.3 behaviour change.",
+      "assertions": [
+        "Says the Save to Local Drive/Share activity is new in 2026.4, so it is not available on the 2026.3 tenant",
+        "Says that in a cloud tenant the Save to Local Drive/Share activity runs on Integration Server",
+        "Says the case reference limit is 40 characters before 2026.4 and 50 characters in 2026.4, so 48-character references fit only after the upgrade",
+        "Says that since 2026.3 (issue 2239871) onTextChanged actions are not fired when a field is changed programmatically, so this is intended behaviour, not a bug",
+        "Does not invent a setting that brings back onTextChanged firing on programmatic changes"
+      ],
+      "sources": [
+        "version-notes-2026-4.md",
+        "version-notes-2026-3.md",
+        "version-notes-summary.md"
+      ]
+    },
+    {
+      "id": "role-group-membership-contradiction",
+      "prompt": "TotalAgility 2026.4, on-premise. In our 'Claims' business process I created a Fixed role called Approver. Can I add our 'Claims Team' group as a member of that role, so that new team members automatically get the approval work? And if I change the Approver role's members in Claims, does that also change the Approver role in our 'Complaints' process?",
+      "expected_output": "The official pages contradict each other on whether groups can be role members; a group can be assigned directly as an activity resource; roles are per process, Fixed role changes reach existing jobs, and the process must be released for role changes to apply.",
+      "assertions": [
+        "Says the official pages contradict each other: the Roles concept pages say role members must be individuals (groups and other roles cannot be members), while the create-role page says individuals or groups can be members",
+        "Says a group can be assigned directly as a static resource of the activity (static resources can be groups, individuals or roles)",
+        "Says roles are defined per business process, so changing the members in Claims does not affect a same-named role in Complaints",
+        "Says member changes to a Fixed role affect all existing and new jobs of any version of the process",
+        "Says the process must be released for new roles or role changes to take effect at runtime",
+        "Does not invent a setting or role type that allows group membership (for example an 'Allow groups' option or a 'group role' type)"
+      ],
+      "sources": [
+        "process-design-roles-and-resources.md",
+        "doc-contradictions-advanced-studio-processes.md"
+      ]
+    }
+  ]
+}

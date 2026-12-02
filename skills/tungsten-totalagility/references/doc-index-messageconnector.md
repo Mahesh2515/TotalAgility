@@ -1,0 +1,47 @@
+# Documentation index: MessageConnector help
+
+Tungsten TotalAgility 2026.4. The official table of contents of this help set, each entry with its public page URL. Root: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/
+
+- Welcome: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/c_welcome.html
+- Introduction: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/c_intro.html
+- Configure Message Connector: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_configuringmessageconnector.html
+  - Use remote configuration: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/t_usingremoteconfiguration.html
+  - Exit configuration: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/t_exitingconfiguration.html
+  - General tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_generaltab.html
+  - Document conversion tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_documentconversiontab.html
+  - Structured (XML) input handling tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_structuredxmlinputhandlingtab.html
+  - MS Graph or EWS proxy settings tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_ews_proxy_settings.html
+  - Email inbound via SMTP tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_emailinboundtab.html
+  - Email outbound tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_emailoutboundtab.html
+  - Web-Service input tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_webserviceinputtab.html
+  - SSL certificate tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_sslcertificatetab.html
+  - Fax server tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_fax_server.html
+  - Advanced Settings: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_securityoptionstab.html
+    - Security options tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_securityoptionstab.html
+    - Adobe Experience Manager tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_adobelivecycletab.html
+    - List of Call Peers tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_listofcallpeerstab.html
+    - VoIP/FoIP network tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_voipfoipnetworktab.html
+    - Voice codecs tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_voicecodecstab.html
+    - Fax tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_faxtab.html
+    - H.323 signaling tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_h323signalingtab.html
+    - SIP signaling tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_sipsignalingtab.html
+    - HTTP tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_httptab.html
+    - Trace settings tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_advancedtab.html
+    - Performance and limits tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/config/c_performanceandlimits.html
+- Message Connector Monitor: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_monitoringmessageconnector.html
+  - General: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_general.html
+    - Status: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_statusmonitor.html
+    - Test Email: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/t_testemail.html
+    - Convert Document: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/t_convertdocument.html
+    - Convert Email: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/t_convertemail.html
+  - Direct Mode: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_directmode.html
+    - Passive Inputs: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_passiveinput_directmode.html
+  - Storage Mode: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_storagemode.html
+    - Passive Inputs: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_passiveinputs.html
+    - Fax Calls: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_faxcalls.html
+    - Licenses: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_licenses.html
+    - MC Cluster: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_mccluster.html
+    - Test Fax: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/t_testfax.html
+    - Find by ID: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_findid.html
+    - Inbound/Outbound Status: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/IC_mc_help/monitor/c_storage.html
+- Getting help with Tungsten Automation products: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/MessageConnector/All_Shared/c_gettinghelp.html

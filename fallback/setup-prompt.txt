@@ -1,0 +1,40 @@
+SOURCE: <path to tungsten-totalagility zip>
+(Alternative: a git URL of the totalagility-skill repository may be given on the SOURCE line instead.)
+
+Set up the tungsten-totalagility Agent Skill in this workspace. Follow these steps in order.
+Rules for the whole task: do not contact any TotalAgility tenant, do not log in anywhere, do not
+download anything except the SOURCE above, do not push or publish anything, do not install
+packages, never create symbolic links. Never ask for, accept or store a password, token,
+session ID or client secret.
+
+1. Read the SOURCE line. If it is still the text in angle brackets, ask me for the path and stop.
+2. Work out which harness you are: GitHub Copilot, Claude Code or Codex. If unsure, ask me.
+   Skills folder in this workspace: .github/skills (Copilot), .claude/skills (Claude Code),
+   .agents/skills (Codex). Only if I say "for all my projects", use the home-folder one instead:
+   ~/.copilot/skills, ~/.claude/skills or ~/.agents/skills.
+3. Check for Python 3 by trying python3, python and py.
+   - ZIP and Python: read tungsten-totalagility/install.py from the ZIP (extract only that file
+     to a temporary folder) and run it with: --from-zip and the ZIP path; --harness copilot,
+     claude or codex; --target and the workspace root (or --personal in place of --target).
+     Delete the temporary folder afterwards.
+   - Git URL and Python: clone it to a temporary folder, then run install.py from the clone
+     with --harness and --target the workspace root (or --personal).
+   - No Python: unzip to a temporary folder with the tools this machine has, then copy only the
+     folder tungsten-totalagility/ so it lands directly inside the skills folder.
+4. Verify and show me the evidence: the installed folder has SKILL.md, references/INDEX.md and
+   INSTALLED-VERSION.txt; print the version line. With Python, run
+   python scripts/tta_find.py XOR from inside the installed folder and show the first lines.
+   Then tell me how to confirm the skill is listed: Copilot - type /skills in the chat;
+   Claude Code - start a new session and ask which skills are available; Codex - start a new
+   session. Say plainly that a new chat or session is needed before the skill shows.
+5. Create tenant-profile.local.md in the workspace root from assets/tenant-profile-template.md
+   in the installed folder. Ask me at most six short questions: TotalAgility version,
+   deployment type, licence tier, environment names, naming rules, design standards. Put each
+   answer in place of the template's angle-bracket placeholder; where I skip a question,
+   replace the placeholder with "not set". Make sure .gitignore in the workspace lists
+   tenant-profile.local.md (add the line if missing; append only, no need to ask).
+6. If this workspace cannot load Agent Skills, offer to append fallback/copilot-instructions-snippet.md
+   (from the installed folder) to .github/copilot-instructions.md, or fallback/AGENTS-snippet.md
+   to AGENTS.md. Append only, never overwrite, and ask me before touching a file that exists.
+7. Finish with a five-line report: what was installed where; the version; what you verified;
+   what you could not verify; the one next step for me.

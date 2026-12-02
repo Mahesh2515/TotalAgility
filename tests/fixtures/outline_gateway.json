@@ -1,0 +1,30 @@
+{
+  "category": "Outline_Test",
+  "processes": [
+    {
+      "name": "Request Review",
+      "id": "Request_Review",
+      "roles": ["Reviewer", "Approver"],
+      "variables": [{"id": "Approved", "type": "BOOLEAN"}, "Comment"],
+      "steps": [
+        {"id": "Check", "name": "Check request", "role": "Reviewer"},
+        {"id": "Decide", "name": "Approved?", "gateway": "exclusive", "branches": [
+          {"to": "Approve", "condition": "Approved = true"},
+          {"to": "Reject", "default": true}
+        ]},
+        {"id": "Approve", "name": "Approve", "role": "Approver", "next": "Split"},
+        {"id": "Reject", "name": "Reject", "role": "Reviewer", "next": "End"},
+        {"id": "Split", "gateway": "parallel", "branches": [{"to": "Notify"}, {"to": "Archive"}]},
+        {"id": "Notify", "name": "Notify", "role": "Reviewer", "next": "Join"},
+        {"id": "Archive", "name": "Archive", "subprocess": "Archive_Request", "execution": "SYNCHR", "next": "Join"},
+        {"id": "Join", "gateway": "parallel", "join": true, "next": "End"}
+      ]
+    },
+    {
+      "name": "Archive Request",
+      "id": "Archive_Request",
+      "roles": ["Reviewer"],
+      "steps": [{"id": "Store", "name": "Store request"}]
+    }
+  ]
+}

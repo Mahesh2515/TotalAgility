@@ -3,7 +3,7 @@ name: tungsten-totalagility
 description: Use when designing, building, reviewing, debugging, deploying or integrating Tungsten TotalAgility (formerly Kofax TotalAgility, KTA) solutions - business processes, activities, cases, business rules, forms and form actions, capture, extraction and classification groups, DocAI Studio, Transformation Designer projects, locators and scripts, Generative AI, knowledge base and MCP features, web service, .NET and connector integrations, the TotalAgility SDK or REST API, packages, deployment and GitHub integration, Workspace jobs and work queues - or when a request names Advanced Studio, TotalAgility Studio, XPDL import or ta.py. Also use to check whether a TotalAgility feature exists in a given release (2026.1 to 2026.4) or on a cloud (Azure) tenant.
 compatibility: Works by reading files only. The optional helper scripts need Python 3 (standard library, no packages).
 metadata:
-  version: "0.1.0"
+  version: "0.1.2"
   totalagility-baseline: "2026.4"
   notes-checked: "2026-12-02"
 ---
@@ -132,6 +132,30 @@ command may be `python3` or `py` on some machines.
 
 Use the matching template from `assets/` for the output.
 
+### Create a process (workflow) on a tenant: use the API, not the browser
+When the user asks to create, import or export a process on a tenant, use `scripts/ta.py`
+in this skill folder. Do not open or click through Studio in a browser, and do not write
+your own HTTP calls: the script already holds the request shapes that worked.
+
+1. Write an outline file (JSON). Start from `assets/xpdl-outline-example.json` (small) or
+   `assets/skill-factory-outline-example.json` (approvals, decisions, automatic placeholder
+   steps). Keep activity names at 40 characters or fewer. Use made-up data.
+2. `python scripts/ta.py new --outline <file>.json` writes the XPDL file. Nothing is sent.
+3. `python scripts/ta.py check`. If there is no valid session, ask the user to run
+   `python scripts/ta.py login <UserId> --base https://<tenant>` in their own terminal and
+   type the password there. Never handle the password yourself.
+4. `python scripts/ta.py import <file>.xpdl` prints the request. Show the user the process
+   names and the category, and ask for a go-ahead.
+5. Only after the user says to send it: add `--send`. Report every "Created" line and the
+   "Category confirmed" or "Category NOT confirmed" line exactly as printed.
+6. `python scripts/ta.py export "<process name>"` reads it back as proof.
+
+Limits to state up front: the import gives plain manual steps, automatic placeholder steps,
+exclusive gateways, roles and variables. Activity settings, forms, a parallel gateway together
+with a sub-process call (refused once on a 2026.3 tenant) and everything else are done by a
+person in Studio. `python scripts/ta.py --help` and `python scripts/ta.py new --help` list
+every command and the outline format.
+
 ### Design a process
 1. Confirm version, deployment type and licence tier (ground rule 3).
 2. Fill `assets/process-design-sheet.md`: trigger, roles, variables with types, activities,
@@ -254,8 +278,9 @@ The user reads the answer, not this skill:
 
 - Do not mention "the notes", "the references", a tenant profile or any file name of this
   skill. Cite the official page links instead.
-- Mention `scripts/ta.py` only when the user asks to script the API, and call it "the helper
-  script that comes with this skill". It is not a TotalAgility feature.
+- `scripts/ta.py` is "the helper script that comes with this skill", not a TotalAgility
+  feature. Use it whenever the user asks to create, import, export or list something on a
+  tenant; leave it out of answers that are only about how the product works.
 - If the user gave the version or deployment type, use it and do not restate it as an
   assumption. If they did not, add one closing line that says what you assumed.
 - If the task has a reason why the user's current or planned setup will not work, say that

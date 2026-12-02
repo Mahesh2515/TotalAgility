@@ -24,7 +24,7 @@ Examples (use "py" in place of "python3" on Windows):
   python3 install.py --harness claude --personal
   python3 install.py --harness claude --target . --uninstall
   python3 install.py --export        (writes dist/tungsten-totalagility-skill-<version>.zip)
-  python3 install.py --from-zip tungsten-totalagility-skill-0.1.1.zip --harness codex --target .
+  python3 install.py --from-zip tungsten-totalagility-skill-0.1.2.zip --harness codex --target .
 
 Exit codes:
   0  done (or nothing to do)

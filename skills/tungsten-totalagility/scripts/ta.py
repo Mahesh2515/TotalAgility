@@ -438,7 +438,13 @@ def cmd_import(args):
     missing = [n for n in processes if n not in after]
     for name in processes:
         if name in after:
-            print("Created: %s (version %s) in category %s" % (name, after[name], package_name))
+            print("Created: %s (version %s)" % (name, after[name]))
+    if any(n in after for n in processes):
+        if package_name.lower() in {n.lower() for n in list_category_names(client)}:
+            print("Category confirmed on the tenant: %s" % package_name)
+        else:
+            print("Category NOT confirmed: '%s' is not in the tenant's category list. The processes "
+                  "exist; open TotalAgility Designer to see where they landed." % package_name)
     if missing:
         die("import returned, but these are NOT on the tenant: %s" % ", ".join(missing))
     return 0

@@ -171,6 +171,27 @@ Once the skill is listed, ask the agent in your own words. For example:
 
 The agent answers from the checked notes and ends with links to the official pages.
 
+## Create a workflow through the API (not the browser)
+
+The one file to use is `scripts/ta.py` inside the installed skill folder. Paste this into
+your coding agent, with your own description on the last line:
+
+```text
+Use the tungsten-totalagility skill. Create a TotalAgility process through the API with the
+skill's helper script scripts/ta.py. Do not use the browser or the Studio screens, and do not
+write your own HTTP calls. Follow the section "Create a process (workflow) on a tenant" in
+SKILL.md: write the outline file, run "ta.py new --outline", run "ta.py import" without
+--send and show me what it would create, then wait for my go-ahead before adding --send.
+I log in myself in my own terminal; never ask for my password.
+The process I want: <describe the steps, who does them and the decisions>
+```
+
+Before that, log in once in your own terminal (you type the password at the prompt):
+
+```text
+python scripts/ta.py login <UserId> --base https://<your-tenant>
+```
+
 ## The command line tool: ta.py
 
 `scripts/ta.py` inside the installed skill folder talks to the TotalAgility JSON SDK

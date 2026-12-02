@@ -158,6 +158,52 @@ copy the folder `tungsten-totalagility` so it sits directly inside:
    request texts, C# activity and form JavaScript skeletons, XPDL outline, test plan,
    deployment and design review checklists.
 
+## Use it: example requests
+
+Once the skill is listed, ask the agent in your own words. For example:
+
+- "Design a process for supplier onboarding with a review step and an exception path. We
+  are on a cloud tenant, TotalAgility 2026.4."
+- "Write the C# activity that reads FIRSTNAME and LASTNAME and sets FULLNAME."
+- "Which import source can I use for files on a cloud tenant?"
+- "Give me the checklist for moving this solution from development to test."
+- "Is the built-in MCP server available in 2026.3?"
+
+The agent answers from the checked notes and ends with links to the official pages.
+
+## The command line tool: ta.py
+
+`scripts/ta.py` inside the installed skill folder talks to the TotalAgility JSON SDK
+services. It needs only Python 3 and has no tenant address built in. Use `python3`,
+`python` or `py`, whichever your machine has.
+
+```text
+cd <skills folder>/tungsten-totalagility
+python scripts/ta.py login <UserId> --base https://<your-tenant>   # you type the password at the prompt
+python scripts/ta.py check                                         # is the saved session still valid?
+python scripts/ta.py list invoice                                  # processes whose name contains "invoice"
+python scripts/ta.py new "My Flow" "Check request" "Approve"       # writes My_Flow.xpdl, sends nothing
+python scripts/ta.py import My_Flow.xpdl                           # prints the request only
+python scripts/ta.py import My_Flow.xpdl --send                    # really imports it
+python scripts/ta.py export "My Flow"                              # saves the process to a file
+python scripts/ta.py logout                                        # ends the session, deletes the saved session file
+```
+
+- Set the address once with `--base` on login, or with the `TA_BASE` environment variable.
+- Every command that changes a tenant only prints what it would send. Add `--send` to send it.
+- The password is typed at the prompt and is never stored. The session ID is kept in
+  `<home>/.config/totalagility/session.json`; `TA_SESSION_FILE` moves it.
+- More commands: `call`, `package`, `process release`, `test plan`, `test suite`, `job`.
+  `python scripts/ta.py --help` lists them and says which have been run on a tenant and
+  which are unverified.
+- An imported XPDL file gives plain manual steps, roles and variables. Activity settings
+  specific to TotalAgility cannot travel in XPDL, and forms cannot be created through the SDK.
+- Exported files hold tenant content. Keep them out of shared drives and repositories.
+
+Other helpers in `scripts/`: `tta_find.py <term>` searches the notes,
+`package_inspect.py <zip>` lists what is inside an exported package, and
+`build_local_docs.py` builds a local text copy of the public documentation for your own reading.
+
 ## Check that it loaded
 
 Start a new chat or session after installing: harnesses read skills when a session starts.

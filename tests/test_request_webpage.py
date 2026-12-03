@@ -1,6 +1,7 @@
 """Offline tests: synthetic SDK responses and a loopback-only webpage server."""
 
 import contextlib
+import hashlib
 import http.client
 import json
 import sqlite3
@@ -35,12 +36,15 @@ class FakeSdk:
         self.inputs = []
         self.create_result = {"Id": "synthetic-job-001"}
         self.hide_notes = False
+        self.access_types = {0, 1}
 
     def send(self, service, method, **params):
         self.calls.append((service, method, params))
         if method == self.fail_method:
             raise SdkFailure(self.fail_message)
         if method == "GetProcessesSummary":
+            if params["processesSummaryFilter"]["AccessType"] not in self.access_types:
+                return []
             return [{"Id": PROCESS_ID, "Name": "Example request", "Version": 1}]
         if method == "GetProcessInitialization2":
             return {"InputVariables": self.inputs}
@@ -57,10 +61,10 @@ class FakeSdk:
         return sum(call[1] == method for call in self.calls)
 
 
-def example_app(folder, sdk=None):
+def example_app(folder, sdk=None, base="https://example.invalid"):
     sdk = sdk or FakeSdk()
     helper = SimpleNamespace(Client=lambda args: sdk, Fail=SdkFailure, EXIT_USAGE=2)
-    gateway = TotalAgility(helper, PROCESS_ID)
+    gateway = TotalAgility(helper, PROCESS_ID, base)
     return Application(gateway, SubmissionStore(Path(folder) / "submissions.sqlite3")), sdk
 
 
@@ -124,8 +128,107 @@ class SubmissionTests(unittest.TestCase):
         with self.assertRaises(AppError) as caught:
             self.app.submit(key, {**FIELDS, "details": "Changed"})
         self.assertEqual(caught.exception.status, 409)
-        self.assertEqual(caught.exception.job_id, "synthetic-job-001")
+        self.assertIsNone(caught.exception.job_id)
+        self.assertTrue(caught.exception.outcome_unknown)
         self.assertEqual(self.sdk.count("CreateJob"), 1)
+
+    def test_creation_only_user_can_submit_but_maintenance_only_user_cannot(self):
+        self.sdk.access_types = {1}
+        self.assertTrue(self.app.submit(str(uuid.uuid4()), FIELDS)["noteSaved"])
+        self.sdk.access_types = {0}
+        with self.assertRaises(AppError) as caught:
+            self.app.submit(str(uuid.uuid4()), FIELDS)
+        self.assertEqual(caught.exception.status, 503)
+        self.assertEqual(self.sdk.count("CreateJob"), 1)
+
+    def test_explicit_target_rejects_unsafe_urls_and_matches_normalized_base(self):
+        for base in (
+            "http://example.invalid", "https://", "https://example.invalid:bad",
+            "https://example.invalid:0", "https://user:example-only@example.invalid",
+            "https://example.invalid?other=tenant", "https://example.invalid/#fragment",
+        ):
+            with self.subTest(base=base), self.assertRaises(ValueError):
+                TotalAgility(self.app.gateway.helper, PROCESS_ID, base)
+        gateway = TotalAgility(self.app.gateway.helper, PROCESS_ID, "https://EXAMPLE.INVALID/")
+        self.assertEqual(gateway.ready()["processName"], "Example request")
+
+    def test_submission_keeps_one_client_when_saved_login_changes_midflight(self):
+        for switch_after in ("GetProcessInitialization2", "CreateJob"):
+            with self.subTest(switch_after=switch_after), tempfile.TemporaryDirectory() as folder:
+                app, original = example_app(folder)
+                other = FakeSdk()
+                other.base = "https://other.invalid"
+                current = [original]
+                factory = mock.Mock(side_effect=lambda args: current[0])
+                app.gateway.helper.Client = factory
+                send = original.send
+
+                def changing_send(service, method, **params):
+                    result = send(service, method, **params)
+                    if method == switch_after:
+                        current[0] = other
+                    return result
+
+                with mock.patch.object(original, "send", side_effect=changing_send):
+                    result = app.submit(str(uuid.uuid4()), FIELDS)
+                self.assertTrue(result["noteSaved"])
+                self.assertEqual(original.count("CreateJob"), 1)
+                self.assertEqual(original.count("AddJobNote"), 1)
+                self.assertEqual(original.count("GetJobNotes"), 1)
+                self.assertEqual(factory.call_count, 1)
+                self.assertEqual(other.calls, [])
+
+    def test_login_target_change_after_health_check_blocks_submission_before_sdk_calls(self):
+        self.app.gateway.ready()
+        other = FakeSdk()
+        other.base = "https://other.invalid"
+        self.app.gateway.helper.Client = lambda args: other
+        with self.assertRaises(AppError) as caught:
+            self.app.submit(str(uuid.uuid4()), FIELDS)
+        self.assertEqual(caught.exception.status, 503)
+        self.assertIn("different tenant", caught.exception.message)
+        self.assertEqual(other.calls, [])
+        self.assertEqual(self.sdk.count("CreateJob"), 0)
+        with contextlib.closing(sqlite3.connect(self.app.store.path)) as connection:
+            self.assertEqual(connection.execute("SELECT COUNT(*) FROM submissions").fetchone()[0], 0)
+
+    def test_fresh_same_tenant_login_is_loaded_for_next_submission(self):
+        refreshed = FakeSdk()
+        factory = mock.Mock(side_effect=[self.sdk, refreshed])
+        self.app.gateway.helper.Client = factory
+        self.app.submit(str(uuid.uuid4()), FIELDS)
+        self.app.submit(str(uuid.uuid4()), FIELDS)
+        self.assertEqual(self.sdk.count("CreateJob"), 1)
+        self.assertEqual(refreshed.count("CreateJob"), 1)
+        self.assertEqual(factory.call_count, 2)
+
+    def test_completed_job_cannot_replay_or_leak_into_another_tenant(self):
+        key = str(uuid.uuid4())
+        self.app.submit(key, FIELDS)
+        other = FakeSdk()
+        other.base = "https://other.invalid"
+        app, _ = example_app(self.folder.name, other, base=other.base)
+        with self.assertRaises(AppError) as caught:
+            app.submit(key, FIELDS)
+        self.assertEqual(caught.exception.status, 409)
+        self.assertIsNone(caught.exception.job_id)
+        self.assertNotIn("synthetic-job-001", caught.exception.message)
+        self.assertTrue(caught.exception.outcome_unknown)
+        self.assertEqual(other.count("CreateJob"), 0)
+
+    def test_legacy_journal_entries_without_tenant_identity_block_replay(self):
+        key = str(uuid.uuid4())
+        digest = hashlib.sha256(
+            json.dumps({"processId": PROCESS_ID, "fields": FIELDS}, sort_keys=True).encode("utf-8")
+        ).hexdigest()
+        self.app.store.begin(key, digest)
+        self.app.store.mark(key, "complete", "legacy-job-id")
+        with self.assertRaises(AppError) as caught:
+            self.app.submit(key, FIELDS)
+        self.assertEqual(caught.exception.status, 409)
+        self.assertIsNone(caught.exception.job_id)
+        self.assertTrue(caught.exception.outcome_unknown)
+        self.assertEqual(self.sdk.count("CreateJob"), 0)
 
     def test_note_failure_reports_partial_creation_and_does_not_retry_job(self):
         key = str(uuid.uuid4())
@@ -181,10 +284,10 @@ class SubmissionTests(unittest.TestCase):
         release = threading.Event()
         create = self.app.gateway.create_job
 
-        def delayed_create():
+        def delayed_create(client):
             entered.set()
             release.wait(timeout=3)
-            return create()
+            return create(client)
 
         self.app.gateway.create_job = delayed_create
         outcome = []

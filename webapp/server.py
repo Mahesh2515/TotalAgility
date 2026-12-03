@@ -65,19 +65,46 @@ def load_helper(path):
     return module
 
 
+def tenant_base(value):
+    parsed = urlsplit(value)
+    if (
+        parsed.scheme != "https" or not parsed.hostname or parsed.port == 0
+        or parsed.username is not None or parsed.password is not None
+        or parsed.query or parsed.fragment or any(char.isspace() for char in value)
+    ):
+        raise ValueError("Provide an HTTPS tenant base URL without credentials, query or fragment.")
+    return parsed._replace(netloc=parsed.netloc.lower(), path=parsed.path.rstrip("/")).geturl()
+
+
 class TotalAgility:
-    def __init__(self, helper, process_id):
+    def __init__(self, helper, process_id, base):
         self.helper = helper
         self.process_id = process_id.upper()
+        self.base = tenant_base(base)
 
-    def call(self, service, method, **params):
+    def connect(self):
         try:
-            # Reload the saved session on every call, so a local re-login takes effect.
             client = self.helper.Client(argparse.Namespace(onprem=False))
             if client.token:
                 raise AppError(503, "This app requires the helper's password-login session, not OAuth.")
-            if urlsplit(client.base).scheme != "https":
-                raise AppError(503, "The TotalAgility connection must use HTTPS.")
+            if tenant_base(client.base) != self.base:
+                raise AppError(
+                    503, "The saved login targets a different tenant. Log in to the configured "
+                    "tenant, or stop the app and explicitly configure the intended target."
+                )
+            return client
+        except self.helper.Fail:
+            LOGGER.warning("TotalAgility saved login is unavailable")
+            raise AppError(
+                503, "TotalAgility login is missing or expired. Run ta.py login in your terminal, "
+                "then check the connection again."
+            ) from None
+        except (OSError, ValueError, TypeError, KeyError) as error:
+            LOGGER.warning("TotalAgility connection/configuration failed (%s)", type(error).__name__)
+            raise AppError(503, "Cannot read the saved login or tenant target. Check the server setup.") from None
+
+    def call(self, client, service, method, **params):
+        try:
             return client.send(service, method, **params)
         except self.helper.Fail as error:
             LOGGER.warning("TotalAgility %s.%s failed", service, method)
@@ -91,9 +118,11 @@ class TotalAgility:
             LOGGER.warning("TotalAgility connection/configuration failed (%s)", type(error).__name__)
             raise AppError(503, "Cannot read the saved login or contact TotalAgility. Check the server setup.") from None
 
-    def ready(self):
+    def ready(self, client=None):
+        if client is None:
+            client = self.connect()
         processes = self.call(
-            "ProcessService", "GetProcessesSummary", processesSummaryFilter={"AccessType": 0}
+            client, "ProcessService", "GetProcessesSummary", processesSummaryFilter={"AccessType": 1}
         )
         if not isinstance(processes, list):
             raise AppError(502, "TotalAgility returned an invalid process list.")
@@ -103,7 +132,7 @@ class TotalAgility:
         if not isinstance(matches[0].get("Name"), str) or not isinstance(matches[0].get("Version"), (int, float)):
             raise AppError(502, "TotalAgility returned invalid workflow metadata.")
         initialization = self.call(
-            "ProcessService", "GetProcessInitialization2",
+            client, "ProcessService", "GetProcessInitialization2",
             processIdentity={"Id": self.process_id},
             initializationOptions={"EvaluateXmlExpressions": False, "IncludeSavedVersion": False},
         )
@@ -113,22 +142,22 @@ class TotalAgility:
             raise AppError(503, "This notes-based demo requires a workflow without initialization inputs.")
         return {"processName": matches[0]["Name"], "version": matches[0]["Version"]}
 
-    def create_job(self):
+    def create_job(self, client):
         result = self.call(
-            "JobService", "CreateJob",
+            client, "JobService", "CreateJob",
             processIdentity={"Id": self.process_id}, jobInitialization=None,
         )
         if not isinstance(result, dict) or not isinstance(result.get("Id"), str) or not result["Id"]:
             raise AppError(502, "CreateJob returned no usable job ID. Inspect TotalAgility before retrying.")
         return result["Id"]
 
-    def save_note(self, job_id, note):
+    def save_note(self, client, job_id, note):
         self.call(
-            "JobService", "AddJobNote",
+            client, "JobService", "AddJobNote",
             jobIdentity={"Id": job_id}, noteInfo={"NoteText": note, "TypeId": ""},
         )
         notes = self.call(
-            "JobService", "GetJobNotes", jobIdentity={"Id": job_id}, jobNoteFilter={}
+            client, "JobService", "GetJobNotes", jobIdentity={"Id": job_id}, jobNoteFilter={}
         )
         if not isinstance(notes, list) or not any(
             isinstance(item, dict) and item.get("NoteText") == note for item in notes
@@ -156,7 +185,11 @@ class SubmissionStore:
             ).fetchone()
             if row:
                 if row[0] != digest:
-                    raise AppError(409, "This request ID was already used with different input.", job_id=row[2])
+                    raise AppError(
+                        409, "This request ID was already used with different input or a different "
+                        "tenant target. Do not resubmit; inspect the original submission.",
+                        outcome_unknown=True,
+                    )
                 if row[1] == "complete":
                     return row[2]
                 raise AppError(
@@ -189,11 +222,15 @@ class Application:
         if str(parsed) != request_id or parsed.version != 4:
             raise AppError(400, "Idempotency-Key must be a canonical UUID version 4.")
         fields = validate_request(value)
+        client = self.gateway.connect()
         digest = hashlib.sha256(
-            json.dumps({"processId": self.gateway.process_id, "fields": fields}, sort_keys=True).encode("utf-8")
+            json.dumps(
+                {"tenantBase": self.gateway.base, "processId": self.gateway.process_id, "fields": fields},
+                sort_keys=True,
+            ).encode("utf-8")
         ).hexdigest()
         # Validate access and the input contract without making tenant changes.
-        self.gateway.ready()
+        self.gateway.ready(client)
         job_id = None
         started = False
         try:
@@ -201,13 +238,13 @@ class Application:
             if previous:
                 return {"jobId": previous, "noteSaved": True, "replayed": True}
             started = True
-            job_id = self.gateway.create_job()
+            job_id = self.gateway.create_job(client)
             self.store.mark(request_id, "job_created", job_id)
             note = (
                 "Web request\nSubmission: %s\nName: %s\nEmail: %s\n\nRequest details:\n%s"
                 % (request_id, fields["name"], fields["email"], fields["details"])
             )
-            self.gateway.save_note(job_id, note)
+            self.gateway.save_note(client, job_id, note)
             self.store.mark(request_id, "complete", job_id)
             return {"jobId": job_id, "noteSaved": True, "replayed": False}
         except AppError as error:
@@ -338,6 +375,8 @@ class Handler(BaseHTTPRequestHandler):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--base", required=True, type=tenant_base,
+                        help="Explicitly confirmed HTTPS tenant base URL; must match the saved login")
     parser.add_argument("--process-id", required=True, help="Exact existing workflow ID, not a category ID")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--helper", type=Path, default=DEFAULT_HELPER)
@@ -351,7 +390,7 @@ def main(argv=None):
         helper = load_helper(args.helper)
         folder = Path(os.environ.get("LOCALAPPDATA") or Path.home()) / "TotalAgilityRequestWebpage"
         store = SubmissionStore(folder / "submissions.sqlite3")
-        server = RequestServer(args.port, Application(TotalAgility(helper, args.process_id), store))
+        server = RequestServer(args.port, Application(TotalAgility(helper, args.process_id, args.base), store))
     except (OSError, ValueError, sqlite3.Error) as error:
         LOGGER.error("Cannot start the app (%s). Check paths, journal permissions, and port.", type(error).__name__)
         return 1

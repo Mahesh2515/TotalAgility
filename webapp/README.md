@@ -7,7 +7,8 @@ No SDK session ID, password, or token is sent to the browser.
 ## What Submit does
 
 1. Validates Name, Email, and Request details.
-2. Checks the exact configured workflow ID and confirms it has no initialization inputs.
+2. Checks the explicitly configured tenant, workflow ID and creation access, and confirms
+   the workflow has no initialization inputs.
 3. Calls `JobService.CreateJob` for that ID.
 4. Calls `JobService.AddJobNote` with the submitted fields and a submission ID.
 5. Calls `JobService.GetJobNotes` to verify the note before reporting success.
@@ -34,10 +35,11 @@ Enter the password only at the hidden terminal prompt. The helper manages its sa
 session; do not copy credentials into JavaScript, source files, command arguments, or
 `.env`. The root `.env` file is not automatically loaded by this app.
 
-Then start the backend, substituting the existing workflow's 32-character ID:
+Then explicitly confirm the intended tenant base URL and existing workflow's
+32-character ID when starting the backend:
 
 ```powershell
-python ".\webapp\server.py" --process-id "YOUR_32_CHARACTER_WORKFLOW_ID"
+python ".\webapp\server.py" --base "https://YOUR_TENANT_HOST" --process-id "YOUR_32_CHARACTER_WORKFLOW_ID"
 ```
 
 Open <http://127.0.0.1:8765>. To choose a different loopback port, add `--port 8766`.
@@ -45,7 +47,12 @@ The helper location can be overridden with `--helper "C:\path\to\ta.py"`.
 Stop a foreground server with Ctrl+C.
 
 If the session expires, run the login command again in another terminal and click
-**Check again** on the page. The backend reloads the saved session for each SDK call.
+**Check again** on the page. The backend reloads the saved session once per health check
+or submission, and reuses that client/session for every SDK call in the operation.
+It rejects a saved login for a different tenant before any SDK call. Logging into
+another tenant during a submission does not redirect that in-flight operation.
+To change the app's target, stop it and restart with an explicitly confirmed `--base`;
+changing the helper's login alone never retargets the app.
 The prototype accepts the helper's password-login session, not its unverified OAuth route.
 
 ## Retry and partial-failure behavior
@@ -57,8 +64,13 @@ IDs. It does not record submitted names, emails, request text, or SDK credential
 On Windows the journal is under `%LOCALAPPDATA%\TotalAgilityRequestWebpage\submissions.sqlite3`
 (or the user home folder when `LOCALAPPDATA` is unset). Keep that local folder private.
 
-- A completed request with the same ID and fields returns the original job ID.
-- A changed body under the same ID is rejected.
+- A completed request with the same ID, tenant base URL, workflow and fields returns
+  the original job ID. The journal digest includes the tenant base URL.
+- A changed body or target under the same ID is rejected without disclosing the
+  previous job ID.
+- Older journal entries without tenant identity cannot be safely matched. They are
+  blocked for manual inspection, not automatically migrated or retried. Do not delete
+  the journal or start a new submission to bypass that block.
 - A pending or uncertain request is blocked rather than automatically retried.
 - If job creation succeeds but the note fails, the page displays the known job ID.
 - If the upstream response is lost, a job may have been created. The app does not claim
@@ -115,3 +127,4 @@ and licence tier must be confirmed before production use.
 - [JobService: CreateJob, AddJobNote, GetJobNotes](https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/SDK_Documentation/latest/class_agility_1_1_sdk_1_1_services_1_1_job_service.html)
 - [NoteInfo: NoteText and TypeId; an empty TypeId uses Default](https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/SDK_Documentation/latest/class_agility_1_1_sdk_1_1_model_1_1_server_1_1_note_info.html)
 - [ProcessService: GetProcessesSummary and GetProcessInitialization2](https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/SDK_Documentation/latest/class_agility_1_1_sdk_1_1_services_1_1_process_service.html)
+- [AccessType: CreationAccess is 1; MaintenanceAccess is 0](https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/SDK_Documentation/latest/accesstype.html)

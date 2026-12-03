@@ -1,0 +1,52 @@
+# Documentation index: CaptureClient/ValidationActivity help
+
+Tungsten TotalAgility 2026.4. The official table of contents of this help set, each entry with its public page URL. Root: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/
+
+- Welcome: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_welcome.html
+- Overview: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_overviewofvalidation.html
+  - Validation activity screen: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_validaitonscreen.html
+    - Toolbar: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_toolbar.html
+    - Table toolbar: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_tabletoolbar.html
+    - Navigator panel: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_navigatorpanel.html
+    - Document Type panel: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_valactivitytpropertiespanel.html
+    - Rejection Note window: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/All_Shared/c_rejectionnotewindow.html
+    - Activity Settings window: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/All_Shared/c_activitysettings.html
+    - Document tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_validaitondocumenttab.html
+    - Folder Tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_validationfoldertab.html
+    - Activity tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_validationactivitytab.html
+    - Current Error panel: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_currenterrorpanel.html
+    - InPlace Editor panel: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_inplaceditorpanel.html
+    - Image Viewer: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_imageviewer.html
+      - Multiple page renditions: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/All_Shared/c_multiplepagerenditions.html
+      - Using sticky notes in a document: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_addingstickynotestoadocument.html
+    - Mini-viewer: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_miniviewer.html
+    - Multi-Document Thumbnail viewer: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/All_Shared/c_multidocumentthumbnail.html
+    - Validation activity keyboard shortcuts: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_valactivitykeyboardshortcuts.html
+    - Status Bar: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_statusbar.html
+    - Customizable workspace: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/All_Shared/c_customizableworkspace.html
+      - Manage configurable keys: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/All_Shared/c_configurablehotkeys.html
+- Organize documents and folders: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_correctandorganizedocuments.html
+  - Dynamic folder and document display names: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_dynamicfolderanddocumentdisplaynames.html
+  - Document separation: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_documentseparation.html
+  - Folder separation: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_folderseparation.html
+  - Content restructuring: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_batchediting.html
+    - Creating folders: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_creatingfolders.html
+    - Deleting folders: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_deletingfolders.html
+    - Deleting documents: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_deletingdocuments.html
+    - Splitting a document: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_splittingadocument.html
+    - Merging documents: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_mergingdocuments.html
+    - Deleting pages: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_deletingpages.html
+    - Rotating pages: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_rotatingpages.html
+    - Swapping front and back pages: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/All_Shared/t_swappingsides.html
+    - Moving pages, documents, and folders: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_movingpagesdocumentsandfolders.html
+      - Moving multiple pages: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_movingoneormorepages.html
+- Working with data in tables: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_workingwithdataintables.html
+  - Editing table cells: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_edtitingtablecells.html
+  - Interpolating table rows: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_interpolatingatable.html
+  - Improving table interpolation: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_improvingtableinterpolation.html
+- Validating documents: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_validatingdocuments.html
+- Reclassifying a document: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_reclassifyingadocument.html
+- How and when to reject documents and pages: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/All_Shared/t_rejectingdocuments.html
+- Online learning: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/c_onlinelearning.html
+  - Marking a document for specific online learning: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/CEBPM_validationactivity_help/t_markingadocumentforspecificonlinelearning.html
+- Getting help with Tungsten Automation products: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ValidationActivity/All_Shared/c_gettinghelp.html

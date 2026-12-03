@@ -1,0 +1,53 @@
+# API model classes: processes
+
+Tungsten TotalAgility 2026.4. Generated from the official API documentation. One line per class: `Class` [namespace under Agility.Sdk.Model]: Property (type), ...
+
+- `Budget` [processes]: DynamicVariable (VariableIdentity); Value (double)
+- `CompilationErrorCollection` [processes]: no properties listed
+- `CompilerError` [processes]: ErrorText (string); ProcessIdentity (ProcessIdentity)
+- `ExportedProcess` [processes]: FileName (string); Process (ProcessIdentity); Xml (string)
+- `ExportedProcessCollection` [processes]: no properties listed
+- `ExportedProcessData` [processes]: CaptureProjectDataCollection (CaptureProjectDataCollection); ExportedProcessCollection (ExportedProcessCollection)
+- `ImportErrorsInfo` [processes]: Errors (StringCollection); FailedReason (string); ImportErrorType (short)
+- `ImportWarningsInfo` [processes]: ImportWarningType (short); Warnings (StringCollection)
+- `PrecompileResults` [processes]: CompilerErrors (CompilationErrorCollection); Succeeded (bool)
+- `ProcessException` [processes]: AvailableToUse (short); Code (string); Description (string); Name (string); Process (ProcessIdentity); ServerOnly (short)
+- `ProcessExportOptions` [processes]: ExportCaseFragments (bool); ExportCategories (bool); ExportDotNetReferencesWithPath (bool); ExportGroupResourceMembers (bool); ExportResources (bool); ExportResourcesExtensions (bool); ExportServerVariables (bool); ExportTemplateSkins (bool); ExportType (short); GeneralizedExport (bool); WithCategoryParentage (bool)
+- `ProcessExportOptions2` [processes]: ExportCaseFragments (bool); ExportCategories (bool); ExportDotNetReferencesWithPath (bool); ExportExtractionClassificationData (bool); ExportGroupResourceMembers (bool); ExportPageRenditions (bool); ExportReportingTags (bool); ExportResources (bool); ExportResourcesExtensions (bool); ExportServerVariables (bool); ExportTemplateSkins (bool); ExportTestPlans (bool); ExportType (short); GeneralizedExport (bool); IncludeDocumentTypeChunking (bool); IncludeDocumentTypeRetentionPolicy (bool); IncludeExportConnectorMappings (bool); ProtectedItems (ProtectedItemCollection); WithCategoryParentage (bool)
+- `ProcessFilter` [processes]: AccessType (short); AssociatedCase (CaseIdentity); Category (CategoryIdentity); IncludeCustomServices (bool); IncludeSkins (bool); IncludeSubcategories (bool); OpenProcessFilter (short); ProcessOwner (ResourceIdentity); ProcessType (short); SearchText (string); Status (short); SupportSkinning (bool); UseAccessToken (bool); UseProcessType (bool); UseSkinning (bool); UseStatus (bool)
+- `ProcessFilter2` [processes]: AccessType (short); AllVersions (bool); AssociatedCase (CaseIdentity); Category (CategoryIdentity); IncludeCustomServices (bool); IncludeSkins (bool); IncludeSubcategories (bool); OpenProcessFilter (short); ProcessOwner (ResourceIdentity); ProcessType (short); ResourceForAccessCheck (ResourceIdentity); SearchText (string); Status (short); SupportSkinning (bool); UseAccessToken (bool); UseCaptureEnabled (bool); UseProcessType (bool); UseResourceId (bool); UseSkinning (bool); UseStatus (bool)
+- `ProcessFilter4` [processes]: AccessType (short); AllVersions (bool); AssociatedCase (ProcessIdentity); Category (CategoryIdentity); CheckACL (bool); IncludeSkins (bool); IncludeSubcategories (bool); OpenProcessFilter (short); ProcessOwner (ResourceIdentity); ProcessType (short); SearchText (string); Status (short); SupportSkinning (bool); UseAccessToken (bool); UseCaptureEnabled (bool); UseProcessType (bool); UseSkinning (bool); UseStatus (bool)
+- `ProcessIdentity` [processes]: Id (string); Name (string); Version (double)
+- `ProcessIdentityCollection` [processes]: no properties listed
+- `ProcessImportError` [processes]: Errors (ImportErrorsInfoCollection); FileName (string); ProcessIdentity (ProcessIdentity); Warnings (ImportWarningsInfoCollection)
+- `ProcessImportError2` [processes]: Errors (ImportErrorsInfoCollection); FileName (string); ProcessIdentity (ProcessIdentity); ThreadPoolsImported (bool); Warnings (ImportWarningsInfoCollection)
+- `ProcessImportErrorCollection` [processes]: no properties listed
+- `ProcessImportOptions` [processes]: ImportCategories (bool); ImportGroupsWithResourceMembers (bool); ImportResources (bool); IncludeExportConnectorMappings (bool); OverwriteExistingBusinessRules (bool); OverwriteExistingChecklistData (bool); OverwriteExistingEntityDefinitions (bool); OverwriteExistingRoles (bool); OverwriteExistingStaticDataLists (bool); OverwriteExistingWQDefinitions (bool); OverwritePageRenditions (bool); OverwriteReportingTags (bool); SaveLibraryItemsAsOrdinary (bool)
+- `ProcessImportOptions2` [processes]: ImportCategories (bool); ImportGroupsWithResourceMembers (bool); ImportResources (bool); IncludeExportConnectorMappings (bool); OverwriteExistingBusinessRules (bool); OverwriteExistingChecklistData (bool); OverwriteExistingEntityDefinitions (bool); OverwriteExistingProfiles (bool); OverwriteExistingRoles (bool); OverwriteExistingStaticDataLists (bool); OverwriteExistingWQDefinitions (bool); OverwritePageRenditions (bool); OverwriteReportingTags (bool); SaveLibraryItemsAsOrdinary (bool)
+- `ProcessInfo` [processes]: Annotations (AnnotationCollection); Attachments (AttachmentCollection); Description (string); HelpText (string); Identity (ProcessIdentity)
+- `ProcessInfo2` [processes]: AllocationAlgorithm (short); Annotations (AnnotationCollection); Attachments (AttachmentCollection); Description (string); HelpText (string); Identity (ProcessIdentity)
+- `ProcessInitialization` [processes]: InputVariables (ProcessInputVariableCollection)
+- `ProcessInitializationOptions` [processes]: EvaluateXmlExpressions (bool); EvaluateXmlVariables (bool); IncludeSavedVersion (bool)
+- `ProcessNote` [processes]: Actioned (short); ActionedByResource (ResourceIdentity); ActionedDate (DateTime); ActionedText (string); CreatedDate (DateTime); Creator (ResourceIdentity); Identity (ProcessNoteIdentity); Notes (string)
+- `ProcessNoteCollection` [processes]: no properties listed
+- `ProcessSummary` [processes]: AssociatedCase (CaseIdentity); Author (ResourceIdentity); CaptureEnabled (bool); Category (CategoryIdentity); Description (string); ExpectedCost (double); ExpectedDuration (Duration); HasDocumentContainer (bool); HasDocumentSet (bool); Id (string); Identity (ProcessIdentity); LastModified (ResourceIdentity); LastModifiedDate (DateTime); LatestVersion (bool); LockedBy (ResourceIdentity); Name (string); OwnerId (string); ProcessType (short); ServerId (string); SupportsSkinning (bool); Synchronous (bool); Version (double); WorkQueueDefinition (WorkQueueDefinitionIdentity)
+- `ProcessSummary2` [processes]: AllocationAlgorithm (short); ArrowType (int); ArrowWeight (int); AssociatedCase (CaseIdentity); Author (ResourceIdentity); Budget (Budget); CaptureEnabled (bool); Category (CategoryIdentity); Color (int); CreationDate (DateTime); Description (string); ExpectedCost (double); ExpectedDuration (Duration); HasDocumentContainer (bool); HasDocumentSet (bool); HelpText (string); Id (string); Identity (ProcessIdentity); LastModified (ResourceIdentity); LastModifiedDate (DateTime); LatestVersion (bool); LockedBy (ResourceIdentity); Name (string); OwnerId (string); Priority (short); ProcessType (short); ServerId (string); Status (short); SupportsSkinning (bool); Synchronous (bool); Transactional (bool); UseVariablePrefix (bool); Version (double); WorkQueueDefinition (WorkQueueDefinitionIdentity)
+- `ProcessSummary2Collection` [processes]: no properties listed
+- `ProcessSummary3` [processes]: AssociatedCase (ProcessIdentity); Author (ResourceIdentity); CaptureEnabled (bool); Category (CategoryIdentity); CreationDate (DateTime); Description (string); ExpectedCost (double); ExpectedDuration (Duration); Identity (ProcessIdentity); LastModified (ResourceIdentity); LastModifiedDate (DateTime); LatestVersion (bool); LockedBy (ResourceIdentity); OwnerId (string); ProcessType (short); ServerId (string); SupportsSkinning (bool); Synchronous (bool); WorkQueueDefinition (WorkQueueDefinitionIdentity)
+- `ProcessSummary3Collection` [processes]: no properties listed
+- `ProcessSummary4` [processes]: AssociatedCase (ProcessIdentity); Author (ResourceIdentity); CaptureEnabled (bool); Category (CategoryIdentity); CreationDate (DateTime); Description (string); ExpectedCost (double); ExpectedDuration (Duration); HasDocumentContainer (bool); HasDocumentSet (bool); Identity (ProcessIdentity); JobCreationForm (string); LastModified (ResourceIdentity); LastModifiedDate (DateTime); LatestVersion (bool); LockedBy (ResourceIdentity); OwnerId (string); ProcessType (short); ServerId (string); SourceControlStatus (short); SupportsSkinning (bool); Synchronous (bool); WorkQueueDefinition (WorkQueueDefinitionIdentity)
+- `ProcessSummary4Collection` [processes]: no properties listed
+- `ProcessSummaryCollection` [processes]: no properties listed
+- `ProcessViewerData` [processes]: Breakpoints (JobBreakpointCollection); HasCustomizeAccess (bool); HasRestartAccess (bool); JobId (string); JobProperties (JobProperties); MapDataXml (string); ProcessDebugInfo (ProcessDebugInfo); SubJobProperties (SubJobProperties); VariablesUsedInJob (Variable2Collection)
+- `ProcessViewerData2` [processes]: Breakpoints (JobBreakpointCollection); HasCustomizeAccess (bool); HasRestartAccess (bool); JobId (string); JobProperties (JobProperties3); MapDataXml (string); ProcessDebugInfo (ProcessDebugInfo); SubJobProperties (SubJobProperties2); VariablesUsedInJob (Variable2Collection)
+- `ProcessesSummaryFilter` [processes]: AccessType (short); Category (CategoryIdentity); ProcessType (short); UseProcessType (bool)
+- `TestCaseIdentity` [processes]: Id (string); Name (string)
+- `TestPlanOutput` [processes]: TestCaseIdentity (TestCaseIdentity); TestCaseResult (TestResult); TestProcessIdentity (ProcessIdentity)
+- `TestPlanOutputCollection` [processes]: no properties listed
+- `TestResult` [processes]: ErrorText (string); Status (short)
+- `TestSuiteIdentity` [processes]: Id (string); Name (string); Version (double)
+- `TestSuiteOutput` [processes]: TestPlanProcessIdentity (ProcessIdentity); TestPlanResult (TestResult)
+- `TestSuiteOutputCollection` [processes]: no properties listed
+- `ThreadPool` [processes]: Identity (ThreadPoolIdentity); Max (int); Min (int); Size (short); ThreadPoolType (short); Urgency (int)
+- `ThreadPoolIdentity` [processes]: Id (short); Name (string)
+- `XpdlImportErrorCollection` [processes]: no properties listed

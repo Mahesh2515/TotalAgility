@@ -1,0 +1,42 @@
+# Documentation index: TutorialDataObjects help
+
+Tungsten TotalAgility 2026.4. The official table of contents of this help set, each entry with its public page URL. Root: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/
+
+- Overview: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/c_overview.html
+- TotalAgility concepts used in this tutorial: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/c_ktaconcepts.html
+- Part 1: Create a solution using Data objects: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_createasolutionusingdataobj.html
+  - Prerequisites: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/c_prerequisites.html
+  - Access TotalAgility Advanced Studio: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/c_accessdesigner.html
+  - Import the document template: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_importdoctemp.html
+  - Create a solution: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_createsolution.html
+    - Create a Web service reference: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_createwebservref.html
+    - Design a form: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_designaform.html
+      - Add form controls: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_addformcontrols.html
+      - Add a local data model: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_addlocaldatamodel.html
+      - Create a form variable: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_createformvar.html
+      - Create a form action to call the web service: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_createaformaction.html
+      - Create form action to display data: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_createactiontodisplaydata.html
+      - Release your form: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_releaseform.html
+      - Test your form: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_testform.html
+    - Design a business rule: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_designbrule.html
+      - Create a global data model: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_createglobaldatamodel.html
+      - Create variables: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_createvariables.html
+      - Add and configure activities: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_addandconfigact.html
+    - Update your form: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_updateform.html
+    - Design a process: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_designaprocess.html
+    - Update the business rule: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_updatebusinessrule.html
+  - Test your solution: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_testyoursolutiion.html
+- Part 2: Use Data objects in POST and PUT Operations: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/c_usedataobjectspostputoperations.html
+  - Prerequisites: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/c_part2prerequisites.html
+  - Create a web service reference: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_part2createwebserviceref.html
+  - Create a process: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_part2createprocess.html
+    - Add a data model: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_addadatamodel.html
+    - Create variables for a process: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_createvarforaprocess.html
+    - Add an activity to enter user details: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_addanactivityuserdetails.html
+    - Add an activity to create user: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_addactivitytocreateuser.html
+    - Add an activity to review information: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_addactivitytoreviewinfo.html
+    - Add an activity to update user: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_addactivitytoupdateuser.html
+    - Add an activity to verify information: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_addactivitytoverifyinfo.html
+    - Add an end node: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_addendnode.html
+    - Release the process: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_releasetheprocess.html
+  - Test your solution: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialDataObjects/TotalAgility_Tutorial_DataObjects/t_part2testsolution.html

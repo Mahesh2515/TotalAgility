@@ -1,0 +1,316 @@
+# Reference index
+
+Tungsten TotalAgility 2026.4. Every file in this folder with one line on what it covers. The topic headings of each topic file are listed in the index-topics-*.md files; every topic ends with its official source pages.
+
+## Topic files (moved word for word from the checked notes)
+
+- [activities-capture-classify-extract-review.md](activities-capture-classify-extract-review.md): Activities: Capture classify extract review (12 topics; Advanced Studio help, Features Guide).
+- [activities-capture-imaging-scan-transfer.md](activities-capture-imaging-scan-transfer.md): Activities: Capture imaging scan transfer (16 topics; Advanced Studio help, Features Guide).
+- [activities-cmis-and-opentext.md](activities-cmis-and-opentext.md): Activities: Cmis and opentext (14 topics; Advanced Studio help, Features Guide).
+- [activities-data-access.md](activities-data-access.md): Activities: Data access (5 topics; Advanced Studio help).
+- [activities-generative-ai-and-mcp.md](activities-generative-ai-and-mcp.md): Activities: Generative AI and MCP (4 topics; Advanced Studio help).
+- [activities-knowledge-base-and-custom-service.md](activities-knowledge-base-and-custom-service.md): Activities: Knowledge base and custom service (6 topics; Advanced Studio help, Features Guide).
+- [activities-other.md](activities-other.md): Activities: Other (16 topics; Advanced Studio help, Features Guide).
+- [activities-overview-and-basic.md](activities-overview-and-basic.md): Activities: Overview and basic (26 topics; Advanced Studio help, Features Guide).
+- [activities-script-and-rest.md](activities-script-and-rest.md): Activities: Script and rest (8 topics; Advanced Studio help, Features Guide).
+- [activities-tungsten-and-microsoft.md](activities-tungsten-and-microsoft.md): Activities: Tungsten and microsoft (23 topics; Advanced Studio help, Features Guide).
+- [api-calling-enumerations.md](api-calling-enumerations.md): Calling the API: Enumerations (7 topics; API documentation).
+- [api-calling.md](api-calling.md): Calling the API (16 topics; Advanced Studio help, API documentation, Features Guide).
+- [best-practices-rules-operations.md](best-practices-rules-operations.md): Best practices rules: Operations (13 topics; Best Practices Guide).
+- [best-practices-rules-platform.md](best-practices-rules-platform.md): Best practices rules: Platform (8 topics; Best Practices Guide).
+- [best-practices-rules-processes-forms-rules.md](best-practices-rules-processes-forms-rules.md): Best practices rules: Processes forms rules (10 topics; Best Practices Guide).
+- [best-practices-rules-solution-building.md](best-practices-rules-solution-building.md): Best practices rules: Solution building (7 topics; Best Practices Guide).
+- [business-rules.md](business-rules.md): Business rules (12 topics; Advanced Studio help, Features Guide).
+- [capture-client-documents-and-tables.md](capture-client-documents-and-tables.md): Capture client: Documents and tables (13 topics; Capture client help).
+- [capture-client-scan.md](capture-client-scan.md): Capture client: Scan (7 topics; Capture client help).
+- [capture-client-validation-verification.md](capture-client-validation-verification.md): Capture client: Validation verification (9 topics; Capture client help).
+- [capture-client-workspace-and-viewer-1.md](capture-client-workspace-and-viewer-1.md): Capture client: Workspace and viewer (part 1) (6 topics; Capture client help).
+- [capture-client-workspace-and-viewer-2.md](capture-client-workspace-and-viewer-2.md): Capture client: Workspace and viewer (part 2) (10 topics; Capture client help).
+- [capture-groups-and-fields-document-types.md](capture-groups-and-fields-document-types.md): Capture groups and fields: Document types (13 topics; Advanced Studio help).
+- [capture-groups-and-fields-extraction-groups.md](capture-groups-and-fields-extraction-groups.md): Capture groups and fields: Extraction groups (8 topics; Advanced Studio help, Features Guide).
+- [capture-groups-and-fields-fields.md](capture-groups-and-fields-fields.md): Capture groups and fields: Fields (17 topics; Advanced Studio help, Features Guide).
+- [capture-groups-and-fields-folders-and-variants.md](capture-groups-and-fields-folders-and-variants.md): Capture groups and fields: Folders and variants (11 topics; Advanced Studio help, Features Guide).
+- [capture-profiles-conversion-and-scan.md](capture-profiles-conversion-and-scan.md): Capture profiles: Conversion and scan (13 topics; Advanced Studio help, Features Guide).
+- [capture-profiles-document-converter.md](capture-profiles-document-converter.md): Capture profiles: Document converter (5 topics; Administrator's Guide).
+- [capture-profiles-formats.md](capture-profiles-formats.md): Capture profiles: Formats (6 topics; Advanced Studio help).
+- [capture-profiles-vrs-separation-barcode.md](capture-profiles-vrs-separation-barcode.md): Capture profiles: VRS separation barcode (15 topics; Advanced Studio help, Features Guide).
+- [cases.md](cases.md): Cases (6 topics; Advanced Studio help, Features Guide).
+- [cloud-and-deployment-limits-1.md](cloud-and-deployment-limits-1.md): Cloud, deployment and licence limits (part 1) (3 sections; gathered from the topic files).
+- [cloud-and-deployment-limits-2.md](cloud-and-deployment-limits-2.md): Cloud, deployment and licence limits (part 2) (4 sections; gathered from the topic files).
+- [cloud-and-deployment-limits-3.md](cloud-and-deployment-limits-3.md): Cloud, deployment and licence limits (part 3) (4 sections; gathered from the topic files).
+- [docai-studio-administration.md](docai-studio-administration.md): DocAI Studio: Administration (3 topics; Architecture and cloud guides).
+- [docai-studio-classification.md](docai-studio-classification.md): DocAI Studio: Classification (5 topics; TotalAgility Studio help).
+- [docai-studio-extraction.md](docai-studio-extraction.md): DocAI Studio: Extraction (14 topics; TotalAgility Studio help).
+- [docai-studio-formatting-and-validation.md](docai-studio-formatting-and-validation.md): DocAI Studio: Formatting and validation (4 topics; TotalAgility Studio help).
+- [docai-studio-solutions.md](docai-studio-solutions.md): DocAI Studio: Solutions (16 topics; TotalAgility Studio help).
+- [docai-studio-steps-and-settings.md](docai-studio-steps-and-settings.md): DocAI Studio: Steps and settings (17 topics; TotalAgility Studio help).
+- [form-actions-and-events-actions-a-to-d.md](form-actions-and-events-actions-a-to-d.md): Form actions and events: Actions a to d (19 topics; Advanced Studio help, Features Guide).
+- [form-actions-and-events-actions-e-to-z.md](form-actions-and-events-actions-e-to-z.md): Form actions and events: Actions e to z (29 topics; Advanced Studio help).
+- [form-actions-and-events-db-query.md](form-actions-and-events-db-query.md): Form actions and events: DB query (8 topics; Advanced Studio help).
+- [form-actions-and-events-events.md](form-actions-and-events-events.md): Form actions and events: Events (32 topics; Advanced Studio help, Features Guide).
+- [form-building-designer.md](form-building-designer.md): Form building: Designer (16 topics; Advanced Studio help, Features Guide).
+- [form-building-form-properties.md](form-building-form-properties.md): Form building: Form properties (16 topics; Advanced Studio help, Features Guide).
+- [form-building-form-types.md](form-building-form-types.md): Form building: Form types (16 topics; Advanced Studio help, Features Guide).
+- [form-building-manage-debug-style.md](form-building-manage-debug-style.md): Form building: Manage debug style (13 topics; Advanced Studio help, Features Guide).
+- [form-building-templates-navigation-themes.md](form-building-templates-navigation-themes.md): Form building: Templates navigation themes (23 topics; Advanced Studio help, Features Guide).
+- [form-code.md](form-code.md): Form code (5 topics; Advanced Studio help).
+- [form-controls-advanced-1.md](form-controls-advanced-1.md): Form controls: Advanced (part 1) (17 topics; Advanced Studio help).
+- [form-controls-advanced-2.md](form-controls-advanced-2.md): Form controls: Advanced (part 2) (13 topics; Advanced Studio help, Features Guide).
+- [form-controls-capture.md](form-controls-capture.md): Form controls: Capture (16 topics; Advanced Studio help, Features Guide).
+- [form-controls-general.md](form-controls-general.md): Form controls: General (24 topics; Advanced Studio help, Features Guide).
+- [form-controls-tables.md](form-controls-tables.md): Form controls: Tables (10 topics; Advanced Studio help).
+- [generative-ai-and-knowledge-base-benchmarking.md](generative-ai-and-knowledge-base-benchmarking.md): Generative AI and AI Knowledge Base: Benchmarking (9 topics; Advanced Studio help, Features Guide).
+- [generative-ai-and-knowledge-base.md](generative-ai-and-knowledge-base.md): Generative AI and AI Knowledge Base (10 topics; Advanced Studio help, Features Guide).
+- [github-integration.md](github-integration.md): GitHub integration (4 topics; Advanced Studio help, Features Guide).
+- [glossary-1.md](glossary-1.md): Glossary (part 1) (1 topics; Advanced Studio help).
+- [glossary-2.md](glossary-2.md): Glossary (part 2) (1 topics; Advanced Studio help).
+- [import-sources-cloud-and-events.md](import-sources-cloud-and-events.md): Import sources: Cloud and events (5 topics; Advanced Studio help).
+- [import-sources-scaling-and-events.md](import-sources-scaling-and-events.md): Import sources: Scaling and events (3 topics; Advanced Studio help, Tenant Management System help).
+- [import-sources-settings.md](import-sources-settings.md): Import sources: Settings (12 topics; Advanced Studio help, Features Guide).
+- [import-sources-sources.md](import-sources-sources.md): Import sources: Sources (11 topics; Advanced Studio help).
+- [mcp-and-oauth.md](mcp-and-oauth.md): MCP and OAuth (9 topics; Advanced Studio help, Features Guide).
+- [other-connectors-crm-content-signing.md](other-connectors-crm-content-signing.md): Other connectors: CRM content signing (3 topics; Integration Server Installation Guide).
+- [other-connectors-integrations.md](other-connectors-integrations.md): Other connectors: Integrations (19 topics; Advanced Studio help, Features Guide).
+- [other-connectors-message-connector-operations.md](other-connectors-message-connector-operations.md): Other connectors: Message connector operations (12 topics; Administrator's Guide).
+- [other-connectors-message-connector-setup.md](other-connectors-message-connector-setup.md): Other connectors: Message connector setup (9 topics; Administrator's Guide).
+- [other-connectors-message-connector.md](other-connectors-message-connector.md): Other connectors: Message connector (21 topics; Connectors help).
+- [other-connectors-tools.md](other-connectors-tools.md): Other connectors: Tools (16 topics; Connectors help).
+- [packages-and-deployment-import-export.md](packages-and-deployment-import-export.md): Packages and deployment: Import export (20 topics; Advanced Studio help).
+- [packages-and-deployment-packages.md](packages-and-deployment-packages.md): Packages and deployment: Packages (15 topics; Advanced Studio help, Features Guide).
+- [packages-and-deployment-schedules-and-servers.md](packages-and-deployment-schedules-and-servers.md): Packages and deployment: Schedules and servers (7 topics; Advanced Studio help, Features Guide).
+- [platform-services-cloud-infosec.md](platform-services-cloud-infosec.md): Platform services: Cloud InfoSec (13 topics; Architecture and cloud guides).
+- [platform-services-devices.md](platform-services-devices.md): Platform services: Devices (10 topics; Tenant Management System help).
+- [platform-services-integration-server.md](platform-services-integration-server.md): Platform services: Integration server (13 topics; Integration Server Installation Guide).
+- [platform-services-logging.md](platform-services-logging.md): Platform services: Logging (6 topics; Administrator's Guide).
+- [platform-services-management-console.md](platform-services-management-console.md): Platform services: Management console (7 topics; Tenant Management System help).
+- [platform-services-tenant-management.md](platform-services-tenant-management.md): Platform services: Tenant management (15 topics; Tenant Management System help).
+- [platform-services-transformation-server.md](platform-services-transformation-server.md): Platform services: Transformation server (6 topics; Administrator's Guide).
+- [process-design-copilot.md](process-design-copilot.md): Process design: Copilot (4 topics; Advanced Studio help).
+- [process-design-designer.md](process-design-designer.md): Process design: Designer (25 topics; Advanced Studio help, Features Guide).
+- [process-design-process-properties.md](process-design-process-properties.md): Process design: Process properties (25 topics; Advanced Studio help, Features Guide).
+- [process-design-roles-and-resources.md](process-design-roles-and-resources.md): Process design: Roles and resources (8 topics; Advanced Studio help, Features Guide).
+- [process-design-skins-and-custom-services.md](process-design-skins-and-custom-services.md): Process design: Skins and custom services (13 topics; Advanced Studio help, Features Guide).
+- [process-design-sla-triggers-alerts.md](process-design-sla-triggers-alerts.md): Process design: SLA triggers alerts (15 topics; Advanced Studio help, Features Guide).
+- [process-design-states-milestones-events.md](process-design-states-milestones-events.md): Process design: States milestones events (8 topics; Advanced Studio help, Features Guide).
+- [process-testing-and-debugging.md](process-testing-and-debugging.md): Process testing and debugging (8 topics; Advanced Studio help, Features Guide).
+- [product-map-advanced-studio-basics.md](product-map-advanced-studio-basics.md): Product map: Advanced studio basics (13 topics; Advanced Studio help).
+- [product-map-architecture.md](product-map-architecture.md): Product map: Architecture (13 topics; Architecture and cloud guides, Administrator's Guide).
+- [product-map-overview.md](product-map-overview.md): Product map: Overview (3 topics; Tenant Management System help, Features Guide).
+- [product-map-specifications.md](product-map-specifications.md): Product map: Specifications (4 topics; Architecture and cloud guides).
+- [reporting-data-capture-warehouse.md](reporting-data-capture-warehouse.md): Reporting data: Capture warehouse (16 topics; Reporting guides).
+- [reporting-data-reporting-service.md](reporting-data-reporting-service.md): Reporting data: Reporting service (3 topics; Administrator's Guide).
+- [reporting-data-tables.md](reporting-data-tables.md): Reporting data: Tables (10 topics; Reporting guides).
+- [security-and-access-administration.md](security-and-access-administration.md): Security and access: Administration (6 topics; Administrator's Guide).
+- [security-and-access-logon-and-authentication.md](security-and-access-logon-and-authentication.md): Security and access: Logon and authentication (13 topics; Advanced Studio help, Features Guide).
+- [security-and-access-resources.md](security-and-access-resources.md): Security and access: Resources (8 topics; Advanced Studio help, Features Guide).
+- [studio-workflow-rpa-agent-ai-agent-app.md](studio-workflow-rpa-agent-ai-agent-app.md): TotalAgility Studio: Workflow, RPA and AI Agent apps, AI agent app (9 topics; TotalAgility Studio help).
+- [studio-workflow-rpa-agent-overview.md](studio-workflow-rpa-agent-overview.md): TotalAgility Studio: Workflow, RPA and AI Agent apps, Overview (15 topics; Advanced Studio help, TotalAgility Studio help, Features Guide).
+- [studio-workflow-rpa-agent-rpa-app.md](studio-workflow-rpa-agent-rpa-app.md): TotalAgility Studio: Workflow, RPA and AI Agent apps, RPA app (21 topics; TotalAgility Studio help).
+- [studio-workflow-rpa-agent-workflow-app.md](studio-workflow-rpa-agent-workflow-app.md): TotalAgility Studio: Workflow, RPA and AI Agent apps, Workflow app (29 topics; TotalAgility Studio help).
+- [system-settings-database-retention-process.md](system-settings-database-retention-process.md): System settings: Database retention process (17 topics; Advanced Studio help, Features Guide).
+- [system-settings-licensing-capture-studio.md](system-settings-licensing-capture-studio.md): System settings: Licensing capture studio (17 topics; Advanced Studio help, Features Guide).
+- [system-settings-system-card-and-user-behavior-1.md](system-settings-system-card-and-user-behavior-1.md): System settings: System card and user behavior (part 1) (11 topics; Advanced Studio help).
+- [system-settings-system-card-and-user-behavior-2.md](system-settings-system-card-and-user-behavior-2.md): System settings: System card and user behavior (part 2) (9 topics; Features Guide).
+- [system-settings-system-data.md](system-settings-system-data.md): System settings: System data (18 topics; Advanced Studio help, Features Guide).
+- [td-locators-catalogue-a-to-l-1.md](td-locators-catalogue-a-to-l-1.md): Transformation Designer: locators, Catalogue a to l (part 1) (8 topics; Transformation Designer help).
+- [td-locators-catalogue-a-to-l-2.md](td-locators-catalogue-a-to-l-2.md): Transformation Designer: locators, Catalogue a to l (part 2) (8 topics; Transformation Designer help, Features Guide).
+- [td-locators-catalogue-l-to-z.md](td-locators-catalogue-l-to-z.md): Transformation Designer: locators, Catalogue l to z (21 topics; Transformation Designer help).
+- [td-locators-dictionaries-and-databases.md](td-locators-dictionaries-and-databases.md): Transformation Designer: locators, Dictionaries and databases (16 topics; Transformation Designer help).
+- [td-locators-setup-1.md](td-locators-setup-1.md): Transformation Designer: locators, Setup (part 1) (13 topics; Transformation Designer help).
+- [td-locators-setup-2.md](td-locators-setup-2.md): Transformation Designer: locators, Setup (part 2) (13 topics; Transformation Designer help, Features Guide).
+- [td-locators-tables-1.md](td-locators-tables-1.md): Transformation Designer: locators, Tables (part 1) (12 topics; Transformation Designer help).
+- [td-locators-tables-2.md](td-locators-tables-2.md): Transformation Designer: locators, Tables (part 2) (9 topics; Transformation Designer help).
+- [td-locators-zone.md](td-locators-zone.md): Transformation Designer: locators, Zone (17 topics; Transformation Designer help).
+- [td-online-learning-and-benchmarks-benchmarks.md](td-online-learning-and-benchmarks-benchmarks.md): Transformation Designer: online learning and benchmarks, Benchmarks (11 topics; Transformation Designer help).
+- [td-online-learning-and-benchmarks-training.md](td-online-learning-and-benchmarks-training.md): Transformation Designer: online learning and benchmarks, Training (9 topics; Transformation Designer help).
+- [td-online-learning-and-benchmarks.md](td-online-learning-and-benchmarks.md): Transformation Designer: online learning and benchmarks (12 topics; Transformation Designer help).
+- [td-projects-and-classification-classification-1.md](td-projects-and-classification-classification-1.md): Transformation Designer: projects and classification, Classification (part 1) (17 topics; Transformation Designer help).
+- [td-projects-and-classification-classification-2.md](td-projects-and-classification-classification-2.md): Transformation Designer: projects and classification, Classification (part 2) (19 topics; Transformation Designer help, Features Guide).
+- [td-projects-and-classification-documents.md](td-projects-and-classification-documents.md): Transformation Designer: projects and classification, Documents (6 topics; Transformation Designer help).
+- [td-projects-and-classification-projects-1.md](td-projects-and-classification-projects-1.md): Transformation Designer: projects and classification, Projects (part 1) (17 topics; Transformation Designer help).
+- [td-projects-and-classification-projects-2.md](td-projects-and-classification-projects-2.md): Transformation Designer: projects and classification, Projects (part 2) (24 topics; Transformation Designer help).
+- [td-projects-and-classification-recognition-1.md](td-projects-and-classification-recognition-1.md): Transformation Designer: projects and classification, Recognition (part 1) (15 topics; Transformation Designer help).
+- [td-projects-and-classification-recognition-2.md](td-projects-and-classification-recognition-2.md): Transformation Designer: projects and classification, Recognition (part 2) (17 topics; Transformation Designer help, Features Guide).
+- [td-projects-and-classification-separation.md](td-projects-and-classification-separation.md): Transformation Designer: projects and classification, Separation (7 topics; Transformation Designer help).
+- [td-scripting-designer.md](td-scripting-designer.md): Transformation Designer: scripting, Designer (13 topics; Transformation Designer help).
+- [td-scripting-events-and-objects.md](td-scripting-events-and-objects.md): Transformation Designer: scripting, Events and objects (18 topics; Scripting help).
+- [td-scripting-samples-and-functions.md](td-scripting-samples-and-functions.md): Transformation Designer: scripting, Samples and functions (27 topics; Scripting help).
+- [td-validation-and-formatting.md](td-validation-and-formatting.md): Transformation Designer: validation and formatting (13 topics; Transformation Designer help).
+- [variables-and-expressions-data-models.md](variables-and-expressions-data-models.md): Variables and expressions: Data models (12 topics; Advanced Studio help, Features Guide).
+- [variables-and-expressions-rule-editor.md](variables-and-expressions-rule-editor.md): Variables and expressions: Rule editor (9 topics; Advanced Studio help).
+- [variables-and-expressions-variables.md](variables-and-expressions-variables.md): Variables and expressions: Variables (22 topics; Advanced Studio help, Features Guide).
+- [version-notes-2026-1.md](version-notes-2026-1.md): Version notes: 2026 (part 1) (7 topics; Release notes).
+- [version-notes-2026-2.md](version-notes-2026-2.md): Version notes: 2026 (part 2) (6 topics; Release notes).
+- [version-notes-2026-3.md](version-notes-2026-3.md): Version notes: 2026 (part 3) (7 topics; Release notes).
+- [version-notes-2026-4.md](version-notes-2026-4.md): Version notes: 2026 (part 4) (7 topics; Release notes).
+- [version-notes-summary.md](version-notes-summary.md): Version notes: Summary (2 topics; Release notes).
+- [web-services-and-dotnet.md](web-services-and-dotnet.md): Web services and .NET assemblies (12 topics; Advanced Studio help, Features Guide).
+- [worked-examples-capture-starter-pack.md](worked-examples-capture-starter-pack.md): Worked examples: Capture starter pack (6 topics; Tutorials).
+- [worked-examples-case-management.md](worked-examples-case-management.md): Worked examples: Case management (10 topics; Tutorials).
+- [worked-examples-data-objects.md](worked-examples-data-objects.md): Worked examples: Data objects (3 topics; Tutorials).
+- [worked-examples-federated-security.md](worked-examples-federated-security.md): Worked examples: Federated security (6 topics; Tutorials).
+- [worked-examples-online-learning.md](worked-examples-online-learning.md): Worked examples: Online learning (5 topics; Tutorials).
+- [worked-examples-quick-workflow.md](worked-examples-quick-workflow.md): Worked examples: Quick workflow (1 topics; Tutorials).
+- [worked-examples-samples.md](worked-examples-samples.md): Worked examples: Samples (3 topics; Advanced Studio help, API documentation).
+- [workspace-and-jobs-administration.md](workspace-and-jobs-administration.md): Workspace and jobs: Administration (21 topics; Workspace help, Features Guide).
+- [workspace-and-jobs-jobs.md](workspace-and-jobs-jobs.md): Workspace and jobs: Jobs (10 topics; Workspace help, Features Guide).
+- [workspace-and-jobs-monitoring.md](workspace-and-jobs-monitoring.md): Workspace and jobs: Monitoring (4 topics; Advanced Studio help, Features Guide).
+- [workspace-and-jobs-queries.md](workspace-and-jobs-queries.md): Workspace and jobs: Queries (8 topics; Advanced Studio help, Features Guide).
+- [workspace-and-jobs-resources-and-allocation.md](workspace-and-jobs-resources-and-allocation.md): Workspace and jobs: Resources and allocation (5 topics; Workspace help).
+- [workspace-and-jobs-workspace.md](workspace-and-jobs-workspace.md): Workspace and jobs: Workspace (8 topics; Workspace help).
+
+## Documentation contradictions and gaps
+
+- [doc-contradictions-advanced-studio-capture-integration.md](doc-contradictions-advanced-studio-capture-integration.md): Documentation gaps, contradictions and oddities: advanced studio capture integration.
+- [doc-contradictions-advanced-studio-forms.md](doc-contradictions-advanced-studio-forms.md): Documentation gaps, contradictions and oddities: advanced studio forms.
+- [doc-contradictions-advanced-studio-processes.md](doc-contradictions-advanced-studio-processes.md): Documentation gaps, contradictions and oddities: advanced studio processes.
+- [doc-contradictions-pdf-guides.md](doc-contradictions-pdf-guides.md): Documentation gaps, contradictions and oddities: pdf guides.
+- [doc-contradictions-release-notes.md](doc-contradictions-release-notes.md): Documentation gaps, contradictions and oddities: release notes.
+- [doc-contradictions-studio-workspace-clients-tutorials-1.md](doc-contradictions-studio-workspace-clients-tutorials-1.md): Documentation gaps, contradictions and oddities: studio workspace clients tutorials.
+- [doc-contradictions-studio-workspace-clients-tutorials-2.md](doc-contradictions-studio-workspace-clients-tutorials-2.md): Documentation gaps, contradictions and oddities: studio workspace clients tutorials.
+- [doc-contradictions-transformation-designer.md](doc-contradictions-transformation-designer.md): Documentation gaps, contradictions and oddities: transformation designer.
+
+## API design-time routes
+
+- [api-design-time-routes.md](api-design-time-routes.md): What the API and MCP can create at design time, and the REST routes seen on a tenant (labelled as not documented).
+
+## API index (per service)
+
+- [api-index-activityservice.md](api-index-activityservice.md): ActivityService methods.
+- [api-index-businesscalendarservice.md](api-index-businesscalendarservice.md): BusinessCalendarService methods.
+- [api-index-businessruleservice.md](api-index-businessruleservice.md): BusinessRuleService methods.
+- [api-index-capturedesignservice.md](api-index-capturedesignservice.md): CaptureDesignService methods.
+- [api-index-capturedocumentservice.md](api-index-capturedocumentservice.md): CaptureDocumentService methods.
+- [api-index-capturekfsservice.md](api-index-capturekfsservice.md): CaptureKfsService methods.
+- [api-index-capturestreamingservice.md](api-index-capturestreamingservice.md): CaptureStreamingService methods.
+- [api-index-caseservice.md](api-index-caseservice.md): CaseService methods.
+- [api-index-categoryservice.md](api-index-categoryservice.md): CategoryService methods.
+- [api-index-checklistservice.md](api-index-checklistservice.md): ChecklistService methods.
+- [api-index-docaisolutionservice.md](api-index-docaisolutionservice.md): DocAISolutionService methods.
+- [api-index-docaisolutionstreamingservice.md](api-index-docaisolutionstreamingservice.md): DocAISolutionStreamingService methods.
+- [api-index-documentsetservice.md](api-index-documentsetservice.md): DocumentSetService methods.
+- [api-index-documenttypevariantservice.md](api-index-documenttypevariantservice.md): DocumentTypeVariantService methods.
+- [api-index-dynamicresourceservice.md](api-index-dynamicresourceservice.md): DynamicResourceService methods.
+- [api-index-formvariantservice.md](api-index-formvariantservice.md): FormVariantService methods.
+- [api-index-jobservice.md](api-index-jobservice.md): JobService methods.
+- [api-index-managementservice.md](api-index-managementservice.md): ManagementService methods.
+- [api-index-packageservice.md](api-index-packageservice.md): PackageService methods.
+- [api-index-packagestreamingservice.md](api-index-packagestreamingservice.md): PackageStreamingService methods.
+- [api-index-personaservice.md](api-index-personaservice.md): PersonaService methods.
+- [api-index-processservice.md](api-index-processservice.md): ProcessService methods.
+- [api-index-processtestservice.md](api-index-processtestservice.md): ProcessTestService methods.
+- [api-index-quickappservice.md](api-index-quickappservice.md): QuickAppService methods.
+- [api-index-resourceservice.md](api-index-resourceservice.md): ResourceService methods.
+- [api-index-serverservice.md](api-index-serverservice.md): ServerService methods.
+- [api-index-signingservice.md](api-index-signingservice.md): SigningService methods.
+- [api-index-userservice.md](api-index-userservice.md): UserService methods.
+- [api-index-windowsuserservice.md](api-index-windowsuserservice.md): WindowsUserService methods.
+
+## API model classes (per namespace)
+
+- [api-models-activities.md](api-models-activities.md): Model classes, namespace activities.
+- [api-models-annotations.md](api-models-annotations.md): Model classes, namespace annotations.
+- [api-models-assets.md](api-models-assets.md): Model classes, namespace assets.
+- [api-models-attachments.md](api-models-attachments.md): Model classes, namespace attachments.
+- [api-models-audit.md](api-models-audit.md): Model classes, namespace audit.
+- [api-models-authentication.md](api-models-authentication.md): Model classes, namespace authentication.
+- [api-models-business-calendar.md](api-models-business-calendar.md): Model classes, namespace business_calendar.
+- [api-models-business-calendars.md](api-models-business-calendars.md): Model classes, namespace business_calendars.
+- [api-models-business-events.md](api-models-business-events.md): Model classes, namespace business_events.
+- [api-models-business-rules.md](api-models-business-rules.md): Model classes, namespace business_rules.
+- [api-models-capture-design.md](api-models-capture-design.md): Model classes, namespace capture_design.
+- [api-models-capture.md](api-models-capture.md): Model classes, namespace capture.
+- [api-models-case-processes.md](api-models-case-processes.md): Model classes, namespace case_processes.
+- [api-models-categories.md](api-models-categories.md): Model classes, namespace categories.
+- [api-models-checklists.md](api-models-checklists.md): Model classes, namespace checklists.
+- [api-models-common.md](api-models-common.md): Model classes, namespace common.
+- [api-models-dashboards.md](api-models-dashboards.md): Model classes, namespace dashboards.
+- [api-models-devices.md](api-models-devices.md): Model classes, namespace devices.
+- [api-models-doc-a-i.md](api-models-doc-a-i.md): Model classes, namespace doc_a_i.
+- [api-models-document-container.md](api-models-document-container.md): Model classes, namespace document_container.
+- [api-models-document-set.md](api-models-document-set.md): Model classes, namespace document_set.
+- [api-models-email.md](api-models-email.md): Model classes, namespace email.
+- [api-models-entities.md](api-models-entities.md): Model classes, namespace entities.
+- [api-models-forms.md](api-models-forms.md): Model classes, namespace forms.
+- [api-models-groupings.md](api-models-groupings.md): Model classes, namespace groupings.
+- [api-models-integration.md](api-models-integration.md): Model classes, namespace integration.
+- [api-models-job-schedulers.md](api-models-job-schedulers.md): Model classes, namespace job_schedulers.
+- [api-models-jobs.md](api-models-jobs.md): Model classes, namespace jobs.
+- [api-models-lookups.md](api-models-lookups.md): Model classes, namespace lookups.
+- [api-models-management.md](api-models-management.md): Model classes, namespace management.
+- [api-models-milestones.md](api-models-milestones.md): Model classes, namespace milestones.
+- [api-models-navigation.md](api-models-navigation.md): Model classes, namespace navigation.
+- [api-models-nodes.md](api-models-nodes.md): Model classes, namespace nodes.
+- [api-models-package.md](api-models-package.md): Model classes, namespace package.
+- [api-models-personas.md](api-models-personas.md): Model classes, namespace personas.
+- [api-models-processes.md](api-models-processes.md): Model classes, namespace processes.
+- [api-models-productivity.md](api-models-productivity.md): Model classes, namespace productivity.
+- [api-models-queries.md](api-models-queries.md): Model classes, namespace queries.
+- [api-models-quick-apps.md](api-models-quick-apps.md): Model classes, namespace quick_apps.
+- [api-models-reports.md](api-models-reports.md): Model classes, namespace reports.
+- [api-models-resources.md](api-models-resources.md): Model classes, namespace resources.
+- [api-models-retention-policy.md](api-models-retention-policy.md): Model classes, namespace retention_policy.
+- [api-models-roles.md](api-models-roles.md): Model classes, namespace roles.
+- [api-models-server.md](api-models-server.md): Model classes, namespace server.
+- [api-models-skins.md](api-models-skins.md): Model classes, namespace skins.
+- [api-models-spa-packages.md](api-models-spa-packages.md): Model classes, namespace spa_packages.
+- [api-models-states.md](api-models-states.md): Model classes, namespace states.
+- [api-models-targets.md](api-models-targets.md): Model classes, namespace targets.
+- [api-models-users.md](api-models-users.md): Model classes, namespace users.
+- [api-models-variables.md](api-models-variables.md): Model classes, namespace variables.
+- [api-models-work-allocation.md](api-models-work-allocation.md): Model classes, namespace work_allocation.
+- [api-models-work-queue-definitions.md](api-models-work-queue-definitions.md): Model classes, namespace work_queue_definitions.
+
+## Documentation page indexes
+
+- [doc-index-advancedstudio-1.md](doc-index-advancedstudio-1.md): AdvancedStudio help contents with URLs.
+- [doc-index-advancedstudio-2.md](doc-index-advancedstudio-2.md): AdvancedStudio help contents with URLs.
+- [doc-index-advancedstudio-3.md](doc-index-advancedstudio-3.md): AdvancedStudio help contents with URLs.
+- [doc-index-advancedstudio-4.md](doc-index-advancedstudio-4.md): AdvancedStudio help contents with URLs.
+- [doc-index-advancedstudio-5.md](doc-index-advancedstudio-5.md): AdvancedStudio help contents with URLs.
+- [doc-index-advancedstudio-6.md](doc-index-advancedstudio-6.md): AdvancedStudio help contents with URLs.
+- [doc-index-captureclient-documentreviewactivity.md](doc-index-captureclient-documentreviewactivity.md): CaptureClient/DocumentReviewActivity help contents with URLs.
+- [doc-index-captureclient-scanactivity.md](doc-index-captureclient-scanactivity.md): CaptureClient/ScanActivity help contents with URLs.
+- [doc-index-captureclient-scancreatenewjobform.md](doc-index-captureclient-scancreatenewjobform.md): CaptureClient/ScanCreateNewJobForm help contents with URLs.
+- [doc-index-captureclient-validationactivity.md](doc-index-captureclient-validationactivity.md): CaptureClient/ValidationActivity help contents with URLs.
+- [doc-index-captureclient-verificationactivity.md](doc-index-captureclient-verificationactivity.md): CaptureClient/VerificationActivity help contents with URLs.
+- [doc-index-device-apis.md](doc-index-device-apis.md): Front Office Server device-client APIs indexed by class name only.
+- [doc-index-devices.md](doc-index-devices.md): Devices help contents with URLs.
+- [doc-index-documentconverter.md](doc-index-documentconverter.md): DocumentConverter help contents with URLs.
+- [doc-index-exportconnector.md](doc-index-exportconnector.md): ExportConnector help contents with URLs.
+- [doc-index-messageconnector.md](doc-index-messageconnector.md): MessageConnector help contents with URLs.
+- [doc-index-pdf-guides-1.md](doc-index-pdf-guides-1.md): The PDF guides with URLs, and contents lists of guides not distilled.
+- [doc-index-pdf-guides-2.md](doc-index-pdf-guides-2.md): The PDF guides with URLs, and contents lists of guides not distilled.
+- [doc-index-releasenotes.md](doc-index-releasenotes.md): ReleaseNotes help contents with URLs.
+- [doc-index-repositorybrowser.md](doc-index-repositorybrowser.md): RepositoryBrowser help contents with URLs.
+- [doc-index-scriptdocumentation.md](doc-index-scriptdocumentation.md): ScriptDocumentation help contents with URLs.
+- [doc-index-sdk-documentation-1.md](doc-index-sdk-documentation-1.md): Every API (SDK) documentation page title with its URL.
+- [doc-index-sdk-documentation-2.md](doc-index-sdk-documentation-2.md): Every API (SDK) documentation page title with its URL.
+- [doc-index-sdk-documentation-3.md](doc-index-sdk-documentation-3.md): Every API (SDK) documentation page title with its URL.
+- [doc-index-sdk-documentation-4.md](doc-index-sdk-documentation-4.md): Every API (SDK) documentation page title with its URL.
+- [doc-index-sdk-documentation-5.md](doc-index-sdk-documentation-5.md): Every API (SDK) documentation page title with its URL.
+- [doc-index-sdk-documentation-6.md](doc-index-sdk-documentation-6.md): Every API (SDK) documentation page title with its URL.
+- [doc-index-tenantmanagementsystem.md](doc-index-tenantmanagementsystem.md): TenantManagementSystem help contents with URLs.
+- [doc-index-totalagilitystudio-1.md](doc-index-totalagilitystudio-1.md): TotalAgilityStudio help contents with URLs.
+- [doc-index-totalagilitystudio-2.md](doc-index-totalagilitystudio-2.md): TotalAgilityStudio help contents with URLs.
+- [doc-index-transformation-converter.md](doc-index-transformation-converter.md): Transformation_Converter help contents with URLs.
+- [doc-index-transformationdesigner-1.md](doc-index-transformationdesigner-1.md): TransformationDesigner help contents with URLs.
+- [doc-index-transformationdesigner-2.md](doc-index-transformationdesigner-2.md): TransformationDesigner help contents with URLs.
+- [doc-index-transformationdesigner-3.md](doc-index-transformationdesigner-3.md): TransformationDesigner help contents with URLs.
+- [doc-index-transformationdesigner-4.md](doc-index-transformationdesigner-4.md): TransformationDesigner help contents with URLs.
+- [doc-index-tutorialcapturestarterpack.md](doc-index-tutorialcapturestarterpack.md): TutorialCaptureStarterPack help contents with URLs.
+- [doc-index-tutorialcasemanagement.md](doc-index-tutorialcasemanagement.md): TutorialCaseManagement help contents with URLs.
+- [doc-index-tutorialdataobjects.md](doc-index-tutorialdataobjects.md): TutorialDataObjects help contents with URLs.
+- [doc-index-tutorialfederatedsecurity.md](doc-index-tutorialfederatedsecurity.md): TutorialFederatedSecurity help contents with URLs.
+- [doc-index-tutorialonlinelearning.md](doc-index-tutorialonlinelearning.md): TutorialOnlineLearning help contents with URLs.
+- [doc-index-tutorialquickworkflow.md](doc-index-tutorialquickworkflow.md): TutorialQuickWorkflow help contents with URLs.
+- [doc-index-webcapturecontrol.md](doc-index-webcapturecontrol.md): WebCaptureControl help contents with URLs.
+- [doc-index-workspace.md](doc-index-workspace.md): Workspace help contents with URLs.
+- [doc-index-xdocbrowser.md](doc-index-xdocbrowser.md): XDocBrowser help contents with URLs.
+
+## Topic heading lists
+
+- [index-topics-capture-and-td.md](index-topics-capture-and-td.md): Topic headings of the capture and td topic files.
+- [index-topics-integration-and-api.md](index-topics-integration-and-api.md): Topic headings of the integration and api topic files.
+- [index-topics-platform-and-practice.md](index-topics-platform-and-practice.md): Topic headings of the platform and practice topic files.
+- [index-topics-processes-and-forms.md](index-topics-processes-and-forms.md): Topic headings of the processes and forms topic files.

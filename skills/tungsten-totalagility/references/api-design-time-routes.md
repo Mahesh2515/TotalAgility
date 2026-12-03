@@ -86,3 +86,7 @@ Seen in four `ProcessService.ImportXpdl` calls on one cloud tenant on 2 December
 - An import that was refused still created the category named by the package.
 - A later import whose package name matched an existing category added its process to that category; no second category appeared.
 - Every imported process arrived as version 1, which looks released.
+
+## Learnings
+
+On a different cloud tenant on 2 December 2026 (product version unconfirmed), importing an XPDL package with the same name as an existing category created a second category with a different ID, and the process belonged to the new category. This contradicts the category-reuse observation above; neither observation is a documented guarantee. Before an import, retain the intended category ID; afterwards use `GetProcessesSummary` with `processesSummaryFilter.Category.Id` to verify membership and compare category IDs for duplicates. A category-name match or the helper's "Category confirmed" message alone does not establish correct placement; do not retry an import or delete categories to repair it without authorization.

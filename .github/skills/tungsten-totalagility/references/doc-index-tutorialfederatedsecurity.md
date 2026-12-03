@@ -1,0 +1,23 @@
+# Documentation index: TutorialFederatedSecurity help
+
+Tungsten TotalAgility 2026.4. The official table of contents of this help set, each entry with its public page URL. Root: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/
+
+- Overview: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_fedsecurity_overview.html
+- Federated security with WS-Federation: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_fedsecuritywithwsfed.html
+  - Scenario 1: Federated authentication: TotalAgility on-premise and AD: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_scenario1fswsfed.html
+  - Scenario 2: Federated authentication: TotalAgility on-premise and AD over the Internet: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_scenario2fswsfed.html
+  - Scenario 3: Federated authentication: TotalAgility Azure with on-premise AD: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_scenario3fswsfed.html
+  - Scenario 4: Federated authentication: TotalAgility on-premise with partner AD: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_scenario4fswsfed.html
+  - Scenario 5: Federated authentication: TotalAgility on-premise and AD over the Internet: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_scenario5fswsfed.html
+  - Scenario 6: Federated authentication: TotalAgility Azure with Azure AD and on-premise AD: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_scenario6fswsfed.html
+  - Scenario 7: Federated authentication: TotalAgility Azure with Azure AD: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_scenario7swsfed.html
+  - Scenario 8: Federated authentication: TotalAgility Azure with Azure ACS and on-premise AD: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_scenario8swsfed.html
+  - Scenario 9: Federated authentication: TotalAgility Azure with Azure ACS and other IdPs: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_scenario9swsfed.html
+- Federated security with SAML: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_fedsecuritywithsaml.html
+- Just-in-time user provisioning: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_justintimesuserprov.html
+- Sample use case: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/c_sampleusecase.html
+  - Set up the authentication provider in TotalAgility Advanced Studio: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/t_setupauthprov.html
+  - Enable federated security: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/t_enable_fs.html
+  - Recovery Mode Session ID: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/t_recoverymodesessionid.html
+- Log on to TotalAgility Advanced Studio or Workspace: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/t_logon.html
+- Log out of TotalAgility: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TutorialFederatedSecurity/TotalAgility_Tutorial_FederatedSecurity/t_logoff.html

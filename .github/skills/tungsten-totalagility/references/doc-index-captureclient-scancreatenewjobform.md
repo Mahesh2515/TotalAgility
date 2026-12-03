@@ -1,0 +1,57 @@
+# Documentation index: CaptureClient/ScanCreateNewJobForm help
+
+Tungsten TotalAgility 2026.4. The official table of contents of this help set, each entry with its public page URL. Root: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/
+
+- Welcome: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_welcome.html
+- Overview: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_overviewofscanclient.html
+  - Scan Create New Job form screen: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scanclientscreen.html
+    - Toolbar: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scanclienttoolbar.html
+    - Navigator panel: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scanclientnavigatorpanel.html
+    - Document Type panel: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scanclientpropertiespanel.html
+    - Document tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scanclientdocumenttab.html
+    - Folder tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scanclientfolderstab.html
+    - Process tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_actiontab.html
+    - Current Error panel: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scanclientcurrenterrorpanel.html
+    - Image Viewer: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scanclientimageviewer.html
+      - Multiple page renditions: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/All_Shared/c_multiplepagerenditions.html
+      - Using sticky notes in a document: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_addingstickynotestoadocument.html
+    - Multi-Document Thumbnail viewer: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/All_Shared/c_multidocumentthumbnail.html
+    - Scan Settings window Scanner Settings tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scansettingswindowscannertab.html
+      - Selecting and configuring a scanner: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_selectingascanner.html
+      - Auto rotation: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_autorotate.html
+      - Scanner profiles: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scanprofiles.html
+    - Scan Settings window Document Separation tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scansettingswindowdocumentseparationtab.html
+    - Scan Settings window Folder Separation tab: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scansettingswindowfolderseparationtab.html
+    - Rejection Note window: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/All_Shared/c_rejectionnotewindow.html
+    - Scan Create New Job form Keyboard shortcuts: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scanclientkeyboardshortcuts.html
+    - Status Bar: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_statusbar.html
+    - Customizable workspace: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/All_Shared/c_customizableworkspace.html
+      - Manage configurable keys: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/All_Shared/c_configurablehotkeys.html
+  - Web Capture Service: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_webcaptureservice.html
+- Document capture: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_scanningdocuments.html
+  - Scanning documents: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_scanningdocuments.html
+  - Importing files: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_importingdocuments.html
+  - How and when to reject documents and pages: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/All_Shared/t_rejectingdocuments.html
+  - Reclassifying a document: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_reclassifyingadocument.html
+  - Working with data in tables: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_workingwithdataintables.html
+    - Editing table cells: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_edtitingtablecells.html
+    - Interpolating a table: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_interpolatingatable.html
+    - Improving table interpolation: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_improvingtableinterpolation.html
+- Organize documents and folders: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_correctandorganizedocuments.html
+  - Dynamic folder and document display names: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_dynamicfolderanddocumentdisplaynames.html
+  - Document separation: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_documentseparation.html
+  - Folder separation: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_folderseparation.html
+  - Content restructuring: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/c_batchediting.html
+    - Creating folders: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_creatingfolders.html
+    - Deleting folders: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_deletingfolders.html
+    - Deleting documents: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_deletingdocuments.html
+    - Splitting a document: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_splittingadocument.html
+    - Merging documents: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_mergingdocuments.html
+    - Deleting pages: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_deletingpages.html
+    - Rotating pages: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_rotatingpages.html
+    - Swapping front and back pages: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/All_Shared/t_swappingsides.html
+    - Moving pages, documents, and folders: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_movingpagesdocumentsandfolders.html
+      - Moving one or more pages: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/CEBPM_scanclient_help/t_movingoneormorepages.html
+    - Replacing a page: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/All_Shared/c_replacepage.html
+    - Permanent redaction: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/All_Shared/c_permanentredactions.html
+- Getting help with Tungsten Automation products: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/CaptureClient/ScanCreateNewJobForm/All_Shared/c_gettinghelp.html

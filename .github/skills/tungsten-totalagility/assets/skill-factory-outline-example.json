@@ -1,0 +1,219 @@
+{
+  "_about": "A larger outline for 'python scripts/ta.py new --outline <this file>': how an Agent Skill is produced, with three human approvals. An outline of exactly this shape (other names) was imported on a 2026.3 cloud tenant: 26 steps, 5 manual, 18 automatic placeholders, 3 exclusive gateways with loops, 10 variables. Steps named LLM, Script or Sub-process are placeholders: after the import, change each to the real activity type in Advanced Studio (for example Generative AI). Importing lands a released version 1 that others on the tenant can see.",
+  "category": "Skill_Factory_Example",
+  "processes": [
+    {
+      "id": "Skill_Factory_Example",
+      "name": "Skill_Factory_Example",
+      "description": "Example only. How an Agent Skill is produced: audit of the documentation, design, build, test and release, with three human approvals. Steps named LLM, Script or Sub-process are placeholders to turn into real automatic activities in Advanced Studio; the three Build steps are meant to run in parallel.",
+      "roles": [
+        "Owner"
+      ],
+      "variables": [
+        {
+          "id": "SkillName",
+          "type": "STRING"
+        },
+        {
+          "id": "DocsVersion",
+          "type": "STRING"
+        },
+        {
+          "id": "ScopeApproved",
+          "type": "BOOLEAN"
+        },
+        {
+          "id": "DesignApproved",
+          "type": "BOOLEAN"
+        },
+        {
+          "id": "PublishApproved",
+          "type": "BOOLEAN"
+        },
+        {
+          "id": "LanesTotal",
+          "type": "INTEGER"
+        },
+        {
+          "id": "LanesPassed",
+          "type": "INTEGER"
+        },
+        {
+          "id": "BaselineScore",
+          "type": "STRING"
+        },
+        {
+          "id": "WithSkillScore",
+          "type": "FLOAT"
+        },
+        {
+          "id": "RepositoryUrl",
+          "type": "STRING"
+        }
+      ],
+      "steps": [
+        {
+          "id": "Describe",
+          "name": "Describe the skill wanted",
+          "role": "Owner"
+        },
+        {
+          "id": "Orient",
+          "name": "LLM: Orient on format, docs, tenant",
+          "automatic": true
+        },
+        {
+          "id": "Questions",
+          "name": "Answer scope questions",
+          "role": "Owner"
+        },
+        {
+          "id": "ApproveScope",
+          "name": "Approve scope and recommendations",
+          "role": "Owner"
+        },
+        {
+          "id": "ScopeGate",
+          "name": "Scope approved?",
+          "gateway": "exclusive",
+          "branches": [
+            {
+              "to": "CopyDocs",
+              "condition": "ScopeApproved = true"
+            },
+            {
+              "to": "Questions",
+              "default": true
+            }
+          ]
+        },
+        {
+          "id": "CopyDocs",
+          "name": "Script: Copy the documentation",
+          "automatic": true
+        },
+        {
+          "id": "CheckCopy",
+          "name": "Script: Check copy completeness",
+          "automatic": true
+        },
+        {
+          "id": "SplitLanes",
+          "name": "Script: Split into reading lanes",
+          "automatic": true
+        },
+        {
+          "id": "ReadLanes",
+          "name": "Sub-process: Read and check lanes",
+          "automatic": true
+        },
+        {
+          "id": "Baseline",
+          "name": "LLM: Baseline test without the skill",
+          "automatic": true
+        },
+        {
+          "id": "WriteDesign",
+          "name": "LLM: Write audit report and design",
+          "automatic": true
+        },
+        {
+          "id": "ClaimCheckReport",
+          "name": "LLM: Claim-check report and design",
+          "automatic": true
+        },
+        {
+          "id": "ApproveDesign",
+          "name": "Approve the design",
+          "role": "Owner"
+        },
+        {
+          "id": "DesignGate",
+          "name": "Design approved?",
+          "gateway": "exclusive",
+          "branches": [
+            {
+              "to": "BuildReferences",
+              "condition": "DesignApproved = true"
+            },
+            {
+              "to": "WriteDesign",
+              "default": true
+            }
+          ]
+        },
+        {
+          "id": "BuildReferences",
+          "name": "LLM: Build reference files",
+          "automatic": true
+        },
+        {
+          "id": "BuildScripts",
+          "name": "LLM: Build scripts and tests",
+          "automatic": true
+        },
+        {
+          "id": "BuildTemplates",
+          "name": "LLM: Build templates and installer",
+          "automatic": true
+        },
+        {
+          "id": "WriteSkill",
+          "name": "LLM: Write SKILL.md",
+          "automatic": true
+        },
+        {
+          "id": "OfflineTests",
+          "name": "Script: Run offline tests",
+          "automatic": true
+        },
+        {
+          "id": "ExportZip",
+          "name": "Script: Export the ZIP",
+          "automatic": true
+        },
+        {
+          "id": "SetupTest",
+          "name": "LLM: Test the setup prompt",
+          "automatic": true
+        },
+        {
+          "id": "EvalRun",
+          "name": "LLM: Run and grade the test set",
+          "automatic": true
+        },
+        {
+          "id": "ApprovePublish",
+          "name": "Approve public release",
+          "role": "Owner"
+        },
+        {
+          "id": "PublishGate",
+          "name": "Release approved?",
+          "gateway": "exclusive",
+          "branches": [
+            {
+              "to": "Scan",
+              "condition": "PublishApproved = true"
+            },
+            {
+              "to": "End",
+              "default": true
+            }
+          ]
+        },
+        {
+          "id": "Scan",
+          "name": "Script: Pre-publish scan",
+          "automatic": true
+        },
+        {
+          "id": "Publish",
+          "name": "Script: Publish to GitHub",
+          "automatic": true,
+          "next": "End"
+        }
+      ]
+    }
+  ]
+}

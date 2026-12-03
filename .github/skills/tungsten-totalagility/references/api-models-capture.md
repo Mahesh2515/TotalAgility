@@ -1,0 +1,178 @@
+# API model classes: capture
+
+Tungsten TotalAgility 2026.4. Generated from the official API documentation. One line per class: `Class` [namespace under Agility.Sdk.Model]: Property (type), ...
+
+- `AnnotationData` [capture]: Location (PointF); PageIndex (int); Size (SizeF)
+- `AnnotationDataCollection` [capture]: no properties listed
+- `Barcode` [capture]: BarcodeOrientation (short); BarcodeType (short); Height (int); Left (int); PageId (string); PageIndex (int); Top (int); Value (string); Width (int)
+- `BarcodeCollection` [capture]: no properties listed
+- `BinaryData` [capture]: Data (byte[]); MimeType (string)
+- `CaptureAnnotation` [capture]: Author (string); Left (int); PageIndex (int); Text (string); Timestamp (DateTime); Top (int)
+- `CaptureAnnotationCollection` [capture]: no properties listed
+- `CaptureProjects` [capture]: ClassificationGroupIdentities (ClassificationGroupIdentityCollection); DocumentGroupIdentities (DocumentGroupIdentityCollection)
+- `ClassificationGroupIdentity` [capture]: Id (string); Name (string); Version (double)
+- `ClassificationResult` [capture]: Confidence (double); DocumentTypeId (string); DocumentTypeName (string); ResultType (int)
+- `ClassificationResultCollection` [capture]: no properties listed
+- `DeletionResult` [capture]: ErrorInfo (string); Succeeded (bool)
+- `Document` [capture]: CreatedAt (DateTime); DocTypeVariantIdentity (VariantIdentity); DocumentType (DocumentTypeSummary); ErrorDescription (string); Fields (RuntimeFieldDataCollection); FileName (string); Id (string); MimeType (string); Name (string); NumberOfPages (int); NumKeyStrokes (int); OnlineLearningComments (string); OnlineLearningOptions (short); Pages (PageCollection); ParentId (string); ReadOnly (bool); Rejected (bool); RejectionReason (string); ReviewForceValid (bool); ReviewValid (bool); SourceFileId (string); TotalTime (int); TypeXml (string); Valid (bool); Verified (bool)
+- `DocumentAsFileOptions` [capture]: FileLocation (string); FileName (string); FileType (string)
+- `DocumentCollection` [capture]: no properties listed
+- `DocumentDataInput` [capture]: Data (byte[]); DocumentTypeIdentity (DocumentTypeIdentity); FilePath (string); MimeType (string); PageDataList (PageDataCollection); PageImages (PageImageDataCollection); RuntimeFields (RuntimeFieldCollection); VariantName (string)
+- `DocumentDataInput2` [capture]: Data (byte[]); DocumentTypeIdentity (DocumentTypeIdentity); FilePath (string); MimeType (string); PageDataList (PageDataCollection); PageImages (PageImageDataCollection); RuntimeFieldProperties (FieldPropertiesCollection); RuntimeFields (RuntimeFieldCollection); SourceFileId (string); VariantName (string)
+- `DocumentDataInput2Collection` [capture]: no properties listed
+- `DocumentDataInputCollection` [capture]: no properties listed
+- `DocumentFieldValue` [capture]: Value (object)
+- `DocumentFieldValueCollection` [capture]: no properties listed
+- `DocumentFields2` [capture]: ClassificationConfident (bool); ClassificationResults (ClassificationResultCollection); DocumentId (string); DocumentType (DocumentTypeIdentity); ErrorDescription (string); PageProperties (PagePropertiesCollection); PageTextOcrs (PageTextOcrCollection); Rejected (bool); RejectedReason (string); ReturnedDocumentFields (RuntimeField3Collection)
+- `DocumentFields2Collection` [capture]: no properties listed
+- `DocumentFileOptions` [capture]: FileType (string); IncludeAnnotations (short)
+- `DocumentGroupIdentity` [capture]: Id (string); Name (string); Version (double)
+- `DocumentGroupSummary` [capture]: Identity (DocumentGroupIdentity); IsSharedProject (bool); LastModifiedBy (ResourceIdentity); LastModifiedDate (DateTime); LockedBy (ResourceIdentity); LockedByModule (short); SourceControlStatus (short)
+- `DocumentGroupSummaryCollection` [capture]: no properties listed
+- `DocumentIdentity` [capture]: DocumentId (string); FolderId (string)
+- `DocumentIdentity2` [capture]: DocumentId (string)
+- `DocumentIdentity2Collection` [capture]: no properties listed
+- `DocumentIdentityCollection` [capture]: no properties listed
+- `DocumentImage` [capture]: Image (byte[]); MimeType (string)
+- `DocumentSearchCriteria` [capture]: CreatedAtFrom (DateTime); CreatedAtTo (DateTime); DocumentType (DocumentTypeIdentity); FinishedAtFrom (DateTime); FinishedAtTo (DateTime); LastAccessedAtFrom (DateTime); LastAccessedAtTo (DateTime); MaxResults (long); NumberOfPagesFrom (int); NumberOfPagesTo (int)
+- `DocumentSortResult` [capture]: AllFieldsFound (bool); SortedDocuments (DocumentSummaryCollection)
+- `DocumentSourceFile` [capture]: MimeType (string); SourceFile (byte[])
+- `DocumentSummary` [capture]: DocumentType (string); Field1Value (object); Field2Value (object); Field3Value (object); InstanceId (string); Name (string); ParentId (string)
+- `DocumentSummaryCollection` [capture]: no properties listed
+- `DocumentSystemProperties` [capture]: ClassificationConfident (bool); ErrorDescription (string); InstanceId (string); IsReadOnly (bool); MimeType (short); Name (string); NoOfPages (int); OnlineLearningComments (string); OnlineLearningOptions (short); ParentId (string); Rejected (bool); RejectedReason (string); ReviewForcedValid (bool); ReviewValid (bool); TypeId (string); Valid (bool); Verified (bool)
+- `DocumentTypeIdentity` [capture]: Id (string); Name (string); Version (double)
+- `DocumentTypeIdentityCollection` [capture]: no properties listed
+- `FieldAlternative` [capture]: Confidence (double); PageIndex (int); Text (string)
+- `FieldAlternative2` [capture]: Confidence (double); Height (int); Left (int); PageIndex (int); Text (string); Top (int); Width (int)
+- `FieldAlternative2Collection` [capture]: no properties listed
+- `FieldAlternativeCollection` [capture]: no properties listed
+- `FieldAlternatives` [capture]: DocumentFieldAlternatives (FieldAlternativeCollection); FieldIdentity (FieldIdentity)
+- `FieldAlternatives2` [capture]: DocumentFieldAlternatives (FieldAlternativeCollection); DocumentFieldAlternatives2 (FieldAlternative2Collection); FieldIdentity (FieldIdentity)
+- `FieldAlternatives2Collection` [capture]: no properties listed
+- `FieldAlternativesCollection` [capture]: no properties listed
+- `FieldIdentity` [capture]: Id (string); Name (string); TableColumn (int); TableRow (int)
+- `FieldIdentityCollection` [capture]: no properties listed
+- `FieldProperties` [capture]: Identity (RuntimeFieldIdentity); PropertyCollection (FieldSystemPropertyCollection)
+- `FieldPropertiesCollection` [capture]: no properties listed
+- `FieldPropertiesIdentity` [capture]: FieldSystemProperties (FieldSystemPropertyIdentityCollection); Identity (RuntimeFieldIdentity)
+- `FieldPropertiesIdentityCollection` [capture]: no properties listed
+- `FieldStatus` [capture]: ErrorMessage (string); FieldIdentity (RuntimeFieldIdentity); FieldValue (object); Status (short)
+- `FieldStatusCollection` [capture]: no properties listed
+- `FieldSystemProperties` [capture]: Confidence (double); DocumentFieldAlternatives (FieldAlternative2Collection); ErrorDescription (string); ExtractionConfident (bool); Height (int); Left (int); PageIndex (int); ReviewForcedValid (bool); ReviewForcedValidDescription (string); Top (int); Valid (bool); Verified (bool); Width (int)
+- `FieldSystemProperty` [capture]: SystemFieldIdentity (FieldSystemPropertyIdentity); Value (object)
+- `FieldSystemPropertyIdentity` [capture]: Id (string); Name (string)
+- `FieldSystemPropertyIdentityCollection` [capture]: no properties listed
+- `Folder` [capture]: CreatedAt (DateTime); Documents (DocumentCollection); ErrorDescription (string); Fields (RuntimeFieldDataCollection); Folders (FolderCollection); FolderType (FolderTypeIdentity); Id (string); LastAccessedAt (DateTime); Level (int); Name (string); NumberOfDocuments (int); ParentId (string); ReviewForceValid (bool); ReviewValid (bool); TypeXml (string); Valid (bool); Verified (bool)
+- `FolderCollection` [capture]: no properties listed
+- `FolderFieldValue` [capture]: Value (object)
+- `FolderFieldValueCollection` [capture]: no properties listed
+- `FolderIdentity` [capture]: FolderId (string)
+- `FolderSearchCriteria` [capture]: CreatedAtFrom (DateTime); CreatedAtTo (DateTime); FolderType (FolderTypeIdentity); LastAccessedAtFrom (DateTime); LastAccessedAtTo (DateTime); MaxResults (long); SearchInRootFoldersOnly (bool)
+- `FolderTypeIdentity` [capture]: Id (string); Name (string); Version (double)
+- `FieldFormatter` [capture]: Category (CategoryIdentity); Formatter (Formatter); FormatterType (short); Identity (FormatterIdentity); LastModifiedDate (DateTime); LastModifiedUser (ResourceIdentity)
+- `FormatterIdentity` [capture]: Id (string); Name (string)
+- `FormattingResult` [capture]: ErrorMessage (string); FormattedText (string); FormattedValue (object); IsValid (bool)
+- `ImageSummary` [capture]: Height (int); HorizontalResolution (float); MimeType (string); VerticalResolution (float); Width (int)
+- `DocumentConversionProfileIdentity` [capture]: Id (string); Name (string)
+- `KfsScanCreateNewJobInputs` [capture]: CaseReference (string); ClassificationGroupId (string); DocumentFields (RuntimeFieldCollection); DocumentTypeId (string); FolderFields (RuntimeFieldCollection); FolderTypeId (string); JobInitialization (JobInitialization); ProcessIdentity (ProcessIdentity); ProcessType (short)
+- `KfsScanCreateNewJobOutputs` [capture]: DocumentId (string); FolderId (string); JobId (string)
+- `LockedItem` [capture]: Identity (LockedItemIdentity); ItemTypeName (string); LockedAt (DateTime); LockedBy (string); Status (short); TypeId (string); TypeName (string); TypeVersion (double)
+- `LockedItemCollection` [capture]: no properties listed
+- `LockedItemIdentity` [capture]: ItemId (string); ItemType (short)
+- `HotKeyMapping` [capture]: Command (string); HotKeySequence (HotKeySequence)
+- `Page` [capture]: Annotations (CaptureAnnotationCollection); Barcodes (BarcodeCollection); FileName (string); Front (bool); HorizontalResolution (float); Id (string); ImageId (string); ImprintedText (string); KeyValuePredictions (KeyValuePredictionCollection); MimeType (string); PatchCode (short); Rejected (bool); RejectionNote (string); RotationType (short); SheetId (string); Size (Size); VerticalResolution (float); VirtualReScanProcessed (bool); Words (WordCollection)
+- `PageCollection` [capture]: no properties listed
+- `PageData` [capture]: Base64Data (string); Data (byte[]); MimeType (string); RuntimeFields (RuntimeFieldCollection)
+- `PageData2` [capture]: Barcodes (BarcodeCollection); Base64Data (string); Data (byte[]); HorizontalResolution (float); ImprintedText (string); Index (int); IsFront (bool); LayoutHeight (int); LayoutWidth (int); MimeType (string); RotationType (short); RuntimeFields (RuntimeFieldCollection); SheetId (string); UseBarcodes (bool); UseHorizontalResolution (bool); UseImprintedText (bool); UseIsFront (bool); UseLayoutHeight (bool); UseLayoutWidth (bool); UseRotationType (bool); UseSheetId (bool); UseVerticalResolution (bool); UseVrsProcessed (bool); VerticalResolution (float); VrsProcessed (bool)
+- `PageData2Collection` [capture]: no properties listed
+- `PageDataCollection` [capture]: no properties listed
+- `PageImageData` [capture]: BatchId (string); Height (int); HorizontalResolution (float); ImageId (string); VerticalResolution (float); Width (int)
+- `PageImageDataCollection` [capture]: no properties listed
+- `PageIndex` [capture]: Index (int)
+- `PageIndexCollection` [capture]: no properties listed
+- `PageMask` [capture]: Color (int); DocId (string); Height (int); ImageId (string); Left (int); MaskId (string); PageId (string); Top (int); Width (int)
+- `PageMaskCollection` [capture]: no properties listed
+- `PageProperties` [capture]: Id (string); PropertyCollection (FieldSystemPropertyCollection)
+- `PagePropertiesCollection` [capture]: no properties listed
+- `PagePropertiesIdentity` [capture]: Id (string); SystemProperties (FieldSystemPropertyIdentityCollection)
+- `PagePropertiesIdentityCollection` [capture]: no properties listed
+- `PageRectangle` [capture]: Height (int); Left (int); PageIndex (int); Top (int); Width (int)
+- `PageRectangleCollection` [capture]: no properties listed
+- `PageRendition` [capture]: Id (short); IdAsText (string); IsDefault (bool); Name (string)
+- `PageRenditionCollection` [capture]: no properties listed
+- `PageSummary` [capture]: Barcodes (BarcodeCollection); Height (int); HorizontalResolution (float); Index (int); IsFront (bool); MimeType (string); RotationType (short); SheetId (string); VerticalResolution (float); Width (int)
+- `PageTextOcr` [capture]: FullTextOcr (WordCollection); PageId (string)
+- `PageTextOcrCollection` [capture]: no properties listed
+- `Patchcode` [capture]: PageId (string); PageIndex (int); PatchcodeType (short)
+- `PatchcodeCollection` [capture]: no properties listed
+- `PdfBookmark` [capture]: Color (int); PageIndex (int); Text (string)
+- `PdfBookmarkCollection` [capture]: no properties listed
+- `PdfBookmarksOptions` [capture]: ClearExisting (bool); InsertIndex (int)
+- `PdfGenerationProfileIdentity` [capture]: Id (string); Name (string)
+- `ProjectIdentity` [capture]: Id (string); Name (string); Version (double)
+- `ProjectIdentityCollection` [capture]: no properties listed
+- `RejectedPages` [capture]: HasRejectedPage (bool); PageIndexes (PageIndexCollection)
+- `ReportingData` [capture]: IsSystemChange (bool); MarkCompleted (bool); Station (string)
+- `RowIndex` [capture]: Index (int)
+- `RowIndexCollection` [capture]: no properties listed
+- `RuntimeDocument` [capture]: Base64Data (string); Data (byte[]); DeleteDocument (bool); DocumentGroup (DocumentGroupIdentity); DocumentTypeId (string); DocumentTypeName (string); FieldsToReturn (RuntimeFieldIdentityCollection); FilePath (string); FolderId (string); FolderTypeId (string); MimeType (string); PageDataList (PageDataCollection); PageImages (PageImageDataCollection); ReturnAllFields (bool); RuntimeFields (RuntimeFieldCollection)
+- `RuntimeDocument2` [capture]: Base64Data (string); Data (byte[]); DocumentGroup (DocumentGroupIdentity); DocumentTypeId (string); DocumentTypeName (string); FieldsToReturn (RuntimeFieldIdentityCollection); FolderTypeId (string); MimeType (string); PageDataList (PageDataCollection); ReturnAllFields (bool); ReturnFullTextOcr (bool); RuntimeFields (RuntimeFieldCollection)
+- `RuntimeDocument2Collection` [capture]: no properties listed
+- `RuntimeDocumentCollection` [capture]: no properties listed
+- `RuntimeField` [capture]: Id (string); Name (string); TableColumn (int); TableRow (int); Value (object)
+- `RuntimeField2` [capture]: Id (string); Name (string); SystemProperties (FieldSystemProperties); TableCells (RuntimeTableCell2Collection); Value (object)
+- `RuntimeField2Collection` [capture]: no properties listed
+- `RuntimeField3` [capture]: Confidence (double); DocumentFieldAlternatives (FieldAlternative2Collection); ErrorDescription (string); ExtractionConfident (bool); Height (int); Id (string); Left (int); Name (string); PageIndex (int); ReviewForcedValid (bool); ReviewForcedValidDescription (string); TableCells (RuntimeTableCell3Collection); TableColumn (int); TableRow (int); Top (int); Valid (bool); Value (object); Verified (bool); Width (int)
+- `RuntimeField3Collection` [capture]: no properties listed
+- `RuntimeFieldCollection` [capture]: no properties listed
+- `RuntimeFieldContainer` [capture]: ErrorDescription (string); Fields (RuntimeFieldDataCollection); Id (string); Name (string); ParentId (string); ReviewForceValid (bool); ReviewValid (bool); TypeXml (string); Valid (bool); Verified (bool)
+- `RuntimeFieldData` [capture]: Confidence (double); DateValue (DateTime); DoubleValue (double); ErrorDescription (string); ExtractionConfident (bool); FieldType (short); ForcedValid (bool); ForcedValidDescription (string); Id (string); Inherited (bool); IsFolder (bool); IsReadOnly (bool); Name (string); NumKeyStrokes (int); PageIndex (int); Table (RuntimeTableField); TableColumn (int); TableRow (int); Valid (bool); ValidValue (string); Value (object); Verified (bool)
+- `RuntimeFieldDataCollection` [capture]: no properties listed
+- `RuntimeFieldIdentity` [capture]: Id (string); Name (string); TableColumn (int); TableRow (int)
+- `RuntimeFieldIdentityCollection` [capture]: no properties listed
+- `RuntimeFieldValue` [capture]: Name (string); Value (string)
+- `RuntimeFieldValueCollection` [capture]: no properties listed
+- `RuntimeTableCell` [capture]: Column (int); DateValue (DateTime); DoubleValue (double); ErrorDescription (string); ExtractionConfident (bool); ForcedValid (bool); Height (int); Left (int); PageIndex (int); Row (int); Top (int); Valid (bool); Value (object); Width (int)
+- `RuntimeTableCell2` [capture]: Column (int); ColumnId (string); ColumnName (string); Row (int); SystemProperties (FieldSystemProperties); Value (object)
+- `RuntimeTableCell2Collection` [capture]: no properties listed
+- `RuntimeTableCell3` [capture]: Column (int); ColumnId (string); ColumnName (string); Confidence (double); DocumentFieldAlternatives (FieldAlternative2Collection); ErrorDescription (string); ExtractionConfident (bool); Height (int); Left (int); PageIndex (int); ReviewForcedValid (bool); ReviewForcedValidDescription (string); Row (int); Top (int); Valid (bool); Value (object); Verified (bool); Width (int)
+- `RuntimeTableCell3Collection` [capture]: no properties listed
+- `RuntimeTableCellCollection` [capture]: no properties listed
+- `RuntimeTableColumn` [capture]: ColumnType (int); DoubleSum (double); EndPage (int); Name (string); PageRectangles (PageRectangleCollection); StartPage (int); Sum (int)
+- `RuntimeTableColumnCollection` [capture]: no properties listed
+- `RuntimeTableRow` [capture]: Cells (RuntimeTableCellCollection); ErrorDescription (string); PageIndex (int); PageRectangles (PageRectangleCollection); Tag (int); Valid (bool)
+- `RuntimeTableRowCollection` [capture]: no properties listed
+- `ScanVrsProfile` [capture]: AutoCrop (bool); AutoRotate (bool); CompressionQuality (int); Description (string); Deskew (bool); DiscardBlankPages (bool); Duplex (short); DuplexUserChangeable (bool); EachSideAsSeparatePage (bool); EnableFileImport (bool); EvrsSettings (string); EvrsSettingsOnly (bool); FunctionalAccess (ResourcePermissionCollection); Identity (ScanVrsProfileIdentity); ImageEnhancementSettings (bool); ImportableFileTypes (StringCollection); LongEdgeLength (float); Orientation (short); PaperSize (short); PaperSizeUserChangeable (bool); PaperSource (short); Resolution (int); ResolutionUserChangeable (bool); ResourceACL (ResourceIdentityCollection); ResultPixelType (short); ResultPixelTypeUserChangeable (bool); SaveImageSourceFiles (bool); ScannerConnectionTimeout (TimePeriod); ShortEdgeLength (float); TiffCompression (bool); TreatLowResAsCameraImage (bool)
+- `ScanVrsProfileCollection` [capture]: no properties listed
+- `ScanVrsProfileIdentity` [capture]: Id (string); Name (string)
+- `ScanVrsProfileIdentityCollection` [capture]: no properties listed
+- `SeparationProfileIdentity` [capture]: Id (string); Name (string)
+- `SplitDocumentInfo` [capture]: ClassificationConfident (bool); ConfidenceLevel (double); DocumentTypeIdentity (DocumentTypeIdentity); ReviewValid (bool); SplitIndex (int)
+- `SplitDocumentInfoCollection` [capture]: no properties listed
+- `TableFieldIdentity` [capture]: Id (string); Name (string)
+- `TextLine` [capture]: Height (int); Left (int); LineIndex (int); PageIndex (int); StringTag (string); Text (string); Top (int); Width (int); Words (WordCollection)
+- `TextLineCollection` [capture]: no properties listed
+- `FieldValidationResult2` [capture]: ErrorMessage (string); FieldId (string); FieldName (string); FormattedValue (string); IsValid (bool); TableCellValidationResults (TableCellValidationResultCollection)
+- `FieldValidationResult2Collection` [capture]: no properties listed
+- `ReviewValidationResult` [capture]: ErrorDescription (string); ReviewValid (bool)
+- `TableCellValidationResult` [capture]: ColumnId (string); ColumnName (string); ErrorMessage (string); FormattedValue (string); IsValid (bool); Row (int)
+- `TableCellValidationResultCollection` [capture]: no properties listed
+- `ValidationExecutionContext` [capture]: Component (short)
+- `ValidationResult` [capture]: ErrorMessage (string); FormattedValue (string); IsValid (bool)
+- `ValidationResultCollection` [capture]: no properties listed
+- `Validator` [capture]: Identity (ValidatorIdentity)
+- `ValidatorIdentity` [capture]: Id (string); Name (string)
+- `ActivityVariantIdentity` [capture]: Id (string); Name (string)
+- `ActivityVariantInfo` [capture]: ActivityVariantName (string); DocumentVariantName (string); IgnoredFields (VariantFieldSummaryCollection)
+- `DocumentVariantInfo` [capture]: Description (string); IgnoredFields (VariantFieldSummaryCollection); LockedBy (ResourceIdentity); Name (string); ValidFrom (DateTime)
+- `VariantFieldIdentity` [capture]: Name (string)
+- `VariantFieldIdentityCollection` [capture]: no properties listed
+- `VariantFieldSummary` [capture]: Ignored (bool); Name (string)
+- `VariantFieldSummaryCollection` [capture]: no properties listed
+- `VariantIdentity` [capture]: Id (string); Name (string); Version (double)
+- `VariantSummary` [capture]: Category (CategoryIdentity); LockedBy (ResourceIdentity); VariantIdentity (VariantIdentity)
+- `VariantSummaryCollection` [capture]: no properties listed
+- `Word` [capture]: Confidence (double); Height (int); IndexInTextLine (int); Left (int); LineIndex (int); PageIndex (int); RightToLeft (bool); Text (string); Top (int); Width (int)
+- `WordCollection` [capture]: no properties listed
+- `WordUpdate` [capture]: IndexInTextLine (int); LineIndex (int); Text (string)
+- `WordUpdateCollection` [capture]: no properties listed

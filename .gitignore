@@ -1,4 +1,5 @@
 # Never commit tenant content, credentials or local copies of vendor documentation
+.env
 tenant-profile.local.md
 docs-local/
 *.session.json
@@ -9,3 +10,4 @@ __pycache__/
 exports/
 *.xpdl.local
 dist/
+ta-projects.local/

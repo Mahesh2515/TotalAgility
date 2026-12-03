@@ -92,6 +92,12 @@ Prompt tested per harness (2 December 2026, macOS):
 
 ## Install with Python
 
+For phase-specific VS Code agents, see
+[TotalAgility SDLC agents](docs/totalagility-agents.md). This workspace includes
+Requirements, Design, Development, dedicated Forms/UI, Testing, Review, Deployment,
+Operations and a Coordinator, all sharing the TotalAgility skill. The agent setup is
+workspace-only and is not included in the skill installer or exported ZIP.
+
 Default, one line, from the repository root (installs for all three harnesses in this
 workspace):
 

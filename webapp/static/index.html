@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request desk | TotalAgility</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="/">Request desk</a>
+    <span class="prototype">Local prototype</span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">TOTALAGILITY REQUEST INTAKE</p>
+      <h1 id="page-title">How can we help?</h1>
+      <p>Tell us what you need. Your request will become a workflow job, with your
+        information attached as a job note.</p>
+      <div class="connection">
+        <span class="indicator" id="indicator" aria-hidden="true"></span>
+        <span id="connection-text" role="status">Checking connection...</span>
+        <button id="check-connection" class="link-button" type="button">Check again</button>
+      </div>
+      <p id="workflow" class="workflow"></p>
+    </section>
+    <section class="card" aria-labelledby="form-title">
+      <h2 id="form-title">Your request</h2>
+      <p class="muted">All fields are required. No password is needed on this page.</p>
+      <noscript><p class="notice">JavaScript is required. This form cannot submit without it.</p></noscript>
+      <form id="request-form">
+        <div class="field-grid">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" maxlength="100" required
+              placeholder="Your full name">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="254"
+              required placeholder="you@example.com">
+          </div>
+        </div>
+        <div class="field details">
+          <label for="details">Request details</label>
+          <textarea id="details" name="details" maxlength="2000" rows="7"
+            aria-describedby="details-help" required
+            placeholder="Describe your request and the outcome you need."></textarea>
+          <div class="field-help">
+            <span id="details-help">Do not include passwords, account numbers, or sensitive customer data.</span>
+            <span id="character-count">0 / 2000</span>
+          </div>
+        </div>
+        <div class="actions">
+          <p>Submitting creates a live TotalAgility job using the backend's saved user session.</p>
+          <button id="submit" class="primary" type="submit" disabled>Submit request <span aria-hidden="true">&rarr;</span></button>
+        </div>
+      </form>
+      <div id="result" class="result" role="status" aria-live="polite" hidden></div>
+      <button id="new-request" class="link-button" type="button" hidden>Start another request</button>
+    </section>
+    <footer>Credentials stay on the backend. This is a local demonstration, not a public submission service.</footer>
+  </main>
+</body>
+</html>

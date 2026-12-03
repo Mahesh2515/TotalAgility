@@ -1,0 +1,328 @@
+# Glossary (part 1)
+
+Tungsten TotalAgility 2026.4. Distilled from the official documentation; every topic ends with its source pages.
+
+## Contents
+
+- Glossary, part 1 (.NET activity to Record)
+
+## Glossary, part 1 (.NET activity to Record)
+One line per term, definitions paraphrased. The glossary page continues in the next two topics.
+- **.NET activity**: activity that calls components built on the Microsoft .NET Framework (also called .NET Method).
+- **.NET assemblies**: Integration menu option to register a .NET assembly path for use in .NET activities or actions.
+- **AI Agent**: AI integration provider that delivers the AI service through a custom workflow.
+- **AI Knowledge Base**: lets solutions answer natural-language questions by searching across many documents.
+- **AI benchmarking**: systematic evaluation of generative AI models with standard prompts, measuring quality, consistency, performance and cost.
+- **AI prompts**: reusable input to a generative AI model used to evaluate it; reusable across AI tests.
+- **AI tests**: benchmark run of one or more AI prompts against one AI model, results kept for comparison.
+- **API**: see Application Programming Interface.
+- **Access control list**: settings that grant privileges and restrict user access to areas and functions.
+- **Actions**: in processes and forms, define how an activity or event is started (e.g. a button triggers a DB query or .NET method).
+- **Active**: job status, actively progressing or able to progress.
+- **Activity**: a step in a process map; types trigger different kinds of work.
+- **Activity action button**: control with a predefined set of actions on an activity.
+- **Activity assertion**: test assertion on activity status (pending only) and assignment in the parent job, active sub job or embedded process.
+- **Activity form**: form associated with a manual activity, used to take and complete it.
+- **Activity notification**: emails a user that work is pending in their work queue.
+- **Activity variant**: variant of a document type variant that lets several resources validate a document in stages; visible fields count as valid for the activity even if the document is not yet valid.
+- **Adaptive Feature Classifier**: content classifier using the document text; used for classes with content classification enabled.
+- **Add document to document set activity**: adds conditionally mandatory documents (by document rules) to the document set at runtime.
+- **Add to knowledge base activity**: uploads documents to Azure Search for natural-language search with LLMs.
+- **Administrator**: landing page for system health and admin tasks (reactivate suspended jobs, log out users).
+- **Advanced Studio**: the design environment for processes and for generating and editing forms and screens.
+- **Alert**: work queue task notifying a user of an escalation.
+- **Annotation**: design-time note added to a process or activity.
+- **Application Analytics**: Tungsten Automation's regular collection of technical product usage data.
+- **Application Programming Interface (API)**: interface a system or library offers for service requests from programs.
+- **Apply validation action**: form action that validates controls, updates the UI from their Valid flag and shows errors.
+- **Archive finished jobs**: system setting to archive finished jobs.
+- **Assertion**: logical check in process testing that tested items are correct.
+- **Associations**: shows where forms, controls, events, processes and variables are used, for impact analysis.
+- **Attachment**: item added to an activity to give extra information.
+- **Auto arrange**: system setting that re-lays out a process when nodes are added or connected.
+- **Automatic activity**: activity the system performs without people.
+- **Awaiting associated case completion**: associated job is complete and waits for the case to complete.
+- **Awaiting associated jobs completion**: case is complete but still has active associated jobs.
+- **Azure blob storage**: Microsoft cloud object storage for large unstructured data.
+- **Backup server statistics**: system setting showing the backup license server; used automatically if the primary license server fails.
+- **Bar code and patch code detection activity**: exposes detected bar codes and patch codes inside the process.
+- **Bar code and patch code profile**: profile giving easy access to detected bar and patch codes in a process.
+- **Benchmark test**: predefined scenario checking an AI system's accuracy and reliability against expected results.
+- **Benchmarking**: standardized evaluation with user prompts, reference answers and automated scoring.
+- **Branching rules**: activity property choosing which destination node to activate per rule.
+- **Budget**: money allocated to a process.
+- **Business Process Management (BPM)**: management approach aligning the organization with customer needs through defined workflows.
+- **Business Process Modeling Notation (BPMN)**: graphical notation for process models.
+- **Business Rule Logging**: Workspace Administration option showing business rule history for debugging.
+- **Business alert**: automated action (itself a business process) when a target threshold is met.
+- **Business calendar**: defines working days and hours for jobs.
+- **Business data**: business parameters (e.g. an interest rate) changeable without editing the rule.
+- **Business event**: key event monitored against targets (e.g. a Sales event with salesperson and amount).
+- **Business rule**: business logic built without programming, used in processes.
+- **Business rule - Decision table**: simplified tabular business rule (conditions and outcomes in a table).
+- **Business rule - Decision tree**: simplified top-down visual business rule.
+- **Business rule activity**: activity that applies predefined business rules in a process map.
+- **CMIS**: Integration menu option for Content Management Interoperability Services between ECM systems.
+- **CMIS add document activity**: creates a document in a CMIS site.
+- **CMIS cancel checkout document activity**: discards changes to a checked-out CMIS document.
+- **CMIS check in activity**: checks a document into a CMIS repository.
+- **CMIS create folder activity**: creates a folder in a CMIS site.
+- **CMIS find document activity**: searches a CMIS repository by document metadata.
+- **CMIS get document activity**: retrieves or checks out a copy of a CMIS document.
+- **CMIS update document activity**: updates metadata of a CMIS document.
+- **Calculation activity**: sets variables using free text, variables, operators and functions.
+- **Capture configurable keys**: System settings option for capture hotkeys (defaults provided).
+- **Capture operations**: system setting granting or restricting each capture action of a Capture composite control per resource/group.
+- **Capture users**: users in the capture steps of a process.
+- **Capture volume**: pages per year a license allows to be captured.
+- **Case**: complex workflow with user interaction, decisions, embedded processes and fragments; in Workspace a running case instance.
+- **Case Worker**: landing page listing a case worker's cases, case work queue (including others' work) and case content.
+- **Case health control**: form control showing key case details and its health/progress.
+- **Case variable**: process variable specific to a case definition.
+- **Categories**: keyword used to organize, find and group items such as maps and variables.
+- **Certificates**: files for signing JWS tokens in RESTful custom headers, managed centrally and referenced by name.
+- **Checklist**: list of items building quality checks into a form and guiding new users.
+- **Checklist items**: individual entries of a checklist.
+- **Checklist template**: reusable group of checklist items.
+- **Checklist variable**: variable holding checklist data.
+- **Clashing variables**: process variables on an imported map that already exist as server variables.
+- **Classification**: determining a document's class; layout classifier vs content classifiers (Adaptive Feature Classifier and Instruction Classifier).
+- **Classification activity**: automatic activity that classifies documents into folders by document type.
+- **Classification group**: project holding classification and separation settings; in Transformation Designer only those settings can be changed.
+- **Client application**: application using the Data Layer to reach the content database.
+- **Compare packages**: compares SPA package versions, highlighting changed items.
+- **Completed**: job status, lifecycle finished as designed.
+- **Complex variable**: variable holding tabular or array data.
+- **Complex variable activity**: manipulates a complex variable's contents.
+- **Composite**: combines capture activities (image processing, classification and separation, extraction) to work as one unit on one data set.
+- **Composite action**: action that runs several actions.
+- **Condition action**: action defining conditions for an event firing.
+- **Condition activity**: branching activity available only in decision tree business rules.
+- **Confirmation message**: button property showing a confirmation on click.
+- **Connection string**: database connection details (source, database, user, password); the doc gives a sample.
+- **Content Manager Add document activity**: creates or checks in a document in Content Manager.
+- **Content Manager Create folder activity**: creates a folder in Content Manager.
+- **Content Manager Get document activity**: downloads or checks out a Content Manager document.
+- **Content Manager document search form**: built-in form to search, retrieve and view Content Manager files.
+- **Content Services**: formerly the Resource server.
+- **Content Transformation Server**: server for document processing, PDF generation and image processing (formerly CPU server or Content Processing server).
+- **Content classification**: classification by OCR text content, for variable layouts.
+- **Content database**: storage for documents and metadata in a folder structure.
+- **Control**: form element (button, hyperlink) that performs actions and fires events.
+- **Control hierarchy**: form designer tree panel of cells, rows, columns and controls.
+- **Control layouts**: Capture menu option to build capture form layouts.
+- **ControlSuite**: Integration menu option to send images and metadata to a ControlSuite server.
+- **ControlSuite activity**: sends documents and metadata to ControlSuite and starts its workflow.
+- **Conversion Layer**: Data Layer extension converting folders/documents for Transformation Designer.
+- **Copilot**: landing-page card in Advanced Studio and Studio opening generative AI to build processes, case definitions, fragments, business rules and custom services from a description.
+- **Create new job activity**: creates an independent new job from a process map.
+- **Create new job form**: generated form used at runtime to create jobs, cases and jobs in cases.
+- **Create subjob activity**: starts a reusable subprocess that must finish before the parent continues.
+- **Currency codes**: System data option masking currency format in text boxes by browser locale.
+- **Custom action button control**: button offering a drop-down or image list of options, on a form or in a table.
+- **Custom pages**: User interface option to upload custom files and use them like forms.
+- **Custom service activity**: automatic activity adding custom logic to processes, case definitions, custom services and business rules.
+- **Custom services**: process type providing custom logic for processes, rules, case definitions or forms.
+- **DB query**: action to Select, Add, Update and Delete in a relational database.
+- **Dashboard insights**: Copilot tab option giving insights on Chart, Tile, Table, Work queue, Job list or Workload controls.
+- **Data Access Service**: DAS, application for accessing a relational database from a host application.
+- **Data Layer**: .NET assemblies exposing the Content Database.
+- **Data Object variable**: process variable based on a data model.
+- **Data access activity**: reads, writes and updates a relational database via DAS.
+- **Data list**: activity for manipulating repeating data within a data object.
+- **Data model**: user-defined data structure that groups data and eases REST integration.
+- **Database connections**: Integration option storing a connection string shortcut.
+- **Debug**: runtime debugging of process maps and forms.
+- **Decision text**: decision property holding the routing condition.
+- **Delegation**: routes new activities from one resource to another for a period; items show in both work queues (not reassignment).
+- **Delete activity**: removes a document or folder (and its contents).
+- **Delete from knowledge base activity**: removes documents from the AI Knowledge base in a process.
+- **Dependants**: activities/decisions the current activity depends on.
+- **Deployment configuration**: Packages option defining per-target values (global and server variables, web service integration, device settings, transformation settings, Export Connector settings) for test vs production.
+- **Deployment schedule**: continuous deployment of packages to multiple deployment servers at scheduled times.
+- **Deployment server**: system setting for target servers (test, production); compare servers, then deploy a package with one click.
+- **Design**: activity for viewing and implementing design changes requested by a TotalAgility Studio user.
+- **Developer tools**: generates JSON request/response payloads for a business rule, process or activity and a chosen API or method.
+- **Device create new job form**: form for processing documents on MFPs and mobile devices.
+- **Devices**: System Settings option for MFP and mobile device settings.
+- **Display rule action**: rules on form fields with actions when conditions are met.
+- **DocAI**: a solution built with DocAI Studio.
+- **DocAI Apps**: apps built with DocAI Studio.
+- **DocAI Studio**: web app for building a basic capture-enabled workflow with fields and validators.
+- **DocAI Workspace**: workspace where DocAI App users create jobs and complete activities.
+- **Document**: a multi-page written communication (invoice, loan application); also a form type generating Scan, Validation, Verification and Document Review forms for an extraction group.
+- **Document Clustering**: semi-automatic grouping of unstructured documents by content or identical layout to bootstrap classification.
+- **Document conversion activity**: applies a document conversion profile to any document.
+- **Document conversion profiles**: reusable conversion/normalization settings for incoming documents.
+- **Document creation activity**: creates documents or HTML files in a process.
+- **Document review**: manual capture activity to examine documents and folders, and the form generated for it.
+- **Document rules**: rules deciding whether a document set is valid.
+- **Document set**: group of related documents managed individually or together, with document rules.
+- **Document set control**: form control to view and operate on document types and documents in a document set.
+- **Document templates**: System data option for templates used by the document creation node.
+- **Document variant**: document type variant specifying fields to ignore at runtime.
+- **Draw mask**: Web capture control button to mask an image area.
+- **Drawer**: top organization level for Content documents (department or function).
+- **Dynamic Link Library (DLL)**: library linked at load/run time and shared between activities.
+- **Dynamics CRM**: Integration option for CRM systems.
+- **Dynamics CRM activity**: create, update, retrieve and delete entity instances in Microsoft Dynamics CRM.
+- **Else condition action**: actions run when the Begin condition is not met.
+- **Email activity**: sends email via any SMTP server.
+- **Embedded process**: existing map embedded in another process.
+- **End node**: marks the end of a process or branch; every process needs at least one.
+- **Entity**: business data object grouping data under a unique identifier.
+- **Entity instance control**: form control to create entity instances.
+- **Error codes**: localizable text codes.
+- **Event**: associates actions with form or control events (click, change, load).
+- **Event assertion**: test assertion on event count in the parent job, active sub job, case or embedded process.
+- **Event handling**: automated reaction to defined business scenarios or problems.
+- **Exceptions**: system-raised process exceptions, e.g. SLA not met.
+- **Exchange**: Integration option for Exchange sites and actions on a "New Mail" event.
+- **Exchange server get attachments activity**: gets email attachments and routes them.
+- **Execute step**: process-testing option running each test case and the test plan of the suite's process; a failing test case stops that plan, others continue.
+- **Expected cost**: expected overall cost of a job or activity.
+- **Expected duration**: expected job completion time.
+- **Export**: main menu option to export process maps, forms, packages and languages.
+- **Export Connector**: see Tungsten Export Connector.
+- **Export activity**: routes documents and folders to back-end systems via export connectors of the document type and process.
+- **External key/ Credential storage**: Integration option to keep encryption keys, integration credentials and connection strings in an external store such as Azure Key Vault or AWS Secrets Manager.
+- **External resource**: Resources option adding external users with limited access, used in floating roles.
+- **Extraction**: recognition engine identifying information on documents.
+- **Extraction activity**: automatic activity extracting data from documents into a defined location.
+- **Extraction group**: group of document types for processing documents; project with extraction-only settings in Transformation Designer.
+- **Federated security**: claim-based identity system TotalAgility uses for authentication of users and system processes.
+- **Field formatters**: Capture option normalizing extracted field content (e.g. Amount formatter 1,500.00 to 1500).
+- **Field validators**: Capture option defining reusable validators for document and folder type fields.
+- **Field zoom settings**: Capture option for each field's zoom area.
+- **Finished**: jobs completed or terminated.
+- **Fixed cost**: activity cost independent of duration or performer.
+- **Fixed role**: role whose members are defined against the process.
+- **Floating role**: role whose members are assigned per job at runtime.
+- **Folder Form**: form type generating Scan, Validation, Verification and Document review forms for a folder type.
+- **Foldering**: manual grouping of documents into folders; auto-foldering rules can use bar code type and value.
+- **Folders**: Capture option grouping folder types.
+- **Form**: electronic page with fields for user input.
+- **Form data**: form-level variables.
+- **Form template**: reusable predefined form section with controls, layout and actions.
+- **Form variant**: variant that hides/disables controls, columns or relabels at runtime; not for Capture forms or Device create new job forms.
+- **Fragments**: case-only subprocesses, not reusable elsewhere, inheriting the case's properties.
+- **General**: Properties panel tab for general settings.
+- **Generalized export**: export a map so it can be imported and run with no further setup.
+- **Generative AI**: AI that generates new human-like content.
+- **Generative AI action**: form action generating output with Generative AI at runtime.
+- **Generative AI chat control**: control for asking the AI provider questions while completing activities.
+- **Global variables**: variables usable on any form.
+- **Group**: logical grouping of people.
+- **Group members persona**: gives all group members (and subgroups) the same persona.
+- **Header**: fixed top area of a form.
+- **Home**: default page after logging on to a clean installation.
+- **Horizontal rule**: line separating form sections.
+- **Image processing**: updates like virtual rescan (VRS).
+- **Image processing activity**: processes images imported with a process.
+- **Image quality analysis activity**: checks image quality (glare, shadow, focus, blur) without changing the image.
+- **Images**: User interface option to upload images.
+- **Import**: receiving information from a capture or process service.
+- **Import settings**: Integration option for receiving documents via POP3, IMAP, SMTP and similar.
+- **Import slots**: TCM Compose option to put a supplied document into a slot of a document pack.
+- **Import targets**: Business Monitoring option to import business targets.
+- **Info**: File tab option showing last modified date/resource and version.
+- **Initialization data**: values used by a test case.
+- **Initialization parameters**: values required when a job is created.
+- **Input types**: preconfigured quick controls (Textbox) in the forms toolbox.
+- **Insight**: menu for reports, dashboards and business analysis.
+- **Instance**: one running occurrence of a process.
+- **Integration**: menu for SharePoint, Dynamics CRM, CMIS, OpenText Content Manager, Microsoft Exchange, RPA, Insight, Linked Servers, Tungsten SignDoc, TCM, and import sources (POP3, IMAP, SMTP, EWS, FoIP, FILE, External Fax Server).
+- **Interactive capture**: synchronous, low-latency capture started from an application.
+- **Job**: running business process instance in Workspace.
+- **Job action**: control with predefined actions on a job or case.
+- **Job clear down**: system setting removing live and finished jobs from the database (e.g. test jobs).
+- **Job in Case**: running case fragment instance referencing a case.
+- **Job list control**: form control to search jobs, show results and properties, and operate on jobs.
+- **Job owner activity**: assigns a resource as job owner (visibility and search).
+- **Job query**: query to find jobs.
+- **Job scheduler**: System Settings option to run jobs at set times or intervals.
+- **Job statuses**: Active, Live and finished, Finished, Live, Completed, Ready for evaluation, Pending, Suspended (manually reactivatable), Terminated, On hold, Awaiting associated jobs completion, Awaiting associated case completion, Terminated awaiting associated jobs completion, Terminated awaiting associated case completion, Evaluation failed.
+- **Job variable activity**: reads information from the job that raised an event (used in exception maps).
+- **KB Prompts**: structured input guiding how an AI model retrieves and uses knowledge-base information.
+- **KB tests**: test of how accurately an AI retrieves from a knowledge base and answers.
+- **Knowlegde discovery agent activity** (spelled so in the source): searches the knowledge base from a process.
+- **Landing page**: forms used by personas for their activities.
+- **Language selector**: form control choosing the form display language.
+- **Layout classification**: classification by physical layout without OCR, for consistent layouts.
+- **Layout classifier**: at most one per project, used for classes with layout classification enabled.
+- **Lead time**: period in which an activity can be taken.
+- **Learn by Example**: see Online Learning.
+- **License servers**: system setting listing license servers and adding backups.
+- **Limited user**: user with limited permissions who can submit documents to launch a process or check status, without authentication.
+- **Linked servers**: two-way link between two TotalAgility installations to move documents for remote scanning.
+- **Live**: jobs not completed, terminated, awaiting completion or awaiting termination.
+- **Live and finished**: job that is live or finished.
+- **Locator**: configurable extraction method for one kind of data.
+- **Lock status search**: finds items locked by one or all users.
+- **Logical Layer**: Data Layer extension performing content operations on database objects.
+- **Lookup**: reusable list of data items.
+- **Loop activity**: iterates over an array and runs steps per row.
+- **Loopback**: activity property that loops back to itself.
+- **MCP**: Model Context Protocol, standard for AI models to use external tools and data securely.
+- **MCP Servers**: Integration option to integrate one or more MCP servers.
+- **MCP user consent**: user's explicit approval for an AI application to use MCP tools and their data.
+- **Management Console**: Workspace menu for administrators with deployment-wide insight; on-premise installations only.
+- **Manual activity**: activity a person or resource performs.
+- **Mark finished activity**: marks a document finished with a timestamp (also for reporting).
+- **Milestones**: reference points marking major events or deadlines.
+- **Mini-viewer**: small auto-sized zoomed view of the image region for the current field.
+- **Miscellaneous files**: supporting docs included in a package.
+- **Mobile bar code capture**: phone/tablet control to read a bar code.
+- **Mobile capture**: phone/tablet control to capture an image.
+- **Mobile capture user**: user of the Tungsten Mobile Capture app (formerly Mobile User).
+- **Monitoring**: menu for modeling business events and alerts as KPIs.
+- **Multiview activity form**: activity form with a navigation menu to related items.
+- **Multiview form**: container form showing other forms without navigating away.
+- **Namespace bindings**: avoid element name conflicts in an XML Expression.
+- **Navigation**: horizontal or vertical menu between forms.
+- **Navigator**: tree panel of folders and documents for the selected document.
+- **Node**: start, decision or stop point; the docs reserve "node" for Start, Decision and End and call other steps activities.
+- **Notes**: messages on jobs or between resources.
+- **OAuth servers**: OAuth framework giving third-party apps limited access to an HTTP service on behalf of an owner or for themselves.
+- **Offset**: milestone property, achieve before or after a related milestone's due date.
+- **On hold**: job held for a time, delaying event processing (exceptions, milestones, triggers); returns to active with pending activities.
+- **Online learning**: learn-by-example invoice extraction; Generic Online Learning (keywords, format, position, works for new suppliers) and Specific Online Learning (per known supplier, trained on the fly by the Learning Server).
+- **OpenText Content Manager**: Integration option for OpenText Content Manager.
+- **Ordinary activity**: activity needing a resource; the default activity type in the Process Designer.
+- **PDF generation**: automatic activity that defines PDF settings for documents within a folder (PDF image only, PDF Image + text, PDF/A).
+- **PDF generation profiles**: Capture option for PDF settings.
+- **Packages**: module that predefines the items of a Smart Process Application (SPA).
+- **Page renditions**: keep several image versions (e.g. original plus binarized).
+- **Parallel activities**: activities needing attention at the same time for the same job.
+- **Partial completion**: sends each document to the next activity as soon as it is separated and classified.
+- **Patch packages**: simplified package without associations, to deploy a single item as a patch.
+- **Pending**: job completed but with taken activities.
+- **Permanent redaction**: Web Capture control button that permanently alters the image to remove sensitive data.
+- **Persist conversation**: keeps context across a conversation with the LLM provider.
+- **Personas**: audience groups with tailored experiences.
+- **Play button**: process testing option that runs the job to the selected action.
+- **Play list**: process testing view of all configured assertions.
+- **Point of Origination Device**: capture device (mobile, tablet, web portal, MFP, network scanner).
+- **Pools and lanes**: visual grouping of process participants and their activities.
+- **Preconditions**: rule that must hold before an activity can become pending.
+- **Predicates**: reusable functions returning true or false for inputs against a condition.
+- **Predictive model**: model predicting outcome likelihood from process data to prioritize work.
+- **Process**: workflow of start, activities, optional decisions, end; two types: Ordinary process and Case definition.
+- **Process Orchestration Server**: formerly "TA server" or "TotalAgility server".
+- **Process events**: record when real events fired against a job so awaiting tasks can continue; external and inter-process events.
+- **Process node colors**: system setting for standard colors per activity type.
+- **Process owner**: default owner of a map; the author if not set.
+- **Process state assertion**: test assertion on the current process state value.
+- **Process viewer control**: form control showing a job's progress and path.
+- **Productivity**: Workspace Reporting and Monitoring option for team member and loaned resource productivity.
+- **Protected items search**: System settings feature to find protected items, view associations and delete them.
+- **RESTful service activity**: integrates with external apps through RESTful web service references.
+- **RPA**: Integration option for Robotic Process Automation.
+- **RPA activity**: runs an RPA Robot from a process.
+- **Radio button list**: mutually exclusive single-choice options.
+- **Reactivate license on backup**: system setting to reactivate the backup server license before expiry.
+- **Reactivate license on primary**: same for the primary server.
+- **Ready for evaluation**: jobs re-evaluating what happens next.
+- **Ready for review activity**: sets the checklist to review state (current column read-only, next editable).
+- **Record**: object or digital information of value to an organization.
+Sources: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/AdvancedStudio/All_Shared/r_glossary.html

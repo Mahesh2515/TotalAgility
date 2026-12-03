@@ -1,0 +1,59 @@
+# Documentation index: TenantManagementSystem help
+
+Tungsten TotalAgility 2026.4. The official table of contents of this help set, each entry with its public page URL. Root: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/
+
+- Welcome: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/c_welcome.html
+- Introduction: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/c_intro.html
+- Login to Tenant Management System: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_logontotms.html
+- Configuration: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/c_configuration.html
+  - Manage a database server: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_createdbserver.html
+  - Configure a data center: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_managedatacenters.html
+    - Create additional deployments and add environments: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_createadditionaldep.html
+  - Manage storage account: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_managestorageaccount.html
+  - Manage Message Connector pools: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_messageconnectorpools.html
+  - Manage Message Connector alerts: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_managemcalerts.html
+- Manage tenants: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/c_managetenants.html
+  - Create a tenant: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_createtenant.html
+    - Configure the general settings for a tenant: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_configtenantgensettings.html
+    - Add additional environments to a tenant: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_addenvtotenant.html
+  - Update a tenant: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_modifytenant.html
+  - Delete a tenant: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_deletetenant.html
+  - Disable a tenant: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_disabletenants.html
+  - Send an email to tenants: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_sendemailtotenants.html
+  - Manage tenant actions: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_tenantactions.html
+- Manage licensing: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_managelicensing.html
+  - Activate the license: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_activatelicense.html
+  - View the license statistics of a tenant: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_managelicensestats.html
+- Manage settings: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/c_managesettings.html
+  - Manage email configuration: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_managemailconfig.html
+  - Manage application analytics: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_manageappanalytics.html
+  - Manage users: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_manageusers.html
+  - Manage auto upgrade settings: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_configautoupgrade.html
+  - Manage retention policy for tenants: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_manageretentionpolicy.html
+- Cloud operational dashboard: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/c_managementconsole.html
+  - Add service profiles: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_addserviceprofiles.html
+    - Add a Core Worker Service profile: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_addcoreworkerserviceprofile.html
+    - Add a Transformation Service profile: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_addtransformationserviceprofile..html
+  - Update a service profile: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_updateaserviceprofile.html
+  - Associate a service profile: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_associateaseviceprofile.html
+  - Delete a service profile: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_deleteaserviceprofile.html
+  - Enable logging: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_logging.html
+  - View dashboards: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_managedashboard.html
+    - Activity Overview dashboard: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_manageactoverview.html
+    - Activity Breakdown dashboard: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_manageactbreakdown.html
+    - Automatic Activity Throughput dashboard: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_manageautoactivitythroughput.html
+    - Worker Task Overview dashboard: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_manageworkertaskoverview.html
+    - Worker Task Throughput dashboard: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_manageworkertaskthroughput.html
+    - System Tasks Overdue dashboard: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_managesystemtaskoverview.html
+    - System Task Throughput dashboard: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_managesystemtaskthroughput.html
+    - User Logons dashboard: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_manageuserlogons.html
+    - Documents Processed dashboard: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_managedocsprocessed.html
+- Upgrade tenants: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_upgradetenants.html
+  - Using the Standard upgrade process: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_upgradeprocess.html
+  - Using the Zero downtime upgrade process: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_zerodowntimeupgradetms.html
+- Manage trace logging: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/c_managetracelogging.html
+  - Scenarios of using trace logging: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/c_scenariosofusingtracelogging.html
+  - Configure log output settings: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_configureoutputsettings.html
+  - Add trace logging configuration: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_addtraceloggingconfiguration.html
+  - Edit trace logging configuration: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_edittraceloggingconfiguration.html
+  - Delete trace logging configuration: https://docshield.tungstenautomation.com/TotalAgility/en_US/2026.4-h0tqjseu7p/help/TenantManagementSystem/TotalAgility_tenantmanagementsystem_opmt_help/t_deletetraceloggingconfiguration.html

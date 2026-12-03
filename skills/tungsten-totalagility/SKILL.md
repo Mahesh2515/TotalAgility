@@ -149,6 +149,10 @@ your own HTTP calls: the script already holds the request shapes that worked.
 5. Only after the user says to send it: add `--send`. Report every "Created" line and the
    "Category confirmed" or "Category NOT confirmed" line exactly as printed.
 6. `python scripts/ta.py export "<process name>"` reads it back as proof.
+   For an existing destination category, also verify membership by its pre-import ID with
+   `GetProcessesSummary` filtered by `Category.Id`, and check for duplicate category IDs.
+   A category-name match alone is insufficient: another cloud tenant created a duplicate
+   same-name category (product version unconfirmed; see `api-design-time-routes` Learnings).
 
 Limits to state up front: the import gives plain manual steps, automatic placeholder steps,
 exclusive gateways, roles and variables. Activity settings, forms, a parallel gateway together
